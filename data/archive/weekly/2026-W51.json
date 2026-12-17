@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-17T17:57:10.704651Z",
+  "generated_at": "2026-12-17T20:50:09.743118Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -12,46 +12,46 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "story_count": 2104,
-  "unique_story_count": 1785,
+  "story_count": 2095,
+  "unique_story_count": 1845,
   "counts": {
     "by_company_topic": {
-      "anthropic": 316,
+      "anthropic": 317,
       "apple": 29,
       "cursor": 2,
       "deepseek": 69,
       "doubao": 37,
-      "google-gemini": 269,
-      "huggingface": 23,
+      "google-gemini": 253,
+      "huggingface": 24,
       "hunyuan": 11,
-      "kimi": 20,
-      "meta-llama": 14,
-      "microsoft": 37,
+      "kimi": 19,
+      "meta-llama": 13,
+      "microsoft": 38,
       "minimax": 26,
       "nvidia": 82,
-      "openai": 384,
+      "openai": 383,
       "openrouter": 12,
-      "perplexity": 21,
-      "qwen": 25,
-      "xai": 18,
+      "perplexity": 23,
+      "qwen": 26,
+      "xai": 17,
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 441,
-      "monetization": 58,
-      "product-entry": 44,
-      "workplace": 82
+      "agent-ecosystem": 446,
+      "monetization": 59,
+      "product-entry": 42,
+      "workplace": 80
     },
     "by_importance_label": {
-      "值得关注": 1650,
-      "多源热议": 45,
-      "官方更新": 220,
-      "行业动态": 189
+      "值得关注": 1625,
+      "多源热议": 46,
+      "官方更新": 224,
+      "行业动态": 200
     },
     "by_source_count_bucket": {
-      "1": 1981,
-      "2": 73,
-      "3+": 50
+      "1": 1967,
+      "2": 77,
+      "3+": 51
     }
   },
   "top_stories": [
@@ -84,15 +84,30 @@
       ]
     },
     {
-      "story_id": "story_d3933bba18d0",
-      "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "importance_score": 0.8598,
+      "story_id": "story_d02eeb275abe",
+      "title": "如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "importance_score": 0.8643,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
       "company_topics": [
         "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_ef4b415b6ee8",
+      "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源 / Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5",
+      "importance_score": 0.8594,
+      "importance_label": "官方更新",
+      "source_count": 3,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "qwen",
+        "deepseek",
+        "nvidia"
       ],
       "lens_topics": []
     },
@@ -123,10 +138,25 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_d3933bba18d0",
+      "title": "Granite Switch 4.1.2 发布：升级 Decision 适配器并新增 MCP 智能体工具 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "importance_score": 0.8525,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_214b1e9ba7cf",
       "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
       "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "importance_score": 0.8575,
+      "importance_score": 0.8502,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -139,10 +169,21 @@
       ]
     },
     {
+      "story_id": "story_a33063b1d87e",
+      "title": "Unity Ontology 简介：企业 AI 的开放、受管控上下文层 / Introducing Unity Ontology: the open, governed context layer for enterprise AI",
+      "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+      "importance_score": 0.8493,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_a75c5b96f3c7",
       "title": "Replit Cloud Agents 现在通过 OpenAI Daybreak Trusted Access 确保您的应用程序安全 / Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
       "url": "https://replit.com/blog/openai-daybreak-early-access",
-      "importance_score": 0.853,
+      "importance_score": 0.8459,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -157,24 +198,13 @@
       "story_id": "story_0dd2815edc4c",
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
-      "importance_score": 0.8495,
+      "importance_score": 0.8423,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
       "company_topics": [
         "openai"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_a33063b1d87e",
-      "title": "Unity Ontology 简介：企业 AI 的开放、受管控上下文层 / Introducing Unity Ontology: the open, governed context layer for enterprise AI",
-      "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
-      "importance_score": 0.8493,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -189,32 +219,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_17460bb088a9",
-      "title": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-      "importance_score": 0.8415,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_16753a22c19d",
-      "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "importance_score": 0.8415,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_dd39ce7dde47",
@@ -256,6 +260,43 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_4c07a7ad91df",
+      "title": "AI for investment research, built on your own data",
+      "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
+      "importance_score": 0.8372,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_17460bb088a9",
+      "title": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "importance_score": 0.8343,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_16753a22c19d",
+      "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "importance_score": 0.8343,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_6e623f569900",
       "title": "认识新的 Gemini 代理，旨在保持领先地位 / Meet the new Gemini agent, built to stay steps ahead",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
@@ -271,6 +312,47 @@
       ]
     },
     {
+      "story_id": "story_d00c7071b302",
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "importance_score": 0.8302,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": [
+        "monetization"
+      ]
+    },
+    {
+      "story_id": "story_9b83351b422d",
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "importance_score": 0.8302,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_939b81353070",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "importance_score": 0.8302,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_d493a0f05097",
       "title": "我们如何构建符合我们公司价值观的 AI SDR / How we built an AI SDR that aligns with our company values",
       "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values",
@@ -278,6 +360,19 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_d2d49463363c",
+      "title": "The Most Underestimated Dataset In Your Data Estate",
+      "url": "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
+      "importance_score": 0.8268,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
@@ -404,19 +499,6 @@
       ]
     },
     {
-      "story_id": "story_c7b4af000ea9",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "importance_score": 0.8189,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_141886ae06a5",
       "title": "New channels for n8n Agents: Microsoft Teams, WhatsApp (Business Platform), and your own apps",
       "url": "https://blog.n8n.io/agent-channels",
@@ -506,83 +588,6 @@
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_fcd49398bc5e",
-      "title": "Salesforce在2026飞天大会上：从使用AI到将工作交给AI / Salesforce at the 2026 Apsara Conference: From Using AI to Delegating Work to AI",
-      "url": "https://www.alibabacloud.com/blog/salesforce-at-the-2026-apsara-conference-from-using-ai-to-delegating-work-to-ai_603905",
-      "importance_score": 0.8147,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_a060bb728ae9",
-      "title": "AI越强大，就越需要CRM：阿里云峰会上的Salesforce解锁代理增长引擎 / The More Powerful AI Gets, the More You Need CRM: Salesforce on Alibaba Cloud Summit Unlocks the Agentic Growth Engine",
-      "url": "https://www.alibabacloud.com/blog/the-more-powerful-ai-gets-the-more-you-need-crm-salesforce-on-alibaba-cloud-summit-unlocks-the-agentic-growth-engine_603906",
-      "importance_score": 0.8147,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_6ff91779fbc8",
-      "title": "进博会回顾 | AI CRM创新、行业洞察、展会亮点：重温Salesforce进博会精彩瞬间 / CIIE Recap | AI CRM Innovation, Industry Insights, and Highlights from the Show: Reliving Salesforce’s CIIE Moments",
-      "url": "https://www.alibabacloud.com/blog/ciie-recap-%7C-ai-crm-innovation-industry-insights-and-highlights-from-the-show-reliving-salesforce%E2%80%99s-ciie-moments_603908",
-      "importance_score": 0.8147,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_4343fa150c7a",
-      "title": "阿里巴巴 Qoder 被 Forrester AI 编码报告评为领导者，在 11 项标准中获得最高分 / Alibaba's Qoder Named a Leader in Forrester AI Coding Report, Earning Top Scores in 11 Criteria",
-      "url": "https://www.alibabacloud.com/blog/alibabas-qoder-named-a-leader-in-forrester-ai-coding-report-earning-top-scores-in-11-criteria_603910",
-      "importance_score": 0.8147,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_0f5be73787ab",
-      "title": "Kafka Beyond Messaging: Alibaba Cloud Launches a Streaming-Compute-Lake Real-Time Data Platform for AI",
-      "url": "https://www.alibabacloud.com/blog/kafka-beyond-messaging-alibaba-cloud-launches-a-streaming-compute-lake-real-time-data-platform-for-ai_603909",
-      "importance_score": 0.8147,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_24a38e79f418",
-      "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
-      "importance_score": 0.8144,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "kimi",
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
       ]
     }
   ]
