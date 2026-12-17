@@ -17,8 +17,8 @@ except ImportError:
     from official_app_updates import dated, keep_rows, plain, MAX_RESPONSE_BYTES
 
 SOURCES = (
-    {"id": "official_focus_xai", "title": "xAI News", "url": "https://x.ai/news", "host": "x.ai", "prefix": "/news/"},
-    {"id": "official_focus_grok_bot", "title": "Grok Bot Changelog", "url": "https://x.ai/changelog/bot", "host": "x.ai", "kind": "changelog"},
+    {"id": "official_focus_xai", "title": "xAI News", "url": "https://spacexsi.com/news", "host": "spacexsi.com", "prefix": "/news/"},
+    {"id": "official_focus_grok_bot", "title": "Grok Bot Changelog", "url": "https://grok.com/product/bot/changelog", "host": "grok.com", "kind": "changelog"},
     {"id": "official_focus_claude", "title": "Claude Articles", "url": "https://claude.com/resources/articles", "host": "claude.com", "prefix": "/resources/articles/"},
     {"id": "official_focus_suno", "title": "Suno Blog", "url": "https://suno.com/blog", "host": "suno.com", "prefix": "/blog/", "kind": "structured"},
     {"id": "official_focus_krea", "title": "Krea Blog", "url": "https://www.krea.ai/blog", "host": "www.krea.ai", "prefix": "/blog/"},
@@ -130,11 +130,18 @@ def card_rows(soup, spec):
 def changelog_rows(soup, spec):
     rows = []
     for article in soup.find_all("article"):
-        tm, heading = article.find("time"), article.find("h2", id=True)
-        if not tm or not heading or not re.fullmatch(r"v\d+(?:\.\d+){1,3}", heading["id"]):
+        tm = article.find("time")
+        heading = article.find("h3") or article.find("h2", id=True)
+        if not tm or not heading:
             continue
-        rows.append({"title": f"Grok Bot {heading['id']}: {heading.get_text(' ', strip=True)}",
-                     "url": spec["url"] + "#" + heading["id"],
+        version = article.get("id") or heading.get("id", "")
+        if not re.fullmatch(r"v\d+(?:\.\d+){1,3}", version):
+            continue
+        title = heading.get_text(" ", strip=True)
+        if not title.startswith("Grok Bot "):
+            title = f"Grok Bot {version}: {title}"
+        rows.append({"title": title,
+                     "url": spec["url"] + "#" + version,
                      "published_at": dated(tm.get("datetime")),
                      "summary": " ".join(li.get_text(" ", strip=True) for li in article.select("section:first-of-type li"))[:500]})
     return rows
