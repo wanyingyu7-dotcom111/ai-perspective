@@ -149,7 +149,7 @@ def parse_article(source, requested_account, url, now):
             "published": iso(published) if published else None,
             "verified_at": iso(now), "account_verified": True}
     account_id = js_value(source, 'biz') or parse_qs(urlparse(url).query).get('__biz', [None])[0]
-    if account_id:
+    if account_id and re.fullmatch(r'[A-Za-z0-9+/]+={0,2}', account_id):
         row['account_id'] = account_id
     return row
 
@@ -182,19 +182,32 @@ def verify_candidate(candidate, now):
     if company not in targets() or account not in targets()[company]:
         raise ValueError("unknown_target_account")
     url = canonical_url(candidate.get("url"))
+    def parse(source):
+        try:
+            return parse_article(source, account, url, now)
+        except ValueError as exc:
+            if str(exc) != 'account_mismatch':
+                raise
+            # An index label may differ from the publisher. Only explicit
+            # aliases in this company can be retried against the same page.
+            aliases = {'MiniMax': 'MiniMax稀宇科技', '月之暗面': 'Kimi智能助手'}
+            alias = aliases.get(account)
+            if alias not in targets()[company]:
+                raise
+            return parse_article(source, alias, url, now)
     try:
-        row = parse_article(read_page(url), account, url, now)
+        row = parse(read_page(url))
         evidence = url
     except ValueError as exc:
         if str(exc) in {"account_mismatch", "future_publication_date"}:
             raise
         evidence = f"https://web.archive.org/web/{now.year}id_/{url}"
-        row = parse_article(read_page(evidence), account, url, now)
+        row = parse(read_page(evidence))
     except requests.RequestException:
         evidence = f"https://web.archive.org/web/{now.year}id_/{url}"
-        row = parse_article(read_page(evidence), account, url, now)
+        row = parse(read_page(evidence))
     row.update(company_id=company, evidence_url=evidence)
-    known = identity(company, account)
+    known = identity(company, row['account_name']) or identity(company, account)
     if known and row.get('account_id') and row['account_id'] != known['account_id']:
         raise ValueError('account_id_mismatch')
     return row
@@ -313,7 +326,15 @@ def sync(payload, existing, now, verifier=verify_candidate, expected_accounts=No
             by_name.setdefault(normalized_name(row["account_name"]), []).append(row)
         accounts[company] = []
         for rows in by_name.values():
-            accounts[company].extend(retained_account_rows(rows, now))
+            distinct = {}
+            for row in rows:
+                # Preserve undated items separately. Prefer a stable short
+                # link over another token for the same dated article.
+                key = (row['title'].strip(), published_datetime(row.get('published')) or row['url'])
+                prior = distinct.get(key)
+                if prior is None or len(row['url']) < len(prior['url']):
+                    distinct[key] = row
+            accounts[company].extend(retained_account_rows(list(distinct.values()), now))
     covered_accounts = {normalized_name(row["account_name"]) for rows in accounts.values() for row in rows}
     added = sum((company, r['url']) in new_keys for company, rows in accounts.items() for r in rows)
     fresh = sum(bool(published_datetime(r.get('published'))) and now - timedelta(hours=24) <= published_datetime(r['published']) <= now
@@ -384,7 +405,8 @@ def main():
         parser.error("--candidates is required")
     now = datetime.now(UTC)
     existing = json.loads(args.output.read_text(encoding="utf-8")) if args.output.exists() else None
-    result = sync(json.loads(args.candidates.read_text(encoding="utf-8")), existing, now)
+    payload = json.loads(args.candidates.read_text(encoding="utf-8"))
+    result = sync(payload, existing, now, max_candidates_per_account=max(10, len(payload['candidates'])))
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=args.output.parent, delete=False) as handle:
         json.dump(result, handle, ensure_ascii=False, indent=2)
