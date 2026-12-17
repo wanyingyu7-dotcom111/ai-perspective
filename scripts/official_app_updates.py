@@ -31,7 +31,7 @@ APP_SOURCES = (
     {"id": "official_app_chatgpt", "title": "ChatGPT Product Updates", "kind": "chatgpt",
      "url": "https://learn.chatgpt.com/docs/whats-new", "home": "https://learn.chatgpt.com/", "host": "learn.chatgpt.com"},
     {"id": "official_app_qwen_work", "title": "千问办公产品更新", "kind": "qwen",
-     "url": "https://learn.qwenwork.cn/whatsnew/", "home": "https://qwenwork.cn/", "host": "learn.qwenwork.cn"},
+     "url": "https://docs.qwenwork.cn/release-notes/web", "home": "https://qwenwork.cn/", "host": "docs.qwenwork.cn"},
     {"id": "official_app_qwen_desktop", "title": "千问办公客户端更新", "kind": "qwen_desktop",
      "url": "https://docs.qwenwork.cn/release-notes/desktop", "home": "https://qwenwork.cn/", "host": "docs.qwenwork.cn"},
     {"id": "official_app_yuanbao", "title": "元宝官方版本更新", "kind": "yuanbao",
@@ -47,9 +47,14 @@ def update_fragment(parsed) -> str:
     date/version instead. Ordinary article tracking fragments still disappear.
     """
     host, path, fragment = parsed.hostname, parsed.path.rstrip("/"), parsed.fragment
+    if host == "docs.qwenwork.cn" and path in ("/release-notes/web", "/release-notes/desktop"):
+        if re.fullmatch(r"20\d{2}年\d{1,2}月\d{1,2}日(?:-\d+)?", fragment):
+            return fragment
     patterns = {
         ("learn.qwenwork.cn", "/whatsnew"): r"d\d{8}",
         ("docs.qwenwork.cn", "/release-notes/desktop"): r"\d{4}-\d{2}-\d{2}",
+        ("docs.qwenwork.cn", "/release-notes/web"): r"(?:d\d{8}|\d{4}-\d{2}-\d{2})",
+        ("grok.com", "/product/bot/changelog"): r"v\d+(?:\.\d+){1,3}",
         ("learn.chatgpt.com", "/docs/whats-new"): r"[a-z0-9-]+",
         ("gemini.google", "/release-notes"): r":~:text=\d{4}\.\d{2}\.\d{2}",
         ("apps.apple.com", "/cn/app/id6480446430"): r":~:text=\d+(?:\.\d+){1,3}",
@@ -134,6 +139,8 @@ def parse_rss(text: str, spec: dict) -> list[dict]:
 
 def parse_qwen(text: str, spec: dict) -> list[dict]:
     soup, rows = BeautifulSoup(text, "html.parser"), []
+    if soup.select_one(".update-container[id]"):
+        return parse_qwen_notes(soup, spec)
     for issue in soup.select("section.wn-issue[id]"):
         identity = issue["id"]
         if not re.fullmatch(r"d\d{8}", identity):
@@ -153,17 +160,27 @@ def parse_qwen(text: str, spec: dict) -> list[dict]:
 
 
 def parse_qwen_desktop(text: str, spec: dict) -> list[dict]:
-    soup, rows = BeautifulSoup(text, "html.parser"), []
+    return parse_qwen_notes(BeautifulSoup(text, "html.parser"), spec)
+
+
+def parse_qwen_notes(soup: BeautifulSoup, spec: dict) -> list[dict]:
+    rows = []
     for issue in soup.select(".update-container[id]"):
-        stamp = issue["id"]
+        identity = issue["id"]
+        stamp = identity
+        # Repeated releases on one day have separate anchors, e.g. 日-2.
+        match = re.fullmatch(r"(20\d{2})年(\d{1,2})月(\d{1,2})日(?:-\d+)?", identity)
+        if match:
+            year, month, day = match.groups()
+            stamp = f"{year}-{month.zfill(2)}-{day.zfill(2)}"
         if not re.fullmatch(r"20\d{2}-\d{2}-\d{2}", stamp):
             continue
         version = issue.select_one('[data-component-part="update-description"]')
         content = issue.select_one('[data-component-part="update-content"]')
         if not content:
             continue
-        rows.append({"title": "千问办公客户端更新：" + (version.get_text(" ", strip=True) if version else stamp),
-                     "url": spec["url"] + "#" + stamp, "published_at": dated(stamp),
+        rows.append({"title": spec["title"] + "：" + (version.get_text(" ", strip=True) if version else stamp),
+                     "url": spec["url"] + "#" + identity, "published_at": dated(stamp),
                      "summary": plain(str(content))})
     return rows
 
@@ -249,7 +266,8 @@ def fetch_source(session, spec: dict, now: datetime) -> list[dict]:
         # Challenge pages must not become a green, empty-source result.
         text = response.text
         markers = {"qwen": "wn-issue", "qwen_desktop": "update-container", "gemini": "<h2", "chatgpt": "mainContent"}
-        if markers[spec["kind"]] not in text:
+        is_qwen_notes = spec["kind"] == "qwen" and "update-container" in text
+        if not is_qwen_notes and markers[spec["kind"]] not in text:
             raise ValueError("Official update page structure was not recognized")
     payload = response.json() if spec["kind"] == "yuanbao" else response.text
     rows = PARSERS[spec["kind"]](payload, spec)
