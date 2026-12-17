@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T16:52:20.822092Z",
+  "generated_at": "2026-12-17T17:57:10.704651Z",
   "ok": true,
-  "active_count": 0,
+  "active_count": 1,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 0
+      "active_count": 1
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "id": "01MA2FKGW2GF5JCKBP5WPB5PNC",
+      "provider": "OpenAI",
+      "title": "Elevated errors with ChatGPT conversations",
+      "title_zh": "Elevated errors with ChatGPT conversations",
+      "status": "monitoring",
+      "impact": "minor",
+      "started_at": "2026-12-17T17:08:10Z",
+      "updated_at": "2026-12-17T17:08:10Z",
+      "message": "Some ChatGPT responses may end early. We are monitoring recovery as error rates improve.",
+      "affected_components": [],
+      "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC"
+    }
+  ]
 }

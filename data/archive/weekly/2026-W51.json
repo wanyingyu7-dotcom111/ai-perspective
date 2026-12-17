@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-17T16:52:20.822092Z",
+  "generated_at": "2026-12-17T17:57:10.704651Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -13,45 +13,45 @@
     "2026-12-18"
   ],
   "story_count": 2104,
-  "unique_story_count": 1751,
+  "unique_story_count": 1785,
   "counts": {
     "by_company_topic": {
-      "anthropic": 312,
+      "anthropic": 316,
       "apple": 29,
       "cursor": 2,
       "deepseek": 69,
       "doubao": 37,
-      "google-gemini": 270,
-      "huggingface": 22,
+      "google-gemini": 269,
+      "huggingface": 23,
       "hunyuan": 11,
       "kimi": 20,
       "meta-llama": 14,
       "microsoft": 37,
       "minimax": 26,
-      "nvidia": 81,
-      "openai": 381,
+      "nvidia": 82,
+      "openai": 384,
       "openrouter": 12,
-      "perplexity": 23,
+      "perplexity": 21,
       "qwen": 25,
       "xai": 18,
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 440,
+      "agent-ecosystem": 441,
       "monetization": 58,
       "product-entry": 44,
-      "workplace": 81
+      "workplace": 82
     },
     "by_importance_label": {
       "值得关注": 1650,
-      "多源热议": 47,
-      "官方更新": 218,
+      "多源热议": 45,
+      "官方更新": 220,
       "行业动态": 189
     },
     "by_source_count_bucket": {
-      "1": 1978,
-      "2": 74,
-      "3+": 52
+      "1": 1981,
+      "2": 73,
+      "3+": 50
     }
   },
   "top_stories": [
@@ -84,6 +84,19 @@
       ]
     },
     {
+      "story_id": "story_d3933bba18d0",
+      "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "importance_score": 0.8598,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_9e4504a3e5c8",
       "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面 / Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
@@ -110,10 +123,26 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_214b1e9ba7cf",
+      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "importance_score": 0.8575,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_a75c5b96f3c7",
       "title": "Replit Cloud Agents 现在通过 OpenAI Daybreak Trusted Access 确保您的应用程序安全 / Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
       "url": "https://replit.com/blog/openai-daybreak-early-access",
-      "importance_score": 0.8557,
+      "importance_score": 0.853,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -123,6 +152,19 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_0dd2815edc4c",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "importance_score": 0.8495,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_a33063b1d87e",
@@ -147,6 +189,32 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_17460bb088a9",
+      "title": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "importance_score": 0.8415,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_16753a22c19d",
+      "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "importance_score": 0.8415,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_dd39ce7dde47",
@@ -293,19 +361,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_c7b4af000ea9",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "importance_score": 0.8211,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_f2a406bc1ea3",
       "title": "2026 年最佳 Higgsfield 替代品：定价、运动控制和 MCP / Best Higgsfield Alternatives in 2026: Pricing, Motion Control, and MCP",
       "url": "https://viggle.ai/blog/best-higgsfield-alternatives",
@@ -347,6 +402,19 @@
         "agent-ecosystem",
         "workplace"
       ]
+    },
+    {
+      "story_id": "story_c7b4af000ea9",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "importance_score": 0.8189,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_141886ae06a5",
@@ -515,76 +583,6 @@
       ],
       "lens_topics": [
         "workplace"
-      ]
-    },
-    {
-      "story_id": "story_7b1c7e818a91",
-      "title": "DeepSeek-V4.1-Flash-1214 现已在 Perplexity Orchestrator API 中提供 / DeepSeek-V4.1-Flash-1214 is now available in the Perplexity Orchestrator API",
-      "url": "https://community.perplexity.ai/t/deepseek-v4-1-flash-1214-is-now-available-in-the-perplexity-orchestrator-api/7070",
-      "importance_score": 0.8142,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "deepseek",
-        "perplexity"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_d9216255a239",
-      "title": "Gemini 4 Carbon 现已在 Perplexity Orchestrator API 上提供 / Gemini 4 Carbon is now available on the Perplexity Orchestrator API",
-      "url": "https://community.perplexity.ai/t/gemini-4-carbon-is-now-available-on-the-perplexity-orchestrator-api/7062",
-      "importance_score": 0.8135,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "google-gemini",
-        "perplexity"
-      ],
-      "lens_topics": [
-        "monetization",
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_e62dd7a3ede2",
-      "title": "Apsara Conference |云监控2.0帮助AI智能体了解系统，也帮助您了解系统 / Apsara Conference | Cloud Monitor 2.0 Helps AI Agents Understand Systems, and Helps You Understand Them",
-      "url": "https://www.alibabacloud.com/blog/apsara-conference-%7C-cloud-monitor-2-0-helps-ai-agents-understand-systems-and-helps-you-understand-them_603878",
-      "importance_score": 0.8133,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_a2c9a71e2740",
-      "title": "EMR Serverless Ray + Ray Serve: Turning Data and AI Capabilities into High-Concurrency Online Services",
-      "url": "https://www.alibabacloud.com/blog/emr-serverless-ray-%2B-ray-serve-turning-data-and-ai-capabilities-into-high-concurrency-online-services_603880",
-      "importance_score": 0.8133,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_348baadad5b6",
-      "title": "AI驱动攻击时代：阿里云正式推出AI安全解决方案 / The Era of AI-Driven Attacks: Alibaba Cloud Officially Launches AI Security Solutions",
-      "url": "https://www.alibabacloud.com/blog/the-era-of-ai-driven-attacks-alibaba-cloud-officially-launches-ai-security-solutions_603876",
-      "importance_score": 0.8133,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
       ]
     }
   ]

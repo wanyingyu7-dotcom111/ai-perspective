@@ -3,14 +3,30 @@
   "name": "办公生产力与组织重构",
   "description": "AI 办公产品的进展，以及各家为 AI 做的组织与人事调整？",
   "group": "lens",
-  "item_count": 486,
+  "item_count": 485,
   "listed_count": 80,
   "recent_item_count": 80,
-  "latest_title": "GitHub Copilot 现已在 Xcode 中全面可用",
-  "latest_published_at": "2026-12-17T01:09:56Z",
+  "latest_title": "使用点文件在云中自定义 GitHub Copilot",
+  "latest_published_at": "2026-12-17T17:45:23Z",
   "items_url": "data/topics/workplace.json",
-  "generated_at": "2026-12-17T16:52:20.822092Z",
+  "generated_at": "2026-12-17T17:57:10.704651Z",
   "items": [
+    {
+      "id": "story_214b1e9ba7cf",
+      "story_id": "story_214b1e9ba7cf",
+      "title": "使用点文件在云中自定义 GitHub Copilot",
+      "title_zh": "使用点文件在云中自定义 GitHub Copilot",
+      "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "summary": "现在，您可以将您的个人技能、自定义代理和自定义指令推送到您的点文件存储库，从而将它们引入云中的 Copilot。您的自定义将在整个云会话中跟随您...使用 dotfiles 在云中自定义 GitHub Copilot 的帖子首先出现在 GitHub 博客 上。",
+      "recommend_reason_zh": null,
+      "source": "GitHub Changelog",
+      "source_name": "GitHub Changelog",
+      "site_id": "official_ai",
+      "published_at": "2026-12-17T17:45:23Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_63214b8ee2bd",
       "story_id": "story_63214b8ee2bd",
@@ -92,8 +108,8 @@
       "curated": true
     },
     {
-      "id": "story_a183ecc637d2",
-      "story_id": "story_a183ecc637d2",
+      "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
+      "story_id": null,
       "title": "如何使用 evals 使 GitHub Copilot 更有效",
       "title_zh": "如何使用 evals 使 GitHub Copilot 更有效",
       "title_en": "How to use evals to make GitHub Copilot more effective",
@@ -1272,22 +1288,6 @@
       "source_name": "千问办公产品更新",
       "site_id": "official_ai",
       "published_at": "2026-12-06T00:00:00Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "0e7227a165ea85103dcc6f5581e87fee7fc1864d",
-      "story_id": null,
-      "title": "千问办公客户端更新：千问办公 2.4.6",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月05日",
-      "summary": "体验优化 迁移历史数据时，客户端会更清楚地说明任务归属，并在迁移开始前提示你再次核对。 按项目选择迁移时，如果本地项目仅属于一个身份且符合迁移条件，可以保留原项目 ID。原有会话和定时任务仍与该项目关联。 问题修复 修复了按不同身份分别管理数据时，部分操作会报错的问题。 修复了鸿蒙客户端切换浅色或深色主题后，窗口按钮颜色与主题不一致的问题。",
-      "recommend_reason_zh": null,
-      "source": "千问办公客户端更新",
-      "source_name": "千问办公客户端更新",
-      "site_id": "official_ai",
-      "published_at": "2026-12-05T00:00:00Z",
       "source_count": 1,
       "curated": true
     }
