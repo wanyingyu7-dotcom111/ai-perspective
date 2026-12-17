@@ -99,7 +99,7 @@ def test_dedupe_cap_per_account_and_preserve_other_accounts():
 def test_missing_search_does_not_claim_success():
     result = wechat.sync({"searches": [], "candidates": []}, snapshot(), NOW)
     assert not result["last_run"]["ok"]
-    assert len(result["last_run"]["errors"]) == 24
+    assert len(result["last_run"]["errors"]) == len(searches())
 
 
 def test_qwen_consumer_account_is_separate_from_the_research_lab(monkeypatch):
@@ -152,3 +152,17 @@ def test_verification_evidence_survives_normal_archive_projection(tmp_path):
     assert record["account_verified"] is True
     assert record["evidence_url"] == URL
     assert record["select_tier"] == "T1"
+
+
+def test_rejections_separate_from_discovery_failures():
+    from scripts.publish_wechat_snapshot import public_snapshot
+    reasons = ['account_mismatch', 'account_id_mismatch', 'future_publication_date']
+    candidates = [dict(company_id='deepseek', account_name='DeepSeek', url=URL+str(i)) for i in range(3)]
+    def reject(candidate, now):
+        raise ValueError(reasons[int(candidate['url'][-1])])
+    data = wechat.sync(dict(searches=searches(), candidates=candidates), snapshot(), NOW, reject)
+    run = data['last_run']
+    assert run['rejected'] == 3 and not run['errors'] and not run['verified']
+    run['rejection_counts']['PRIVATE'] = 1
+    clean = public_snapshot(data, NOW)
+    assert clean['last_run']['rejection_counts'] == dict.fromkeys(reasons, 1)
