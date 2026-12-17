@@ -24,7 +24,7 @@ except ModuleNotFoundError:
 
 SEARCH_URL = "https://mcp.exa.ai/mcp"
 RECENT_SEARCH_URL = SEARCH_URL + '?tools=web_search_advanced_exa'
-SITE_URL = "https://leaifish.github.io/ai-perspective/"
+SITE_URL = "https://wanyingyu7-dotcom111.github.io/ai-perspective/"
 URL_PATTERN = re.compile(r'https?://mp\.weixin\.qq\.com/s(?:/[A-Za-z0-9_-]+|\?[^\s<>"\\]+)')
 
 
@@ -119,11 +119,18 @@ def discover(now, *, search=search_articles, companies=None):
     return {"searches": [s for s, _ in checked], "candidates": [c for _, rows in checked for c in rows]}
 
 
-def aihot_candidates(now, *, companies=None, get=requests.get, max_pages=10, query=None):
+def aihot_candidates(now, *, companies=None, get=requests.get, max_pages=10, query=None, sleep=time.sleep):
     """Discover URLs only; publisher identity and dates still require original-page verification."""
     companies = targets() if companies is None else companies
     candidates, seen, counts = [], set(), {}
     cursor, pages, more = None, 0, True
+    retries_left = 2
+
+    def backoff(seconds):
+        nonlocal retries_left
+        retries_left -= 1
+        sleep(seconds)
+
     try:
         while more and pages < max_pages:
             params = {"mode": "all", "window": "7d", "by": "published", "limit": 100}
@@ -131,10 +138,15 @@ def aihot_candidates(now, *, companies=None, get=requests.get, max_pages=10, que
                 params['q'] = query
             if cursor:
                 params["cursor"] = cursor
-            response = get("https://aihot.news/api/v1/items", params=params,
-                headers={"User-Agent": "AI-News-Radar/0.8 aihot-api/2.0.0"}, timeout=(5, 25))
-            response.raise_for_status()
-            data = response.json()
+            def fetch_page():
+                response = get("https://aihot.news/api/v1/items", params=params,
+                    headers={"User-Agent": "AI-News-Radar/0.8 aihot-api/2.0.0"}, timeout=(5, 25))
+                response.raise_for_status()
+                return response
+
+            # Two extra attempts per query, shared across pages.
+            data = retry(fetch_page, attempts=1 + retries_left, sleep=backoff,
+                         extra_statuses=(522, 524)).json()
             if data.get("schemaVersion") != 1 or not isinstance(data.get("items"), list) or not isinstance(data.get("page"), dict):
                 raise ValueError("aihot_invalid_response")
             pages += 1
@@ -173,7 +185,9 @@ def aihot_candidates(now, *, companies=None, get=requests.get, max_pages=10, que
         return {"ok": True, "pages": pages, "truncated": more, "candidates": candidates}
     except (ValueError, requests.RequestException) as exc:
         return {"ok": False, "pages": pages, "truncated": more, "candidates": candidates,
-                "error": str(exc) if isinstance(exc, ValueError) else type(exc).__name__}
+                "error": (f"aihot_http_{exc.response.status_code}"
+                          if isinstance(exc, requests.HTTPError) and exc.response is not None
+                          else str(exc) if isinstance(exc, ValueError) else type(exc).__name__)}
 
 
 def verify_publication(snapshot, *, timeout=300, get=requests.get, clock=time.monotonic, sleep=time.sleep):
