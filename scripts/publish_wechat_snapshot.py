@@ -14,7 +14,7 @@ try:
 except ModuleNotFoundError:
     from wechat_sources import SCHEMA, eligible_rows, normalized_name, published_datetime, targets, canonical_url, canonical_evidence_url, retained_account_rows
 
-REPOSITORY = "git@github.com:LeaiFish/ai-perspective.git"
+REPOSITORY = "git@github.com:wanyingyu7-dotcom111/ai-perspective.git"
 SNAPSHOT = Path("data/bridge/wechat-accounts.json")
 ROOT = Path(__file__).resolve().parents[1]
 STATS = ("at", "ok", "searched_accounts", "candidates", "verified", "added", "covered_companies", "covered_accounts")
@@ -78,6 +78,12 @@ def public_snapshot(payload, now):
     for key in ('recent_24h', 'rejected'):
         if type(run.get(key)) is int and run[key] >= 0:
             stats[key] = run[key]
+    counts = run.get("rejection_counts")
+    if isinstance(counts, dict):
+        stats["rejection_counts"] = {
+            key: counts[key] for key in ("account_mismatch", "account_id_mismatch", "future_publication_date")
+            if type(counts.get(key)) is int and counts[key] >= 0
+        }
     if run.get('collection_state') in {'complete', 'partial', 'failed'}:
         stats['collection_state'] = run['collection_state']
     if isinstance(run.get('pilot_recent_7d'), dict):
