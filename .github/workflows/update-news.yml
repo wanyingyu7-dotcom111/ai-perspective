@@ -34,7 +34,7 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: "40 2 * * *"           # 公众号：北京时间每天 10:40，由云端采集和核验
+    - cron: "7 */4 * * *"           # 公众号：北京时间 00/04/08/12/16/20 点 07 分，由云端采集和核验
     # 全部 UTC，北京 = UTC+8。午后刷新换到 37 分，避开反复出现定时缺口的 23 分档。
     - cron: "23 1-3 * * 1-5"       # 北京工作日 09:23–11:23，每小时
     - cron: "37 5 * * *"           # 北京每天 13:37
@@ -77,7 +77,7 @@ jobs:
 
       - name: Discover and verify public WeChat articles
         id: wechat
-        if: github.event.schedule == '40 2 * * *' || inputs.refresh_wechat == true
+        if: github.event.schedule == '7 */4 * * *' || inputs.refresh_wechat == true
         run: |
           set +e
           python scripts/wechat_cloud.py --output "$RUNNER_TEMP/wechat-candidates.json"
@@ -288,7 +288,7 @@ jobs:
           import json, time
           from pathlib import Path
           import requests
-          base = "https://leaifish.github.io/ai-perspective/"
+          base = "https://wanyingyu7-dotcom111.github.io/ai-perspective/"
           expected = {
               "data/source-status.json": ("generated_at", json.loads(Path("data/source-status.json").read_text())["generated_at"]),
               "public-news.json": ("generatedAt", json.loads(Path("public-news.json").read_text())["generatedAt"]),
@@ -332,11 +332,13 @@ jobs:
           version = subprocess.check_output(['git', 'rev-parse', '--short', 'HEAD'], text=True).strip()
           deployed = '部署成功' if os.environ['DEPLOYMENT_OUTCOME'] == 'success' else '部署失败或未执行'
           state = {'complete': '采集完成', 'partial': '采集部分失败', 'failed': '采集不可用'}[run['collection_state']]
-          summary = f"公众号：搜索候选名 {run['searched_accounts']} 个，覆盖 {run['covered_companies']} 个机构/{run['covered_accounts']} 个实际账号，新增归档 {run['added']} 条（含历史），近24小时入池 {bridge.get('item_count', 0)} 条，正常剔除 {run.get('rejected', 0)} 条，{state}，{deployed}，版本 {version}。"
+          summary = f"公众号：搜索候选名 {run['searched_accounts']} 个，覆盖 {run['covered_companies']} 个机构/{run['covered_accounts']} 个实际账号，新增归档 {run['added']} 条（含历史），留存 {bridge.get('item_count', 0)} 条，近24小时入池 {bridge.get('recent_window_item_count', '未知')} 条，正常剔除 {run.get('rejected', 0)} 条，{state}，{deployed}，版本 {version}。"
           print(summary)
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as handle:
               handle.write(summary + '\n')
               handle.write('试点账号近7日有效文章数：' + json.dumps(run.get('pilot_recent_7d', {}), ensure_ascii=False) + '\n')
+              if run.get('rejection_counts'):
+                  handle.write('剔除原因：' + json.dumps(run['rejection_counts'], ensure_ascii=False) + '\n')
               if run.get('search_errors'):
                   handle.write('搜索失败详情：' + json.dumps(run['search_errors'], ensure_ascii=False) + '\n')
               if run.get('errors'):
