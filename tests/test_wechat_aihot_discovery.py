@@ -31,6 +31,26 @@ def test_aggregator_failure_is_reported_and_does_not_trigger_paid_or_legacy_fall
     def get(url, **kwargs):
         calls.append(url)
         raise requests.Timeout()
-    result = aihot_candidates(NOW, companies={'qwen': ['千问APP']}, get=get)
+    delays = []
+    result = aihot_candidates(NOW, companies={'qwen': ['千问APP']}, get=get, sleep=delays.append)
+    assert delays == [2, 8]
     assert not result['ok'] and result['error'] == 'Timeout' and not result['candidates']
-    assert calls == ['https://aihot.news/api/v1/items']
+    assert calls == ['https://aihot.news/api/v1/items'] * 3
+
+
+def test_aihot_retry_budget_and_http_diagnostics():
+    def simulate(codes):
+        delays = []
+        def get(url, **kwargs):
+            r = requests.Response()
+            r.status_code = next(codes)
+            r._content = b'{"schemaVersion":1,"page":{"hasMore":false},"items":[]}'
+            r._content_consumed = True
+            return r
+        return aihot_candidates(NOW, get=get, sleep=delays.append), delays
+    result, delays = simulate(iter([522, 200]))
+    assert result["ok"] and delays == [2]
+    result, delays = simulate(iter([522, 524, 502]))
+    assert result["error"] == "aihot_http_502" and delays == [2, 8]
+    result, delays = simulate(iter([403]))
+    assert result["error"] == "aihot_http_403" and not delays
