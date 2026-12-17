@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 import html
@@ -326,7 +327,9 @@ def sync(payload, existing, now, verifier=verify_candidate, expected_accounts=No
                 "covered_companies": sum(bool(rows) for rows in accounts.values()),
                 "covered_accounts": len(covered_accounts),
                 "verified": verified, "added": added, "recent_24h": fresh,
-                "rejected": len(rejected), "pilot_recent_7d": pilot_recent, "errors": errors}}
+                "rejected": len(rejected),
+                "rejection_counts": dict(Counter(r["error"] for r in rejected)),
+                "pilot_recent_7d": pilot_recent, "errors": errors}}
 
 
 def load_radar_rows(path, now, window_hours=24):
@@ -360,7 +363,7 @@ def load_radar_rows(path, now, window_hours=24):
         status.update(item_count=len(rows), recent_window_item_count=recent_count,
                       historical_item_count=len(rows) - recent_count,
                       undated_count=missing_date, future_date_count=future_date, stale=stale,
-                      discovery={key: last_run.get(key) for key in ("at", "ok", "searched_accounts", "candidates", "verified", "added", "covered_companies", "covered_accounts", 'recent_24h', 'rejected', 'pilot_recent_7d', 'collection_state', 'collector', 'coverage_complete', 'account_coverage')},
+                      discovery={key: last_run.get(key) for key in ("at", "ok", "searched_accounts", "candidates", "verified", "added", "covered_companies", "covered_accounts", 'recent_24h', 'rejected', 'rejection_counts', 'pilot_recent_7d', 'collection_state', 'collector', 'coverage_complete', 'account_coverage')},
                       failed_candidates=len(last_run.get("errors", [])), ok=last_run.get("ok") is True and not stale,
                       error="wechat_snapshot_stale" if stale else (None if last_run.get("ok") is True else "wechat_discovery_incomplete"))
         return rows, status
