@@ -4,53 +4,54 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-17T15:06:15.509535Z",
+  "generated_at": "2026-12-17T16:52:20.822092Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
-  "story_count": 1758,
-  "unique_story_count": 1718,
+  "story_count": 2104,
+  "unique_story_count": 1751,
   "counts": {
     "by_company_topic": {
-      "anthropic": 264,
-      "apple": 28,
+      "anthropic": 312,
+      "apple": 29,
       "cursor": 2,
-      "deepseek": 61,
-      "doubao": 28,
-      "google-gemini": 213,
-      "huggingface": 18,
-      "hunyuan": 8,
-      "kimi": 17,
-      "meta-llama": 10,
-      "microsoft": 31,
-      "minimax": 18,
-      "nvidia": 67,
-      "openai": 329,
-      "openrouter": 11,
-      "perplexity": 17,
-      "qwen": 22,
-      "xai": 16,
-      "zhipu": 4
+      "deepseek": 69,
+      "doubao": 37,
+      "google-gemini": 270,
+      "huggingface": 22,
+      "hunyuan": 11,
+      "kimi": 20,
+      "meta-llama": 14,
+      "microsoft": 37,
+      "minimax": 26,
+      "nvidia": 81,
+      "openai": 381,
+      "openrouter": 12,
+      "perplexity": 23,
+      "qwen": 25,
+      "xai": 18,
+      "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 367,
-      "monetization": 54,
-      "product-entry": 40,
-      "workplace": 69
+      "agent-ecosystem": 440,
+      "monetization": 58,
+      "product-entry": 44,
+      "workplace": 81
     },
     "by_importance_label": {
-      "值得关注": 1378,
-      "多源热议": 42,
-      "官方更新": 181,
-      "行业动态": 157
+      "值得关注": 1650,
+      "多源热议": 47,
+      "官方更新": 218,
+      "行业动态": 189
     },
     "by_source_count_bucket": {
-      "1": 1646,
-      "2": 66,
-      "3+": 46
+      "1": 1978,
+      "2": 74,
+      "3+": 52
     }
   },
   "top_stories": [
@@ -107,6 +108,21 @@
         "openai"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_a75c5b96f3c7",
+      "title": "Replit Cloud Agents 现在通过 OpenAI Daybreak Trusted Access 确保您的应用程序安全 / Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
+      "url": "https://replit.com/blog/openai-daybreak-early-access",
+      "importance_score": 0.8557,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_a33063b1d87e",
@@ -274,6 +290,19 @@
       "source_count": 1,
       "archive_date": "2026-12-16",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c7b4af000ea9",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "importance_score": 0.8211,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "huggingface"
+      ],
       "lens_topics": []
     },
     {
@@ -557,30 +586,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_06b1d5da04a1",
-      "title": "OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力 / OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "importance_score": 0.812,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_17183ab85385",
-      "title": "2026 年最佳 AI UGC 视频广告生成器：Avatars 与 Video Recast / Best AI UGC Video Ad Generators in 2026: Avatars vs Video Recast",
-      "url": "https://viggle.ai/blog/best-ai-ugc-video-ad-generators",
-      "importance_score": 0.8116,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [],
-      "lens_topics": []
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schema": "wechat_accounts_v1",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "accounts": {
     "doubao": [
       {
         "title": "火山引擎打造Agent-Native Cloud，云基础设施面向Agent全面升级",
         "account_name": "火山引擎",
         "published": "2026-12-17T10:17:00Z",
-        "verified_at": "2026-12-17T12:19:53.370484Z",
+        "verified_at": "2026-12-17T16:48:05.270891Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/D0E62fbOrDrtx8qHD8FX2w",
         "url": "https://mp.weixin.qq.com/s/D0E62fbOrDrtx8qHD8FX2w",
@@ -37,7 +37,7 @@
         "title": "火山Managed Agents：让企业Agent即刻上云，驱动规模化应用",
         "account_name": "火山引擎",
         "published": "2026-12-17T07:00:00Z",
-        "verified_at": "2026-12-17T12:19:53.370484Z",
+        "verified_at": "2026-12-17T16:48:05.270891Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/MvQ2vfJhgR0aFXB6tz2-pg",
         "url": "https://mp.weixin.qq.com/s/MvQ2vfJhgR0aFXB6tz2-pg",
@@ -47,7 +47,7 @@
         "title": "知识引擎 veKnow：一个聪明智能体背后的底座支撑",
         "account_name": "火山引擎",
         "published": "2026-12-17T04:17:00Z",
-        "verified_at": "2026-12-17T12:19:53.370484Z",
+        "verified_at": "2026-12-17T16:48:05.270891Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/pbHf3HLdJKbp9RPjaB-pZw",
         "url": "https://mp.weixin.qq.com/s/pbHf3HLdJKbp9RPjaB-pZw",
@@ -754,7 +754,7 @@
         "title": "破晓智能🤝百度智能云：2.15倍训练提速，让机器人更快练出“手感”",
         "account_name": "百度智能云",
         "published": "2026-12-17T12:18:00Z",
-        "verified_at": "2026-12-17T13:04:19.857477Z",
+        "verified_at": "2026-12-17T16:48:05.270891Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/DUKouo3ncEDgy9IQZ6OMEA",
         "url": "https://mp.weixin.qq.com/s/DUKouo3ncEDgy9IQZ6OMEA",
@@ -1434,17 +1434,17 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-17T13:04:19.857477Z",
+    "at": "2026-12-17T16:48:05.270891Z",
     "ok": false,
-    "searched_accounts": 55,
-    "candidates": 201,
-    "verified": 32,
-    "added": 32,
+    "searched_accounts": 56,
+    "candidates": 171,
+    "verified": 4,
+    "added": 0,
     "covered_companies": 13,
     "covered_accounts": 17,
     "errors": [
       {
-        "error": "search_rate_limited"
+        "error": "discovery_failed"
       },
       {
         "error": "discovery_failed"
@@ -1457,10 +1457,10 @@
       }
     ],
     "collector": "public_search",
-    "recent_24h": 15,
-    "rejected": 168,
+    "recent_24h": 11,
+    "rejected": 165,
     "rejection_counts": {
-      "account_mismatch": 168
+      "account_mismatch": 165
     },
     "collection_state": "partial",
     "pilot_recent_7d": {
