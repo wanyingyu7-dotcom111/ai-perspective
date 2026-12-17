@@ -3,13 +3,13 @@
   "name": "MiniMax",
   "description": "MiniMax 的模型与产品：M 系列、语音与多模态、海螺视频与商业化进展。",
   "group": "company",
-  "item_count": 94,
-  "listed_count": 94,
-  "recent_item_count": 77,
+  "item_count": 98,
+  "listed_count": 98,
+  "recent_item_count": 81,
   "latest_title": "Issue 121 11-13 BestBlogs.dev Issue #121: How to Run for the Long Haul BestBlogs Weekly 11-13 Hey there! Welcome to BestBlogs.dev Issue #121. A purchase order sits waiting for approval for three days. By the time the manager signs off, the supplier has changed the price. Kiran Prakash uses this example to show what happens when agents take on work that spans days and teams. A system needs to remember where it left off and decide whether yesterday's decision still holds. This week's issue, How to Run for the Long Haul, follows that order into four questions: how work resumes, how experience carries forward, when people step in, and how to choose models and infrastructure you can afford to keep running. We spent this week working on Dujian, including support for local payments in China and WeChat QR-code sign-in. When it comes to reading for the long haul, I like starting with a question I keep coming back to. I'll read a little today, then come back in a few days to see what else there is to learn. If you've got a question like that, come browse dujian.net and see if you find a piece that makes you want to keep reading. I'd love to hear how it goes. Here are 10 highlights worth your attention this week: 🏃 An approval is still pending when the worker restarts. Writing on martinfowler.com, Kiran Prakash uses stock replenishment to explain durable execution . Record the results of completed steps, replay the workflow on recovery, and give the purchase order a key the supplier can use to detect duplicates. Modal co-founder Erik Bernhardsson adds a runtime pattern: keep the controller alive and start or retire isolated sandboxes as needed. The two pieces show how recovery and isolation can be designed independently. 🛠️ What does it take to delegate a job for six weeks? OpenAI's Codex case breaks continuous integration work into investigating failures, validating fixes, and escalating when needed. In a complementary talk, Anthropic's Lydia Hallie shows how she would supervise multiple Claude Code sessions with permissions, sandboxes, and tests at points where the risks warrant them. One talk helps you decide what to hand off. The other helps you decide what to check. 🧠 What should survive a session? Anthropic's agent memory research separates raw transcripts, notes, organized knowledge, and preloaded context. It also experiments with having agents review their work between sessions and distill findings worth using again. The decomposition makes memory something engineers can test component by component and helps them ask when past experience still applies. 🔁 Make prompt tuning an experiment you can review. Alibaba's engineering blog surveys four recursive self-improvement frameworks that tackle how to screen changes, test generalization, and carry useful lessons forward. Tencent's input-method team puts the idea to work in a coherence-labeling task. In one run on 611 evaluation examples , its problem-detection F1 rose from 82.78% to 89.89% . Read the evaluation setup and failure cases alongside the headline gain. 🤝 Once individuals can produce work faster, how does the team keep up? Tencent Video feeds verified lessons from operations, coding, and on-call back into shared knowledge. An Alibaba case brings requirements, debugging, and verification into the same workspace. And Tmall engineer Shumu sketches a digital colleague that aligns context and routes work . Together they show what a team needs for work to survive a handoff. 📏 How do you tell whether the effort improved delivery? Salesforce describes replaying historical tasks to test new models and asking agents to validate changes with positive and negative test cases. Tencent Research Institute's Wang Qiang widens the frame to time saved and business results . Read them together for ways to evaluate everything from a code change to a business process. ⚙️ One workflow can call for different models. Google uses Gemini 4 Hydrogen to show how Antigravity can split everyday execution and deeper reasoning. Anthropic's Claude Fable 5.2 and Mythos 5.2 launch reports internal experiments on demanding software and research tasks and explains the different access arrangements. Look at workload difficulty, cost, and access limits as separate parts of a model choice. 🎨 The first image is often followed by rounds of revisions. Seedream 5.5 emphasizes keeping unedited details stable and producing transparent assets. Ifanr tests the open-weight MiniMax H3 Image with exploded diagrams, small print, and multiple reference images. Both pieces suggest tests a design team can run with its own material to see whether a result holds up through editing, compositing, and delivery. 🏗️ Control over a deployment comes with a bill. Arthur Mensch tells 20VC how model supply chains and compute constraints shape what enterprises can run themselves. On a16z, Mike Volpi draws on the fiber buildout to discuss GPU depreciation and data-center networking. Their two vantage points offer ways to think about costs that outlast a single model cycle. 🧭 When answers are everywhere, who gets to decide what comes next? Facebook's Your Algorithm brings preferences written in everyday language into its recommendations. On the Zhi Xing Xiao Jiu Guan podcast, host Yubai and flomo co-founder Shaonan talk about using specific questions and personal notes to decide what deserves attention. Both make a fitting end to the issue: start with a question you'll want to keep asking. Hope this issue sparks some new ideas. Stay curious, and see you next week! 11-13 Read →",
   "latest_published_at": "2026-12-17T12:22:39.491962Z",
   "items_url": "data/topics/minimax.json",
-  "generated_at": "2026-12-17T12:22:39.491962Z",
+  "generated_at": "2026-12-17T13:08:06.980110Z",
   "items": [
     {
       "id": "story_1274bf877001",
@@ -204,6 +204,38 @@
       "curated": true
     },
     {
+      "id": "c99929880f5028046eca0e169d798bc525d9a018",
+      "story_id": null,
+      "title": "MiniMax 自部署 DeepSeek V4.1 Flash 1214 正式上线",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://mp.weixin.qq.com/s/yLXeZeFQT92hgd_L92ntuw",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "公众号：MiniMax 稀宇科技",
+      "source_name": "公众号：MiniMax 稀宇科技",
+      "site_id": "wechat_bridge",
+      "published_at": "2026-12-14T23:04:00Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
+      "id": "03495d5d4eba13df61c38455950b16c0303c5379",
+      "story_id": null,
+      "title": "MiniMax Sparse Attention 2：从硬件第一性原理到超长上下文训推与 Agent RL 系统",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://mp.weixin.qq.com/s/gtyUV1xXc3Cbj39qs7gCFQ",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "公众号：MiniMax 稀宇科技",
+      "source_name": "公众号：MiniMax 稀宇科技",
+      "site_id": "wechat_bridge",
+      "published_at": "2026-12-14T23:04:00Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
       "id": "242adc7f31e8e61e2151643d3d5c62bf98bd514f",
       "story_id": null,
       "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
@@ -252,6 +284,22 @@
       "curated": true
     },
     {
+      "id": "1bc8bd2a86eb2c3f957cb1f2a1dda478dd3dce93",
+      "story_id": null,
+      "title": "MiniMax 订阅上线 DeepSeek Flash，为开发者提供极致体验",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "公众号：MiniMax 稀宇科技",
+      "source_name": "公众号：MiniMax 稀宇科技",
+      "site_id": "wechat_bridge",
+      "published_at": "2026-12-13T08:04:00Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
       "id": "4a80434b2990f86d83fda4faa2e08062f462418b",
       "story_id": null,
       "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练",
@@ -282,6 +330,22 @@
       "published_at": "2026-12-11T13:45:07Z",
       "source_count": 1,
       "curated": false
+    },
+    {
+      "id": "ad3d71d0c6dd4967b6c431b82422cd39041c9cc0",
+      "story_id": null,
+      "title": "探索前沿智能：MiniMax 内部模型（MIM）开启小范围内测",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://mp.weixin.qq.com/s/nM4DLy8N6tA2kxv5KcTRiA",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "公众号：MiniMax 稀宇科技",
+      "source_name": "公众号：MiniMax 稀宇科技",
+      "site_id": "wechat_bridge",
+      "published_at": "2026-12-11T03:46:00Z",
+      "source_count": 1,
+      "curated": true
     },
     {
       "id": "c0b8b8b8e8fb3943eab8611077c32eadd02338fb",

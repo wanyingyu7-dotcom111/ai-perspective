@@ -4,53 +4,53 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-17T12:22:39.491962Z",
+  "generated_at": "2026-12-17T13:08:06.980110Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17"
   ],
-  "story_count": 1761,
-  "unique_story_count": 1704,
+  "story_count": 1765,
+  "unique_story_count": 1722,
   "counts": {
     "by_company_topic": {
-      "anthropic": 270,
-      "apple": 29,
+      "anthropic": 268,
+      "apple": 28,
       "cursor": 3,
       "deepseek": 62,
-      "doubao": 27,
-      "google-gemini": 209,
+      "doubao": 29,
+      "google-gemini": 211,
       "huggingface": 18,
       "hunyuan": 8,
-      "kimi": 19,
+      "kimi": 18,
       "meta-llama": 10,
       "microsoft": 31,
       "minimax": 18,
-      "nvidia": 67,
+      "nvidia": 66,
       "openai": 337,
       "openrouter": 11,
       "perplexity": 16,
       "qwen": 22,
-      "xai": 15,
+      "xai": 16,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 367,
-      "monetization": 58,
+      "agent-ecosystem": 368,
+      "monetization": 55,
       "product-entry": 40,
-      "workplace": 71
+      "workplace": 70
     },
     "by_importance_label": {
       "值得关注": 1382,
-      "多源热议": 42,
-      "官方更新": 175,
-      "行业动态": 162
+      "多源热议": 41,
+      "官方更新": 181,
+      "行业动态": 161
     },
     "by_source_count_bucket": {
-      "1": 1647,
+      "1": 1652,
       "2": 68,
-      "3+": 46
+      "3+": 45
     }
   },
   "top_stories": [
@@ -58,7 +58,7 @@
       "story_id": "story_359ddcdcf3b2",
       "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "importance_score": 0.8892,
+      "importance_score": 0.8877,
       "importance_label": "官方更新",
       "source_count": 4,
       "archive_date": "2026-12-17",
@@ -149,7 +149,7 @@
       "story_id": "story_d493a0f05097",
       "title": "我们如何构建符合我们公司价值观的 AI SDR / How we built an AI SDR that aligns with our company values",
       "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values",
-      "importance_score": 0.8337,
+      "importance_score": 0.8319,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-17",
@@ -157,19 +157,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_fbe6f1e9b1c5",
-      "title": "利用 Gemini Titanium 推进前沿网络防御 / Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "importance_score": 0.8311,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-17",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_6e623f569900",
@@ -185,6 +172,19 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_fbe6f1e9b1c5",
+      "title": "利用 Gemini Titanium 推进前沿网络防御 / Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "importance_score": 0.8297,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_03e528160c5a",
@@ -212,22 +212,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_63214b8ee2bd",
-      "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-      "importance_score": 0.8251,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_539bdae96e05",
       "title": "Muse 现已登陆印度，将人们与他们喜爱和日常使用的品牌联系起来 / Muse is Now in India and Connects People with the Brands they Love and Use Daily",
       "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily",
@@ -239,6 +223,22 @@
         "meta-llama"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_63214b8ee2bd",
+      "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "importance_score": 0.8234,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
     },
     {
       "story_id": "story_c047b0ceac2b",
@@ -256,19 +256,6 @@
       ]
     },
     {
-      "story_id": "story_ca49fb5feb6d",
-      "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "importance_score": 0.8225,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_387b5800afc9",
       "title": "n8n 企业助手：更多构建者，相同治理 / n8n Assistant for Enterprise: more builders, same governance",
       "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2",
@@ -280,77 +267,16 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_7a822443bfd8",
-      "title": "Luma Agents 如何在整个创意项目中保持角色的一致性 / How Luma Agents keep a character consistent across a full creative project",
-      "url": "https://lumalabs.ai/news/how-luma-agents-keep-a-character-consistent",
-      "importance_score": 0.8213,
+      "story_id": "story_ca49fb5feb6d",
+      "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "importance_score": 0.8209,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_fcd49398bc5e",
-      "title": "Salesforce在2026飞天大会上：从使用AI到将工作交给AI / Salesforce at the 2026 Apsara Conference: From Using AI to Delegating Work to AI",
-      "url": "https://www.alibabacloud.com/blog/salesforce-at-the-2026-apsara-conference-from-using-ai-to-delegating-work-to-ai_603905",
-      "importance_score": 0.8205,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_a060bb728ae9",
-      "title": "AI越强大，就越需要CRM：阿里云峰会上的Salesforce解锁代理增长引擎 / The More Powerful AI Gets, the More You Need CRM: Salesforce on Alibaba Cloud Summit Unlocks the Agentic Growth Engine",
-      "url": "https://www.alibabacloud.com/blog/the-more-powerful-ai-gets-the-more-you-need-crm-salesforce-on-alibaba-cloud-summit-unlocks-the-agentic-growth-engine_603906",
-      "importance_score": 0.8205,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_6ff91779fbc8",
-      "title": "进博会回顾 | AI CRM创新、行业洞察、展会亮点：重温Salesforce进博会精彩瞬间 / CIIE Recap | AI CRM Innovation, Industry Insights, and Highlights from the Show: Reliving Salesforce’s CIIE Moments",
-      "url": "https://www.alibabacloud.com/blog/ciie-recap-%7C-ai-crm-innovation-industry-insights-and-highlights-from-the-show-reliving-salesforce%E2%80%99s-ciie-moments_603908",
-      "importance_score": 0.8205,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_4343fa150c7a",
-      "title": "阿里巴巴 Qoder 被 Forrester AI 编码报告评为领导者，在 11 项标准中获得最高分 / Alibaba's Qoder Named a Leader in Forrester AI Coding Report, Earning Top Scores in 11 Criteria",
-      "url": "https://www.alibabacloud.com/blog/alibabas-qoder-named-a-leader-in-forrester-ai-coding-report-earning-top-scores-in-11-criteria_603910",
-      "importance_score": 0.8205,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_0f5be73787ab",
-      "title": "Kafka Beyond Messaging: Alibaba Cloud Launches a Streaming-Compute-Lake Real-Time Data Platform for AI",
-      "url": "https://www.alibabacloud.com/blog/kafka-beyond-messaging-alibaba-cloud-launches-a-streaming-compute-lake-real-time-data-platform-for-ai_603909",
-      "importance_score": 0.8205,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
+      "company_topics": [
+        "openai"
+      ],
       "lens_topics": []
     },
     {
@@ -368,6 +294,19 @@
       ]
     },
     {
+      "story_id": "story_7a822443bfd8",
+      "title": "Luma Agents 如何在整个创意项目中保持角色的一致性 / How Luma Agents keep a character consistent across a full creative project",
+      "url": "https://lumalabs.ai/news/how-luma-agents-keep-a-character-consistent",
+      "importance_score": 0.8196,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_2023182472d3",
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -378,6 +317,67 @@
       "company_topics": [
         "openai"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_fcd49398bc5e",
+      "title": "Salesforce在2026飞天大会上：从使用AI到将工作交给AI / Salesforce at the 2026 Apsara Conference: From Using AI to Delegating Work to AI",
+      "url": "https://www.alibabacloud.com/blog/salesforce-at-the-2026-apsara-conference-from-using-ai-to-delegating-work-to-ai_603905",
+      "importance_score": 0.8189,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_a060bb728ae9",
+      "title": "AI越强大，就越需要CRM：阿里云峰会上的Salesforce解锁代理增长引擎 / The More Powerful AI Gets, the More You Need CRM: Salesforce on Alibaba Cloud Summit Unlocks the Agentic Growth Engine",
+      "url": "https://www.alibabacloud.com/blog/the-more-powerful-ai-gets-the-more-you-need-crm-salesforce-on-alibaba-cloud-summit-unlocks-the-agentic-growth-engine_603906",
+      "importance_score": 0.8189,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_6ff91779fbc8",
+      "title": "进博会回顾 | AI CRM创新、行业洞察、展会亮点：重温Salesforce进博会精彩瞬间 / CIIE Recap | AI CRM Innovation, Industry Insights, and Highlights from the Show: Reliving Salesforce’s CIIE Moments",
+      "url": "https://www.alibabacloud.com/blog/ciie-recap-%7C-ai-crm-innovation-industry-insights-and-highlights-from-the-show-reliving-salesforce%E2%80%99s-ciie-moments_603908",
+      "importance_score": 0.8189,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_4343fa150c7a",
+      "title": "阿里巴巴 Qoder 被 Forrester AI 编码报告评为领导者，在 11 项标准中获得最高分 / Alibaba's Qoder Named a Leader in Forrester AI Coding Report, Earning Top Scores in 11 Criteria",
+      "url": "https://www.alibabacloud.com/blog/alibabas-qoder-named-a-leader-in-forrester-ai-coding-report-earning-top-scores-in-11-criteria_603910",
+      "importance_score": 0.8189,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_0f5be73787ab",
+      "title": "Kafka Beyond Messaging: Alibaba Cloud Launches a Streaming-Compute-Lake Real-Time Data Platform for AI",
+      "url": "https://www.alibabacloud.com/blog/kafka-beyond-messaging-alibaba-cloud-launches-a-streaming-compute-lake-real-time-data-platform-for-ai_603909",
+      "importance_score": 0.8189,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -430,22 +430,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_53c23b79778e",
-      "title": "GitHub Copilot 应用程序中的 MCP 应用程序 / MCP Apps in the GitHub Copilot app",
-      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
-      "importance_score": 0.8157,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_05328842237c",
       "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
       "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
@@ -475,6 +459,22 @@
         "microsoft"
       ],
       "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_53c23b79778e",
+      "title": "GitHub Copilot 应用程序中的 MCP 应用程序 / MCP Apps in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "importance_score": 0.8143,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
         "workplace"
       ]
     },

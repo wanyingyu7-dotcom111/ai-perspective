@@ -9,7 +9,7 @@
   "latest_title": "Issue 120 11-06 BestBlogs.dev Issue #120: Handing Off the Work BestBlogs Weekly 11-06 Welcome to BestBlogs.dev Issue #120. A Xiaohongshu testing agent checked an interface and found that everything looked right. The team later realized nobody had checked whether the message actually arrived. Last week we talked about when it pays to slow down. This week that missed check gives us a practical follow-up. When we hand off a task, how do we know it’s done, and when should the decision come back to us? I’d start with three pairings. Read OpenAI’s separate tests for security capability and scope alongside Qwen’s flight-delay claim, where the assistant had to keep the user’s goal in view. Then look at what happens as work piles up. DeepSeek and OpenAI tackle coordination and Git traffic, while Taobao, Xiaohongshu, and Baidu show how teams check what agents actually did. Finally, Jeff Dean and Fei-Fei Li take the question into science. Once a system can schedule the next experiment, someone still has to decide what is worth trying and what evidence would count. Last week I introduced Dujian, our Chinese-language reading product. This week, try it with one question you’d like to follow. For example, how are teams using AI coding tools, what does it cost, and how do they verify the work? Dujian will put together a sample issue with links to the original sources. Read it first, narrow the focus if you need to, and start the private column when it feels right. If you already have an active BestBlogs Pro membership, sign in to Dujian with your existing account. If you joined before October 1, 2026 and received an invitation for 14 days of Pro, use the invited account to check your eligibility and claim deadline at https://dujian.net/pro-recall . Here are 10 highlights from the week. 🛡️ Define the job and the permission separately. OpenAI reports that GPT-6 Cyber’s success rate on ExploitGym rose from 32.1% to 48.5%. In a separate test without its deployment prompt, the model avoided exploiting out-of-scope services in 99.93% of trials. The evaluations answer different questions. For a security agent, specify what it must accomplish and which systems it may touch, then test how it responds to a shortcut outside that scope. 🎨 Try a model on one piece of actual work. iFanr made a looping GIF out of a blue fish and explains the trade-off between faster generation and consistency across edits in Images 2.6. Meituan turns failures into reproducible long tasks for LongCat-2.5, while Tencent’s Hy4 puts vision and computer use to work in settings including finance and office tasks. Try an asset or workflow of your own and watch where the model loses details, causes rework, or asks for help. 💸 Price the finished job. imec compares APIs, rented GPUs, and owned hardware for long-running coding tasks. Memory, concurrency, and utilization can shift the answer. In LangChain’s browser test set, Stagehand completed 90% of tasks for $1.98 in total, versus 78% for $26.71 with Playwright MCP. The figures belong to those tests. You can use the same method. Compare at a similar quality level, then count waiting and retries. 🔀 Let parallel work interrupt people less often. DeepSeek’s architecture proposal splits message routing, task execution, and the job of watching for stalls. On a personal scale, Kazike brings schedules, external events, and local CI through one dispatcher, then asks for decisions in Feishu cards. Read them together and look at what the system can coordinate in the background and what a person needs to see before making a call. 🏗️ Expect the repository to feel the pressure. OpenAI built Pando to handle pushes from many coding agents. It reduces coordination with causal consistency and reuses Git data to speed up reads. In a different setting, Microsoft’s Stephen Toub describes moving the Copilot runtime to Rust in stages, with independent end-to-end checks for parity. One case is about throughput, the other about compatibility. Both start by deciding what behavior must survive the change. 🔍 Follow the check all the way to the outcome. Alipay reports 32 requirements delivered with AI coding in the lead during the 2026 midyear sale, alongside substantial manual clarification. Taobao puts compilation and prerequisite checks in code and gives the agent real-device evidence for fixes. Xiaohongshu’s missed message shows why the final business action needs its own check. Context, device behavior, and delivery records catch different failures. 🧯 Make failures possible to replay. Baidu’s SRE team separates production agents from debugging sandboxes and uses execution records to reproduce failures and test new versions. Tencent’s organizational cases add the handoff between teams. Once someone has made a workflow work, others need enough context and a method they can reuse. When something fails, can the next person find the configuration, reproduce the issue, and decide how to recover? 🗝️ Keep goals, records, and approvals with the user. Qwen’s Jiang Guanjun recounts a flight-delay claim where the user wanted cash. The phone feature, then in testing, could change its approach while respecting the goal and leaving key actions for confirmation. Supabase’s Paul Copplestone asks what happens to personal records when users switch assistants. Together the interviews help define what the assistant can handle and what should travel with the person. 📊 Measure the outcome you actually care about. Wispr Flow saw organic views fall short on conversions, then changed how it recruited and paid creators, including an earnings floor. At Stanford HAI, Jeff Dean and Fei-Fei Li distinguish improving the object of an experiment from improving the system proposing the experiments. In both cases, faster work or more output still leaves an important question. What would show that the original problem was solved? 🧭 Practice the decisions you want to keep making. Wharton’s Ethan Mollick asks students to tackle problems from industries they know, using AI for projects once beyond their means while keeping space for independent ideas and important choices. Pick one task you might hand off and write down what counts as done, what the system can touch, and when it should come back to you. Then decide where to start. I hope this week’s picks give you something new to think about. Stay curious, and see you next week. 11-06 Read →",
   "latest_published_at": "2026-12-17T12:22:39.491962Z",
   "items_url": "data/topics/qwen.json",
-  "generated_at": "2026-12-17T12:22:39.491962Z",
+  "generated_at": "2026-12-17T13:08:06.980110Z",
   "items": [
     {
       "id": "story_98f32dc5ecb7",
@@ -284,13 +284,13 @@
       "curated": false
     },
     {
-      "id": "095f2b960c7cf37bb0f7aad4d2409a38038027f0",
+      "id": "10f743dde62f48999c666447c52059cedb357a5d",
       "story_id": null,
       "title": "Apple 智能正式向中国用户推出，支持接入阿里巴巴千问",
       "title_zh": null,
       "title_en": null,
-      "url": "https://mp.weixin.qq.com/s/WR1AoCDOMC5l3HI64t7V724ZDFLAoZ9aN5r8DYKFRRCSf5aw6qSDgJ7ja6SNCqN7JSFaeADB94L",
-      "summary": "",
+      "url": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw",
+      "summary": "12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。 用户在系统设置中启用千问后可用已有账户或“通过 Apple 登录”，系统发送问题、照片或文档前会先征得同意；写作工具支持起草文字和生成图片，点击回答中的千问图标可在千问 App 继续对话。",
       "recommend_reason_zh": null,
       "source": "公众号：千问APP",
       "source_name": "公众号：千问APP",
@@ -300,13 +300,13 @@
       "curated": true
     },
     {
-      "id": "10f743dde62f48999c666447c52059cedb357a5d",
+      "id": "095f2b960c7cf37bb0f7aad4d2409a38038027f0",
       "story_id": null,
       "title": "Apple 智能正式向中国用户推出，支持接入阿里巴巴千问",
       "title_zh": null,
       "title_en": null,
-      "url": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw",
-      "summary": "12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。 用户在系统设置中启用千问后可用已有账户或“通过 Apple 登录”，系统发送问题、照片或文档前会先征得同意；写作工具支持起草文字和生成图片，点击回答中的千问图标可在千问 App 继续对话。",
+      "url": "https://mp.weixin.qq.com/s/WR1AoCDOMC5l3HI64t7V724ZDFLAoZ9aN5r8DYKFRRCSf5aw6qSDgJ7ja6SNCqN7JSFaeADB94L",
+      "summary": "",
       "recommend_reason_zh": null,
       "source": "公众号：千问APP",
       "source_name": "公众号：千问APP",
