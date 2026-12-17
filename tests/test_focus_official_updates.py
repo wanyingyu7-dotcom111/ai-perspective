@@ -17,9 +17,9 @@ SPEC = next(s for s in SOURCES if s['id'] == 'official_focus_xai')
 def test_cards_never_borrow_neighbour_date_or_follow_offsite_links():
     html = '''<div><a href="/news/undated"><h2>Grok undated</h2></a>
     <a href="/news/sales"><h2>Grok Shared Bots</h2><time datetime="2026-10-27">Oct 27, 2026</time></a>
-    <a href="https://x.ai.attacker.test/news/fake"><h2>Grok fake</h2><time datetime="2026-10-27"></time></a></div>'''
+    <a href="https://spacexsi.com.attacker.test/news/fake"><h2>Grok fake</h2><time datetime="2026-10-27"></time></a></div>'''
     rows = card_rows(BeautifulSoup(html, 'html.parser'), SPEC)
-    assert [(r['title'], r['url']) for r in rows] == [('Grok Shared Bots', 'https://x.ai/news/sales')]
+    assert [(r['title'], r['url']) for r in rows] == [('Grok Shared Bots', 'https://spacexsi.com/news/sales')]
 
 
 def test_structured_publication_date_is_preserved_and_modified_date_is_not_publication():
