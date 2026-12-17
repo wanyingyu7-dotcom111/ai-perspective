@@ -1,4 +1,4 @@
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 import json
 import requests
 import pytest
@@ -98,3 +98,29 @@ def test_recent_24h_is_not_the_number_of_newly_archived_posts():
     run = sources.sync(data, None, NOW, verifier=verify)['last_run']
     assert run['added'] == 1 and run['recent_24h'] == 0
     assert run['pilot_recent_7d']['千问APP'] == 1
+
+
+def test_local_ids_constrained():
+    assert cloud.local_leads('{"百度智能云":["Abc-123"]}')[0]['company_id'] == 'baidu'
+    for raw in ['{"未配置":["Abc-123"]}', '{"百度智能云":["https://example.com"]}']:
+        with pytest.raises(ValueError):
+            cloud.local_leads(raw)
+
+
+def test_dated_alias_links_collapse_but_not_reposts():
+    base = dict(account_name='千问APP', account_verified=True, title='news', verified_at=sources.iso(NOW))
+    rows = [dict(base, url=u, evidence_url=u, published=sources.iso(NOW-timedelta(days=d)))
+            for u, d in [('https://mp.weixin.qq.com/s/'+key, day) for key, day in [('longer',1),('id',1),('new',2)]]]
+    result = sources.sync(dict(searches=[], candidates=[]),
+                          dict(schema=sources.SCHEMA, accounts={'qwen':rows}), NOW)
+    assert [r['url'].split('/')[-1] for r in result['accounts']['qwen']] == ['id', 'new']
+
+
+def test_local_rolling_expiry_and_partial_recovery(monkeypatch):
+    from scripts import wechat_weekly as weekly
+    monkeypatch.setattr(weekly, 'QUERIES', [])
+    monkeypatch.setattr(weekly.time, 'sleep', lambda _: None)
+    prior = [dict(account='千问APP', published=sources.iso(NOW-timedelta(days=d)),
+                  url='https://mp.weixin.qq.com/s/test'+str(d)) for d in [6, 8]]
+    report = weekly.collect(NOW, {'千问APP'}, prior, lambda url: {})
+    assert report['errors'] and report['items'] == prior[:1]
