@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 import html
 import json
+import os
 from pathlib import Path
 import re
 from threading import Event
@@ -119,7 +120,7 @@ def discover(now, *, search=search_articles, companies=None):
     return {"searches": [s for s, _ in checked], "candidates": [c for _, rows in checked for c in rows]}
 
 
-def aihot_candidates(now, *, companies=None, get=requests.get, max_pages=10, query=None, sleep=time.sleep):
+def aihot_candidates(now, *, companies=None, get=requests.get, max_pages=65, query=None, sleep=time.sleep):
     """Discover URLs only; publisher identity and dates still require original-page verification."""
     companies = targets() if companies is None else companies
     candidates, seen, counts = [], set(), {}
@@ -171,7 +172,7 @@ def aihot_candidates(now, *, companies=None, get=requests.get, max_pages=10, que
                 except ValueError:
                     continue
                 key = (company, account, url)
-                if key in seen or counts.get(account, 0) >= 10:
+                if key in seen:
                     continue
                 seen.add(key)
                 counts[account] = counts.get(account, 0) + 1
@@ -182,7 +183,7 @@ def aihot_candidates(now, *, companies=None, get=requests.get, max_pages=10, que
             if more and (not isinstance(next_cursor, str) or not next_cursor or next_cursor == cursor):
                 raise ValueError("aihot_invalid_cursor")
             cursor = next_cursor
-        return {"ok": True, "pages": pages, "truncated": more, "candidates": candidates}
+        return {"ok": not more, "pages": pages, "truncated": more, "candidates": candidates}
     except (ValueError, requests.RequestException) as exc:
         return {"ok": False, "pages": pages, "truncated": more, "candidates": candidates,
                 "error": (f"aihot_http_{exc.response.status_code}"
@@ -218,6 +219,24 @@ def collection_state(run, discovery):
         p.get('ok') is False for p in supplemental.get('pilot_queries', [])) else 'complete'
 
 
+def local_leads(raw):
+    # Workflow input is untrusted. Accept short public article IDs only.
+    allowed = {a: c for c, group in targets().items() for a in group}
+    data = json.loads(raw or '{}')
+    if not isinstance(data, dict):
+        raise ValueError('invalid_local_batch')
+    rows = []
+    for account, ids in data.items():
+        if account not in allowed or not isinstance(ids, list):
+            raise ValueError('invalid_local_account')
+        for token in ids:
+            if not isinstance(token, str) or not re.fullmatch(r'[a-zA-Z0-9_-]{6,100}', token) or len(rows) >= 500:
+                raise ValueError('invalid_local_article')
+            rows.append(dict(company_id=allowed[account], account_name=account,
+                             url='https://mp.weixin.qq.com/s/' + token))
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path)
@@ -236,15 +255,18 @@ def main():
             api_jobs = [pool.submit(aihot_candidates, now)] + [pool.submit(aihot_candidates, now, companies={'qwen': targets()['qwen']}, max_pages=3, query=q) for q in ('千问', '通义')]
             api_results = [f.result() for f in api_jobs]
         supplemental = api_results[0]
-        supplemental['candidates'] = [row for result in api_results[1:] for row in result['candidates']] + supplemental['candidates']
+        local = local_leads(os.environ.get('WECHAT_LOCAL_IDS'))
+        supplemental['local_count'] = len(local)
+        supplemental['candidates'] = local + [row for result in api_results[1:] for row in result['candidates']] + supplemental['candidates']
         supplemental['pilot_queries'] = [{k: v for k, v in result.items() if k != 'candidates'} for result in api_results[1:]]
         payload = discover(now)
         # Timestamped recent API leads get the budget before broad historical search.
         counts, seen, combined = {}, set(), []
-        for row in supplemental["candidates"] + payload["candidates"]:
+        priority = supplemental["candidates"]
+        for i, row in enumerate(priority + payload["candidates"]):
             key = (row["company_id"], row["account_name"], row["url"])
             account = row["account_name"]
-            if key not in seen and counts.get(account, 0) < 10:
+            if key not in seen and (i < len(priority) or counts.get(account, 0) < 10):
                 seen.add(key)
                 counts[account] = counts.get(account, 0) + 1
                 combined.append(row)
