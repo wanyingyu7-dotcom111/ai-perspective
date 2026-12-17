@@ -10,14 +10,14 @@ class TemporaryFailure(ValueError):
     pass
 
 
-def retry(call, *, attempts=3, sleep=time.sleep):
+def retry(call, *, attempts=3, sleep=time.sleep, extra_statuses=()):
     for attempt in range(attempts):
         try:
             return call()
         except (requests.Timeout, requests.ConnectionError, requests.HTTPError, TemporaryFailure) as exc:
             response = getattr(exc, 'response', None)
             code = response.status_code if response is not None else None
-            if code is not None and code not in {429, 500, 502, 503, 504}:
+            if code is not None and code not in {429, 500, 502, 503, 504, *extra_statuses}:
                 raise
             if attempt == attempts - 1:
                 raise
