@@ -29,6 +29,10 @@ on:
       - 'config/topics.json'
   workflow_dispatch:
     inputs:
+      wechat_local_ids:
+        description: 'Optional local seven-day leads grouped by account (JSON, public short IDs only)'
+        type: string
+        required: false
       refresh_wechat:
         description: 'Discover and verify official WeChat articles before publishing'
         type: boolean
@@ -77,7 +81,9 @@ jobs:
 
       - name: Discover and verify public WeChat articles
         id: wechat
-        if: github.event.schedule == '7 */4 * * *' || inputs.refresh_wechat == true
+        env:
+          WECHAT_LOCAL_IDS: ${{ inputs.wechat_local_ids }}
+        if: github.event.schedule == '7 */4 * * *' || inputs.refresh_wechat == true || inputs.wechat_local_ids != ''
         run: |
           set +e
           python scripts/wechat_cloud.py --output "$RUNNER_TEMP/wechat-candidates.json"
