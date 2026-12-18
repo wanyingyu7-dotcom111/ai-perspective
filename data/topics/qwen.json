@@ -5,11 +5,11 @@
   "group": "company",
   "item_count": 251,
   "listed_count": 251,
-  "recent_item_count": 175,
+  "recent_item_count": 172,
   "latest_title": "大小姐这周，有点忙",
   "latest_published_at": "2026-12-18T09:40:00Z",
   "items_url": "data/topics/qwen.json",
-  "generated_at": "2026-12-18T17:54:29.227888Z",
+  "generated_at": "2026-12-18T20:49:14.562569Z",
   "items": [
     {
       "id": "ddd4720964da86714d23a6dd32efdf97fe1a533b",
@@ -60,22 +60,6 @@
       "curated": true
     },
     {
-      "id": "story_28786d7ab2bd",
-      "story_id": "story_28786d7ab2bd",
-      "title": "Mistral 5 Nano 和 Flash",
-      "title_zh": "Mistral 5 Nano 和 Flash",
-      "title_en": null,
-      "url": "https://mistral.ai/news/mistral-5",
-      "summary": "Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
-      "recommend_reason_zh": null,
-      "source": "mistral.ai",
-      "source_name": "Buzzing",
-      "site_id": "buzzing",
-      "published_at": "2026-12-17T19:11:35.697000Z",
-      "source_count": 2,
-      "curated": true
-    },
-    {
       "id": "fe8cb46a4d9818e14eea2da0499c3126b7015d32",
       "story_id": null,
       "title": "Issue 124 12-04 BestBlogs.dev Issue #124: Push Back BestBlogs Weekly 12-04 Hi, welcome to BestBlogs.dev Issue #124. Sean Goedecke describes an AI handing you a big patch and insisting that every edit is essential. I'd like to point to one change and ask why it needs to be there. It's easier than ever to produce a competent-looking article or ten plausible suggestions. Taking a few minutes to find the one that doesn't hold up and say why is what I mean by “Push Back.” WeChat sign-in and WeChat Pay are starting to roll out on Dujian this week. Come try it at dujian.net and use its columns to keep up with something you genuinely care about. Pick a question you'd want to follow for a few months, such as how a team decides which changes to keep after AI writes the first draft. Here are ten highlights from the week. 📝 A list of ten suggestions can yield a few good ones. Sean Goedecke uses models to catch errors in his drafts and makes his own decisions about where the piece should go. To find an intermittent beep at home, Simon Willison had an agent connect microphones on several devices. Seeing that this might work and knowing how to check the result both took engineering judgment. 📋 Decide what to check before you hand it over. Tencent Research Institute and WorkBuddy planted five conflicts in an exercise to see whether the assistant would flag them. Kent C. Dodds logs where his coding agents get stuck and uses those notes to improve their instructions and tools. Try making a checklist before delegating one task you already know well. 🧮 Price the finished task. MiniMax M4 moves much of its cache to SSD during generation, freeing high-bandwidth memory for long context. Tencent Technology reports that StepFun's Step 5 cut the weighted average API cost per task by 36% against its preview in the reported evaluation. Compare models on one of your regular tasks and track quality, elapsed time and cost together. 🎙️ Change your mind mid-sentence. Qwen-Audio-3.1-Live uses a hotel example to show how a voice model can keep listening while it changes one background task and cancels another. Xiaomi-Lens-0 can mark the part of an image that its answer refers to. Both give users a concrete way to correct the system, whether they're changing a request or pointing out the wrong object. 🎚️ Leave room to fix one track. The door sound can play half a second early even when the narration sounds right. Seed Audio 1.5 can generate sound from a reference video, deliver voices, effects and ambience as separate tracks , and use timestamps to place them. Give an editor the output and ask how they would move just the door sound. 🔍 Find out where the time and money went. Qoder separated session history from the execution sandbox so that idle jobs take up fewer resources. Baidu extracts the sentences that matter to a query and returned about a fifth of the full page length in offline tests. One reduces idle sandbox time, and the other gives the model less to read. Check that the remaining material still contains the evidence your task needs. 🎥 Put the result where a reviewer can see it. Ramp attaches before-and-after recordings to some interface fixes. After talking to 16 companies , the Kimi team describes evaluating real support work such as ticket deduplication. In Kimi Code’s support evaluation, the average score out of 1 went from 0.52 with K2.6 to 0.73 with K3. With an interface fix, you can review the recording. With a support task, open the tickets and see what happened to them. 🚦 Be able to explain every block. Kuaishou separates cases where Conan offers a useful lead from those where engineers can act on its advice directly. Dewu caught a setting that looked like 100% coverage but reached only a small share of users, even though the usual tests passed. Put a case like that on your release-evidence checklist so the next reviewer knows where to look. 🧾 What happens after a strong launch? Juicebox distinguishes attention from customer retention. Manus co-founder Zhang Tao looks back at the cost of free use and the decision to drop a browser after seven months of work. Supabase's founders say around 70% of new database deployments on their platform now come from AI. Read the three cases together to ask separate questions about attention, payment and real usage . 📈 How far do the gains travel when a task gets faster? Alex Imas and Hannah Fry trace the steps from a faster task to adoption across firms and measurable economic gains. Feng Ji starts from the possibility that AI could take over much cognitive work and proposes a universal dividend . Ask how the gains travel between people and firms, and what institutions would help more people share in them. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-04 Read →",
@@ -122,6 +106,22 @@
       "published_at": "2026-12-17T12:22:39.491962Z",
       "source_count": 1,
       "curated": false
+    },
+    {
+      "id": "b487147a2fcc66c1bb4230be1e07185cca4c0a3d",
+      "story_id": null,
+      "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://mistral.ai/news/mistral-5",
+      "summary": "Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
+      "recommend_reason_zh": null,
+      "source": "Mistral AI：News（网页）",
+      "source_name": "Mistral AI：News（网页）",
+      "site_id": "aihot",
+      "published_at": "2026-12-17T12:00:06Z",
+      "source_count": 1,
+      "curated": true
     },
     {
       "id": "363af2106e1fb67499eb9081f15697e7ff318a02",

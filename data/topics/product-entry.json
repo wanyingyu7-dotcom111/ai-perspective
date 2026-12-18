@@ -3,13 +3,13 @@
   "name": "Personal Agent 专题",
   "description": "跟踪个人 Agent 的多端接入、持续任务与实际代办，覆盖购物、生活事务和办公协作。",
   "group": "lens",
-  "item_count": 291,
+  "item_count": 293,
   "listed_count": 80,
   "recent_item_count": 80,
   "latest_title": "OpenAI 推出实时视频理解，可接入摄像头与共享屏幕",
   "latest_published_at": "2026-12-18T16:23:45Z",
   "items_url": "data/topics/product-entry.json",
-  "generated_at": "2026-12-18T17:54:29.227888Z",
+  "generated_at": "2026-12-18T20:49:14.562569Z",
   "items": [
     {
       "id": "story_a78957ddc8ef",
@@ -72,6 +72,22 @@
       "source_name": "X：Artificial Analysis (@ArtificialAnlys)",
       "site_id": "aihot",
       "published_at": "2026-12-17T00:31:33Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
+      "id": "71f9643ffb86beb91926c383729bdddcf2524211",
+      "story_id": null,
+      "title": "Grok Build 新增 macOS 虚拟机与 Android 模拟器支持",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://grok.com/news/grok-build-adds-mac-vms",
+      "summary": "Grok Build 的 Cloud Agents 新增两项升级：macOS 虚拟机（beta）支持端到端 iOS 开发，预装 Xcode 和 iOS Simulator，模拟器运行无需 Apple 账号或签名；Linux 环境支持嵌套虚拟化，可直接运行 Android 模拟器并支持 QEMU、Firecracker、Kata Containers 等工具。",
+      "recommend_reason_zh": null,
+      "source": "Grok：News（网页）",
+      "source_name": "Grok：News（网页）",
+      "site_id": "aihot",
+      "published_at": "2026-12-17T00:00:00Z",
       "source_count": 1,
       "curated": true
     },
@@ -300,6 +316,22 @@
       "curated": true
     },
     {
+      "id": "a22802d62bd7001b0a938c1f88d86147d8b697a3",
+      "story_id": null,
+      "title": "Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://claude.com/blog/make-widgets",
+      "summary": "Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。",
+      "recommend_reason_zh": null,
+      "source": "Claude：Blog（网页）",
+      "source_name": "Claude：Blog（网页）",
+      "site_id": "aihot",
+      "published_at": "2026-12-14T00:00:00Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
       "id": "8425f4b188ae4196e55500efb7c17c9ec96fe9bc",
       "story_id": null,
       "title": "Grok Bot 1.11.3 Apps, Outlook mail routines, and OneNote",
@@ -327,22 +359,6 @@
       "source": "Grok Bot Changelog",
       "source_name": "Grok Bot Changelog",
       "site_id": "official_ai",
-      "published_at": "2026-12-14T00:00:00Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "a22802d62bd7001b0a938c1f88d86147d8b697a3",
-      "story_id": null,
-      "title": "Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://claude.com/blog/make-widgets",
-      "summary": "Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。",
-      "recommend_reason_zh": null,
-      "source": "Claude：Blog（网页）",
-      "source_name": "Claude：Blog（网页）",
-      "site_id": "aihot",
       "published_at": "2026-12-14T00:00:00Z",
       "source_count": 1,
       "curated": true
@@ -1272,22 +1288,6 @@
       "source_name": "The Verge：AI（RSS）",
       "site_id": "aihot",
       "published_at": "2026-12-01T17:34:13Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "8dd446dba788dbd51505b95304b4d46c86f19df1",
-      "story_id": null,
-      "title": "苹果 macOS 27.3 开发者预览版 Beta 3 发布：精细化管理隐私权限、Siri AI 开放视频架构域",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://www.ithome.com/1/034/779.htm",
-      "summary": "IT之家 12 月 1 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 开发者预览版 Beta 3 更新（内部版本号：26C5056a），本次更新距离上次发布 Beta / RC 间隔 14 天。 IT之家查询苹果官方更新日志，macOS 27.3 开发者预览版 Beta 3 重点强化隐私权限管理、Siri 人工智能集成与多用户订阅能力。 其中，“设备控制和数据访问”被拆分为“系统和应用保护覆盖”及“辅助功能”两项设置，用户可按应用或文件夹进行更精细的授权，并可选择让应用在每次访问时再次询问，从而更清楚地了解其可获取的数据范围。 开发…",
-      "recommend_reason_zh": null,
-      "source": "IT之家",
-      "source_name": "IT之家",
-      "site_id": "curated_media",
-      "published_at": "2026-12-01T00:03:15Z",
       "source_count": 1,
       "curated": true
     }
