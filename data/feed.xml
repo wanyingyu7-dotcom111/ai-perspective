@@ -5,23 +5,15 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 04:03:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:58:06 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
-<title>如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM / Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+<title>使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
-</item>
-<item>
-<title>更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics</title>
-<link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</guid>
-<description>We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .（GitHub Changelog）</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 00:58:37 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
 <title>Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源 / Mistral 5. Nano and Flash</title>
@@ -30,6 +22,14 @@
 <description>Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。（Mistral AI：News（网页））</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 19:11:35 +0000</pubDate>
+</item>
+<item>
+<title>更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics</title>
+<link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</guid>
+<description>We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .（GitHub Changelog）</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 00:58:37 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
@@ -80,6 +80,14 @@
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
+<title>如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM / Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+</item>
+<item>
 <title>GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API</title>
 <link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</guid>
@@ -94,14 +102,6 @@
 <description>Enterprises don't adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. That is why we spent the last 18 months building an（n8n Blog）</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 14:14:07 +0000</pubDate>
-</item>
-<item>
-<title>Granite Switch 4.1.2 发布：升级 Decision 适配器并新增 MCP 智能体工具 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
 </item>
 <item>
 <title>许宏宇AI首作幕后｜Seedance让神话在《此刻》发生</title>
@@ -144,6 +144,14 @@
 <pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
 </item>
 <item>
+<title>Granite Switch 4.1.2 发布：升级 Decision 适配器并新增 MCP 智能体工具 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+</item>
+<item>
 <title>卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流</title>
 <link>https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ</link>
 <guid isPermaLink="true">https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ</guid>
@@ -158,14 +166,6 @@
 <description>Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while building user trust（n8n Blog）</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 08:18:00 +0000</pubDate>
-</item>
-<item>
-<title>B站网页内容发布平台Toy开放公测：一键把网页变小游戏</title>
-<link>https://www.aibase.com/news/32977</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32977</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 04:03:47 +0000</pubDate>
 </item>
 </channel>
 </rss>

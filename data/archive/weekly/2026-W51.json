@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-18T04:03:47.720026Z",
+  "generated_at": "2026-12-18T04:58:06.400670Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -13,22 +13,22 @@
     "2026-12-18"
   ],
   "story_count": 2053,
-  "unique_story_count": 1898,
+  "unique_story_count": 1907,
   "counts": {
     "by_company_topic": {
-      "anthropic": 310,
+      "anthropic": 311,
       "apple": 28,
       "cursor": 2,
       "deepseek": 72,
-      "doubao": 38,
-      "google-gemini": 246,
-      "huggingface": 24,
+      "doubao": 37,
+      "google-gemini": 244,
+      "huggingface": 25,
       "hunyuan": 10,
       "kimi": 19,
       "meta-llama": 11,
       "microsoft": 40,
-      "minimax": 24,
-      "nvidia": 82,
+      "minimax": 25,
+      "nvidia": 83,
       "openai": 370,
       "openrouter": 11,
       "perplexity": 25,
@@ -37,21 +37,21 @@
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 433,
+      "agent-ecosystem": 434,
       "monetization": 58,
       "product-entry": 42,
-      "workplace": 82
+      "workplace": 81
     },
     "by_importance_label": {
-      "值得关注": 1597,
-      "多源热议": 45,
-      "官方更新": 213,
-      "行业动态": 198
+      "值得关注": 1605,
+      "多源热议": 44,
+      "官方更新": 214,
+      "行业动态": 190
     },
     "by_source_count_bucket": {
-      "1": 1927,
+      "1": 1928,
       "2": 76,
-      "3+": 50
+      "3+": 49
     }
   },
   "top_stories": [
@@ -65,6 +65,20 @@
       "archive_date": "2026-12-17",
       "company_topics": [
         "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d7fd1369124f",
+      "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "importance_score": 0.868,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "nvidia",
+        "huggingface"
       ],
       "lens_topics": []
     },
@@ -124,7 +138,7 @@
       "story_id": "story_d02eeb275abe",
       "title": "如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM / Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "importance_score": 0.8468,
+      "importance_score": 0.8448,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -134,26 +148,10 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_7ae9faac1bb6",
-      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-      "importance_score": 0.8442,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_ef4b415b6ee8",
       "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源 / Mistral 5. Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5",
-      "importance_score": 0.8437,
+      "importance_score": 0.8419,
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-18",
@@ -165,10 +163,10 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_1bf3282ff6c9",
-      "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
-      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
-      "importance_score": 0.8437,
+      "story_id": "story_7ae9faac1bb6",
+      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "importance_score": 0.8419,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -176,6 +174,7 @@
         "microsoft"
       ],
       "lens_topics": [
+        "agent-ecosystem",
         "workplace"
       ]
     },
@@ -193,6 +192,21 @@
       ]
     },
     {
+      "story_id": "story_1bf3282ff6c9",
+      "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "importance_score": 0.8414,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_dd39ce7dde47",
       "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
@@ -204,21 +218,6 @@
         "google-gemini"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_649199d0a31d",
-      "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "importance_score": 0.8407,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
     },
     {
       "story_id": "story_02dc94138f27",
@@ -247,10 +246,25 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_649199d0a31d",
+      "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "importance_score": 0.8385,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_d7ff5f1df975",
       "title": "为编码代理构建 CLI / Building a CLI for coding agents",
       "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
-      "importance_score": 0.8377,
+      "importance_score": 0.8355,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -263,7 +277,7 @@
       "story_id": "story_f2227a9044d3",
       "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
       "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
-      "importance_score": 0.8361,
+      "importance_score": 0.8339,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -276,7 +290,7 @@
       "story_id": "story_d3933bba18d0",
       "title": "Granite Switch 4.1.2 发布：升级 Decision 适配器并新增 MCP 智能体工具 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "importance_score": 0.8354,
+      "importance_score": 0.8334,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -285,22 +299,6 @@
       ],
       "lens_topics": [
         "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_214b1e9ba7cf",
-      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "importance_score": 0.8331,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
       ]
     },
     {
@@ -319,10 +317,26 @@
       ]
     },
     {
+      "story_id": "story_214b1e9ba7cf",
+      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "importance_score": 0.8311,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_a75c5b96f3c7",
       "title": "Replit Cloud Agents 现在通过 OpenAI Daybreak Trusted Access 确保您的应用程序安全 / Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
       "url": "https://replit.com/blog/openai-daybreak-early-access",
-      "importance_score": 0.8292,
+      "importance_score": 0.8273,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -371,19 +385,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_0dd2815edc4c",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "importance_score": 0.8254,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_e398d0f564be",
       "title": "NVIDIA 发布 Kumo-Labs TLP 表格语言预测模型 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -411,6 +412,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_0dd2815edc4c",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "importance_score": 0.8234,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_c047b0ceac2b",
       "title": "Muse 现已在印度上市：全球首款专为所有人打造的个人人工智能代理 / Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
       "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
@@ -433,17 +447,6 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-16",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_4c07a7ad91df",
-      "title": "基于您自己的数据的人工智能投资研究 / AI for investment research, built on your own data",
-      "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
-      "importance_score": 0.82,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
       "company_topics": [],
       "lens_topics": []
     },
@@ -505,6 +508,17 @@
       ]
     },
     {
+      "story_id": "story_4c07a7ad91df",
+      "title": "基于您自己的数据的人工智能投资研究 / AI for investment research, built on your own data",
+      "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
+      "importance_score": 0.818,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_9781747e9928",
       "title": "From AI Coding to AI-Powered Continuous Delivery: Qoder Boosts Enterprise Productivity",
       "url": "https://www.alibabacloud.com/blog/from-ai-coding-to-ai-powered-continuous-delivery-qoder-boosts-enterprise-productivity_603901",
@@ -524,32 +538,6 @@
       "source_count": 1,
       "archive_date": "2026-12-16",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_17460bb088a9",
-      "title": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-      "importance_score": 0.8174,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_16753a22c19d",
-      "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "importance_score": 0.8174,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "google-gemini"
-      ],
       "lens_topics": []
     },
     {
@@ -579,21 +567,30 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_05328842237c",
-      "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-      "importance_score": 0.8153,
+      "story_id": "story_17460bb088a9",
+      "title": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "importance_score": 0.8154,
       "importance_label": "官方更新",
       "source_count": 1,
-      "archive_date": "2026-12-16",
+      "archive_date": "2026-12-18",
       "company_topics": [
-        "anthropic",
-        "microsoft"
+        "google-gemini"
       ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_16753a22c19d",
+      "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "importance_score": 0.8154,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
     }
   ]
 }
