@@ -5,7 +5,7 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 23:51:37 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 01:05:06 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
 <title>如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM / Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
@@ -16,6 +16,14 @@
 <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
+<title>更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics</title>
+<link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</guid>
+<description>We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .（GitHub Changelog）</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 00:58:37 +0000</pubDate>
+</item>
+<item>
 <title>Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源 / Mistral 5. Nano and Flash</title>
 <link>https://mistral.ai/news/mistral-5</link>
 <guid isPermaLink="true">https://mistral.ai/news/mistral-5</guid>
@@ -24,20 +32,12 @@
 <pubDate>Thu, 17 Dec 2026 19:11:35 +0000</pubDate>
 </item>
 <item>
-<title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
+<title>GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
 <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</link>
 <guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</guid>
 <description>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .（GitHub AI &amp; ML）</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
-</item>
-<item>
-<title>使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server</title>
-<link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
-<description>The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Blog .（GitHub Changelog）</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
 </item>
 <item>
 <title>Replit Cloud Agents 现在通过 OpenAI Daybreak Trusted Access 确保您的应用程序安全 / Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access</title>
@@ -72,12 +72,12 @@
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</title>
-<link>https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</link>
-<guid isPermaLink="true">https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</guid>
-<description>Article Dec 17, 2026 Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers Claude Platform（Claude Articles）</description>
+<title>GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API</title>
+<link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</guid>
+<description>You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog .（GitHub Changelog）</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 00:46:43 +0000</pubDate>
 </item>
 <item>
 <title>2026年，合作伙伴选择n8n作为AI编排层 / In 2026, partners chose n8n as the AI orchestration layer</title>
@@ -96,28 +96,12 @@
 <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
 </item>
 <item>
-<title>Codex CLI 0.179.0</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>OpenAI Codex Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles</title>
-<link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
-<description>You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog .（GitHub Changelog）</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
-</item>
-<item>
-<title>AI越强大，就越需要CRM：阿里云峰会上的Salesforce解锁代理增长引擎 / The More Powerful AI Gets, the More You Need CRM: Salesforce on Alibaba Cloud Summit Unlocks the Agentic Growth Engine</title>
-<link>https://www.alibabacloud.com/blog/the-more-powerful-ai-gets-the-more-you-need-crm-salesforce-on-alibaba-cloud-summit-unlocks-the-agentic-growth-engine_603906</link>
-<guid isPermaLink="true">https://www.alibabacloud.com/blog/the-more-powerful-ai-gets-the-more-you-need-crm-salesforce-on-alibaba-cloud-summit-unlocks-the-agentic-growth-engine_603906</guid>
-<description>The More Powerful AI Gets, the More You Need CRM: Salesforce on Alibaba Cloud Summit Unlocks the Agentic Growth Engine This article highlights the Salesforce on Alibaba Cloud Summit's vision for combining CRM and AI agents to power the Agentic Enterprise. Alibaba Cloud Community December 17, 2026 393（Alibaba Cloud Blog）</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<title>FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解</title>
+<link>https://www.ithome.com/1/043/810.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/043/810.htm</guid>
+<description>据彭博社 17 日报道和 FTC 16 日公布的诉讼材料，谷歌内部文件显示公司曾计划为不满 13 岁用户默认开启 Gemini，高管要求员工别当“乖孩子”，把征求家长同意比作“减速带”。FTC 指控谷歌未经家长同意向儿童开放 Gemini，双方达成和解，谷歌同意支付 10 亿美元罚款并为学校提供不带 AI 聊天功能的搜索版本；截至今年 5 月，美国超过 99% 的儿童账户未开启 Gemini。（IT之家·人工智能）</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 00:06:56 +0000</pubDate>
 </item>
 <item>
 <title>Luma Agents 如何在整个创意项目中保持角色的一致性 / How Luma Agents keep a character consistent across a full creative project</title>
@@ -136,22 +120,6 @@
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Talk instead of type with Claude in more apps and languages</title>
-<link>https://claude.com/resources/articles/talk-instead-of-type</link>
-<guid isPermaLink="true">https://claude.com/resources/articles/talk-instead-of-type</guid>
-<description>Article Dec 17, 2026 Talk instead of type with Claude in more apps and languages Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud. Claude apps（Claude Articles）</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</title>
-<link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
-<guid isPermaLink="true">https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</guid>
-<description>Mixture-of-Experts (MoE) models are increasingly deployed alongside Speculative Decoding (SD) to accelerate inference, but combining the two is challenging. SD improves the inference speed of dense models by verifying groups of tokens in parallel. However, the inference speedup for SD with MoEs depends heavily on the number of tokens being verified. Using more verification tokens results in more experts being transferred from DRAM to the Neural Processing Unit (NPU), which increases the memory t（Apple Machine Learning Research）</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>您的数据资产中最被低估的数据集 / The Most Underestimated Dataset In Your Data Estate</title>
 <link>https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</link>
 <guid isPermaLink="true">https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate</guid>
@@ -160,12 +128,44 @@
 <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
+<title>使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server</title>
+<link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
+<description>The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Blog .（GitHub Changelog）</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
+</item>
+<item>
+<title>卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流</title>
+<link>https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ</link>
+<guid isPermaLink="true">https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ</guid>
+<description>卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。（公众号：数字生命卡兹克）</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 00:03:20 +0000</pubDate>
+</item>
+<item>
 <title>我们如何构建符合我们公司价值观的 AI SDR / How we built an AI SDR that aligns with our company values</title>
 <link>https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values</link>
 <guid isPermaLink="true">https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values</guid>
 <description>Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while building user trust（n8n Blog）</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 08:18:00 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想 / In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vas...</title>
+<link>https://x.com/DarioAmodei/status/2133656852638634030</link>
+<guid isPermaLink="true">https://x.com/DarioAmodei/status/2133656852638634030</guid>
+<description>Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。（X：Dario Amodei (@DarioAmodei)）</description>
+<category>行业动态</category>
+<pubDate>Thu, 17 Dec 2026 20:13:29 +0000</pubDate>
+</item>
+<item>
+<title>一文回顾千帆Token Plan实训营，文末还有DeepSeek-V4.1-Flash-1214限时5折活动等你来</title>
+<link>https://mp.weixin.qq.com/s/4TG8gLmS-ZwzsilXu1Nd3A</link>
+<guid isPermaLink="true">https://mp.weixin.qq.com/s/4TG8gLmS-ZwzsilXu1Nd3A</guid>
+<description>公众号：百度智能云</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 12:18:00 +0000</pubDate>
 </item>
 </channel>
 </rss>

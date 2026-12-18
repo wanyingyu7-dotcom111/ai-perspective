@@ -6,11 +6,27 @@
   "item_count": 2,
   "listed_count": 2,
   "recent_item_count": 2,
-  "latest_title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
-  "latest_published_at": "2026-12-17T20:16:22Z",
+  "latest_title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
+  "latest_published_at": "2026-12-18T01:05:06.129513Z",
   "items_url": "data/topics/on-device.json",
-  "generated_at": "2026-12-17T23:51:37.272963Z",
+  "generated_at": "2026-12-18T01:05:06.129513Z",
   "items": [
+    {
+      "id": "story_74bceb6e5d72",
+      "story_id": "story_74bceb6e5d72",
+      "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
+      "title_zh": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
+      "title_en": null,
+      "url": "https://www.aibase.com/news/32969",
+      "summary": "12月17日，法国人工智能初创公司Mistral发布了两款开放重量模型Mistral Nano和Mistral Flash5，距离其上一代旗舰产品Mistral Flash4推出仅四个月。据科学副总裁 Pierre Stock 介绍，这两个模型都是与 Nvidia 合作从头开始预训练的，加强了对长序列和自主任务的注意力机制，并强调欧洲本地训练和可追溯性，针对企业本地部署需求。就…而言",
+      "recommend_reason_zh": null,
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "site_id": "aibase",
+      "published_at": "2026-12-18T01:05:06.129513Z",
+      "source_count": 1,
+      "curated": false
+    },
     {
       "id": "story_a45159441635",
       "story_id": "story_a45159441635",
@@ -26,22 +42,6 @@
       "published_at": "2026-12-17T20:16:22Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_057c97a10a8c",
-      "story_id": "story_057c97a10a8c",
-      "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
-      "title_zh": null,
-      "title_en": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
-      "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
-      "summary": "Mixture-of-Experts (MoE) models are increasingly deployed alongside Speculative Decoding (SD) to accelerate inference, but combining the two is challenging. SD improves the inference speed of dense models by verifying groups of tokens in parallel. However, the inference speedup…",
-      "recommend_reason_zh": null,
-      "source": "Apple Machine Learning Research",
-      "source_name": "Apple Machine Learning Research",
-      "site_id": "official_ai",
-      "published_at": "2026-12-17T00:00:00Z",
-      "source_count": 1,
-      "curated": true
     }
   ]
 }
