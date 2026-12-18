@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-18T11:59:37.660172Z",
+  "generated_at": "2026-12-18T12:57:56.288890Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -12,44 +12,44 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "story_count": 2062,
-  "unique_story_count": 1984,
+  "story_count": 2045,
+  "unique_story_count": 1992,
   "counts": {
     "by_company_topic": {
-      "anthropic": 317,
+      "anthropic": 310,
       "apple": 28,
       "cursor": 2,
-      "deepseek": 74,
-      "doubao": 32,
-      "google-gemini": 242,
-      "huggingface": 25,
-      "hunyuan": 10,
-      "kimi": 19,
+      "deepseek": 68,
+      "doubao": 29,
+      "google-gemini": 236,
+      "huggingface": 24,
+      "hunyuan": 9,
+      "kimi": 17,
       "meta-llama": 10,
-      "microsoft": 43,
-      "minimax": 26,
-      "nvidia": 80,
-      "openai": 380,
+      "microsoft": 39,
+      "minimax": 21,
+      "nvidia": 77,
+      "openai": 369,
       "openrouter": 11,
-      "perplexity": 25,
-      "qwen": 28,
+      "perplexity": 24,
+      "qwen": 24,
       "xai": 23,
-      "zhipu": 5
+      "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 439,
+      "agent-ecosystem": 431,
       "monetization": 57,
       "product-entry": 42,
-      "workplace": 87
+      "workplace": 82
     },
     "by_importance_label": {
-      "值得关注": 1610,
-      "多源热议": 45,
-      "官方更新": 215,
+      "值得关注": 1595,
+      "多源热议": 46,
+      "官方更新": 212,
       "行业动态": 192
     },
     "by_source_count_bucket": {
-      "1": 1933,
+      "1": 1916,
       "2": 79,
       "3+": 50
     }
@@ -110,20 +110,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_d7fd1369124f",
-      "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "importance_score": 0.8507,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "nvidia",
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_a33063b1d87e",
       "title": "Unity Ontology 简介：企业 AI 的开放、受管控上下文层 / Introducing Unity Ontology: the open, governed context layer for enterprise AI",
       "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
@@ -132,6 +118,20 @@
       "source_count": 1,
       "archive_date": "2026-12-16",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d7fd1369124f",
+      "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "importance_score": 0.8484,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "nvidia",
+        "huggingface"
+      ],
       "lens_topics": []
     },
     {
@@ -205,27 +205,12 @@
       "story_id": "story_d02eeb275abe",
       "title": "如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM / Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "importance_score": 0.8297,
+      "importance_score": 0.8277,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
       "company_topics": [
         "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_ef4b415b6ee8",
-      "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源 / Mistral 5. Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5",
-      "importance_score": 0.8283,
-      "importance_label": "官方更新",
-      "source_count": 3,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "qwen",
-        "deepseek",
-        "nvidia"
       ],
       "lens_topics": []
     },
@@ -267,22 +252,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_7ae9faac1bb6",
-      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-      "importance_score": 0.8255,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_e398d0f564be",
       "title": "NVIDIA 发布 Kumo-Labs TLP 表格语言预测模型 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -297,21 +266,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_1bf3282ff6c9",
-      "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
-      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
-      "importance_score": 0.8251,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_539bdae96e05",
       "title": "Muse 现已登陆印度，将人们与他们喜爱和日常使用的品牌联系起来 / Muse is Now in India and Connects People with the Brands they Love and Use Daily",
       "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily",
@@ -323,6 +277,22 @@
         "meta-llama"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_7ae9faac1bb6",
+      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "importance_score": 0.8234,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
     },
     {
       "story_id": "story_c047b0ceac2b",
@@ -340,10 +310,10 @@
       ]
     },
     {
-      "story_id": "story_649199d0a31d",
-      "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "importance_score": 0.8224,
+      "story_id": "story_1bf3282ff6c9",
+      "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "importance_score": 0.823,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -366,39 +336,19 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_ff6dae2c415b",
-      "title": "不再充当人工智能的中间人：与 QoderWake Groups 的人类代理团队合作 / Stop Being the Go-Between for AI: Human-Agent Teamwork with QoderWake Groups",
-      "url": "https://www.alibabacloud.com/blog/stop-being-the-go-between-for-ai-human-agent-teamwork-with-qoderwake-groups_603914",
-      "importance_score": 0.8214,
+      "story_id": "story_649199d0a31d",
+      "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "importance_score": 0.8203,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
-      "company_topics": [],
+      "company_topics": [
+        "microsoft"
+      ],
       "lens_topics": [
-        "agent-ecosystem"
+        "workplace"
       ]
-    },
-    {
-      "story_id": "story_cfd92624af83",
-      "title": "HappyWan及Wan3.0上线阿里云AI网关 / HappyWan and Wan3.0 Launch on Alibaba Cloud AI Gateway",
-      "url": "https://www.alibabacloud.com/blog/happywan-and-wan3-0-launch-on-alibaba-cloud-ai-gateway_603913",
-      "importance_score": 0.8214,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_037093b8c367",
-      "title": "人工智能原生，现在 |阿里云Milvus AI功能：从能力集成到生产部署 / AI Native, Now | Alibaba Cloud Milvus AI Function: From Capability Integration to Production Deployment",
-      "url": "https://www.alibabacloud.com/blog/ai-native-now-%7C-alibaba-cloud-milvus-ai-function-from-capability-integration-to-production-deployment_603911",
-      "importance_score": 0.8214,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [],
-      "lens_topics": []
     },
     {
       "story_id": "story_f2a406bc1ea3",
@@ -428,6 +378,41 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_ff6dae2c415b",
+      "title": "不再充当人工智能的中间人：与 QoderWake Groups 的人类代理团队合作 / Stop Being the Go-Between for AI: Human-Agent Teamwork with QoderWake Groups",
+      "url": "https://www.alibabacloud.com/blog/stop-being-the-go-between-for-ai-human-agent-teamwork-with-qoderwake-groups_603914",
+      "importance_score": 0.8193,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_cfd92624af83",
+      "title": "HappyWan及Wan3.0上线阿里云AI网关 / HappyWan and Wan3.0 Launch on Alibaba Cloud AI Gateway",
+      "url": "https://www.alibabacloud.com/blog/happywan-and-wan3-0-launch-on-alibaba-cloud-ai-gateway_603913",
+      "importance_score": 0.8193,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_037093b8c367",
+      "title": "人工智能原生，现在 |阿里云Milvus AI功能：从能力集成到生产部署 / AI Native, Now | Alibaba Cloud Milvus AI Function: From Capability Integration to Production Deployment",
+      "url": "https://www.alibabacloud.com/blog/ai-native-now-%7C-alibaba-cloud-milvus-ai-function-from-capability-integration-to-production-deployment_603911",
+      "importance_score": 0.8193,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_63214b8ee2bd",
       "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
       "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
@@ -441,47 +426,6 @@
       "lens_topics": [
         "agent-ecosystem",
         "workplace"
-      ]
-    },
-    {
-      "story_id": "story_d7ff5f1df975",
-      "title": "为编码代理构建 CLI / Building a CLI for coding agents",
-      "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
-      "importance_score": 0.8189,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_d3933bba18d0",
-      "title": "Granite Switch 4.1.2 发布：升级 Decision 适配器并新增 MCP 智能体工具 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "importance_score": 0.8186,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_f2227a9044d3",
-      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
-      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
-      "importance_score": 0.8183,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
       ]
     },
     {
@@ -534,6 +478,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_d7ff5f1df975",
+      "title": "为编码代理构建 CLI / Building a CLI for coding agents",
+      "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+      "importance_score": 0.8168,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_ca49fb5feb6d",
       "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
@@ -547,34 +504,31 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_214b1e9ba7cf",
-      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "story_id": "story_d3933bba18d0",
+      "title": "Granite Switch 4.1.2 发布：升级 Decision 适配器并新增 MCP 智能体工具 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "importance_score": 0.8166,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_f2227a9044d3",
+      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
       "importance_score": 0.8163,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
-      "company_topics": [
-        "microsoft"
-      ],
+      "company_topics": [],
       "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_3f797cc5ec95",
-      "title": "千问办公客户端更新：千问办公 2.8.0",
-      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月18日",
-      "importance_score": 0.8154,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": [
-        "workplace"
+        "agent-ecosystem"
       ]
     },
     {
@@ -592,6 +546,45 @@
       "lens_topics": [
         "agent-ecosystem",
         "workplace"
+      ]
+    },
+    {
+      "story_id": "story_7a822443bfd8",
+      "title": "Luma Agents 如何在整个创意项目中保持角色的一致性 / How Luma Agents keep a character consistent across a full creative project",
+      "url": "https://lumalabs.ai/news/how-luma-agents-keep-a-character-consistent",
+      "importance_score": 0.8152,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_fcd49398bc5e",
+      "title": "Salesforce在2026飞天大会上：从使用AI到将工作交给AI / Salesforce at the 2026 Apsara Conference: From Using AI to Delegating Work to AI",
+      "url": "https://www.alibabacloud.com/blog/salesforce-at-the-2026-apsara-conference-from-using-ai-to-delegating-work-to-ai_603905",
+      "importance_score": 0.8147,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_a060bb728ae9",
+      "title": "AI越强大，就越需要CRM：阿里云峰会上的Salesforce解锁代理增长引擎 / The More Powerful AI Gets, the More You Need CRM: Salesforce on Alibaba Cloud Summit Unlocks the Agentic Growth Engine",
+      "url": "https://www.alibabacloud.com/blog/the-more-powerful-ai-gets-the-more-you-need-crm-salesforce-on-alibaba-cloud-summit-unlocks-the-agentic-growth-engine_603906",
+      "importance_score": 0.8147,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
       ]
     }
   ]
