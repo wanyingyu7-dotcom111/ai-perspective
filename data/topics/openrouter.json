@@ -3,13 +3,13 @@
   "name": "OpenRouter",
   "description": "OpenRouter 模型路由：新模型上架、用量排行与开发者选型的市场信号。",
   "group": "company",
-  "item_count": 276,
-  "listed_count": 276,
-  "recent_item_count": 83,
+  "item_count": 275,
+  "listed_count": 275,
+  "recent_item_count": 82,
   "latest_title": "Gemini Helium 上线 OpenRouter",
   "latest_published_at": "2026-12-18T17:21:32Z",
   "items_url": "data/topics/openrouter.json",
-  "generated_at": "2026-12-18T20:49:14.562569Z",
+  "generated_at": "2026-12-18T21:56:44.335781Z",
   "items": [
     {
       "id": "story_c37bbfd6324b",
@@ -1740,22 +1740,6 @@
       "curated": true
     },
     {
-      "id": "468a13f239ea52b014162dee9725f4881a5e1c3a",
-      "story_id": null,
-      "title": "Claude Fable 5.2 上线 OpenRouter：1M 上下文，输入 $8/M、输出 $40/M",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://x.com/OpenRouter/status/2119875084521447767",
-      "summary": "Anthropic 的 Claude Fable 5.2 上线 OpenRouter，定价为输入 $8/M、输出 $40/M，上下文 1M，输出速度比 Fable 5.1 快至 30%。Anthropic 公布的成绩包括 FrontierSWE v2 69.9%、OSWorld 2.1 89.3%、Humanity's Last Exam（带工具）74.2%，详情见 http://openrouter.ai/anthropic/claude-fable-5.2",
-      "recommend_reason_zh": null,
-      "source": "X：OpenRouter (@OpenRouter)",
-      "source_name": "X：OpenRouter (@OpenRouter)",
-      "site_id": "aihot",
-      "published_at": "2026-11-09T19:29:40Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
       "id": "56f20bd418babd53625021226aaecc845a1330d2",
       "story_id": null,
       "title": "Introducing the New Auto and Auto Code Routers",
@@ -3356,13 +3340,13 @@
       "curated": false
     },
     {
-      "id": "1e30d6be8dc4a8de9e5a843b42cc0ca0870551b3",
+      "id": "775ab19a55ce9f8d010672775c46423d1432840f",
       "story_id": null,
-      "title": "What Is an LLM Gateway? The Missing Layer Between Your App and AI Models",
+      "title": "What Is an AI Gateway? Architecture, Routing, and How to Choose One",
       "title_zh": null,
       "title_en": null,
       "url": "https://openrouter.ai/blog/insights/llm-gateway",
-      "summary": "Without an LLM gateway, provider outages become user-facing errors and AI spend stays opaque. Compare the best options by routing, compliance, and setup time.",
+      "summary": "An AI gateway sits between your app and model providers to handle routing, failover, spend controls, and observability across LLMs, image, video, and audio models.",
       "recommend_reason_zh": null,
       "source": "OpenRouter Blog",
       "source_name": "OpenRouter Blog",
