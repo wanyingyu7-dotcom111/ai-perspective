@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-18T07:45:00.422346Z",
+  "generated_at": "2026-12-18T09:02:06.895934Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -12,45 +12,45 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "story_count": 2060,
-  "unique_story_count": 1937,
+  "story_count": 2067,
+  "unique_story_count": 1955,
   "counts": {
     "by_company_topic": {
-      "anthropic": 311,
+      "anthropic": 315,
       "apple": 28,
       "cursor": 2,
-      "deepseek": 72,
-      "doubao": 36,
-      "google-gemini": 243,
+      "deepseek": 75,
+      "doubao": 33,
+      "google-gemini": 245,
       "huggingface": 25,
       "hunyuan": 10,
       "kimi": 19,
       "meta-llama": 10,
-      "microsoft": 41,
-      "minimax": 25,
-      "nvidia": 81,
-      "openai": 375,
+      "microsoft": 43,
+      "minimax": 26,
+      "nvidia": 82,
+      "openai": 378,
       "openrouter": 11,
       "perplexity": 24,
-      "qwen": 27,
-      "xai": 23,
+      "qwen": 28,
+      "xai": 24,
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 433,
-      "monetization": 57,
-      "product-entry": 42,
-      "workplace": 83
+      "agent-ecosystem": 436,
+      "monetization": 56,
+      "product-entry": 43,
+      "workplace": 85
     },
     "by_importance_label": {
-      "值得关注": 1605,
+      "值得关注": 1611,
       "多源热议": 44,
-      "官方更新": 218,
-      "行业动态": 193
+      "官方更新": 216,
+      "行业动态": 196
     },
     "by_source_count_bucket": {
-      "1": 1935,
-      "2": 76,
+      "1": 1941,
+      "2": 77,
       "3+": 49
     }
   },
@@ -84,20 +84,6 @@
       ]
     },
     {
-      "story_id": "story_d7fd1369124f",
-      "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "importance_score": 0.861,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "nvidia",
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_9e4504a3e5c8",
       "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面 / Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
@@ -107,6 +93,20 @@
       "archive_date": "2026-12-15",
       "company_topics": [
         "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d7fd1369124f",
+      "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "importance_score": 0.8578,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "nvidia",
+        "huggingface"
       ],
       "lens_topics": []
     },
@@ -190,7 +190,7 @@
       "story_id": "story_d02eeb275abe",
       "title": "如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM / Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "importance_score": 0.8386,
+      "importance_score": 0.8358,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -203,7 +203,7 @@
       "story_id": "story_ef4b415b6ee8",
       "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源 / Mistral 5. Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5",
-      "importance_score": 0.8363,
+      "importance_score": 0.8338,
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-18",
@@ -218,7 +218,7 @@
       "story_id": "story_7ae9faac1bb6",
       "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
       "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-      "importance_score": 0.8352,
+      "importance_score": 0.8322,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -234,22 +234,7 @@
       "story_id": "story_1bf3282ff6c9",
       "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
       "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
-      "importance_score": 0.8348,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_649199d0a31d",
-      "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "importance_score": 0.8319,
+      "importance_score": 0.8318,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -276,10 +261,38 @@
       ]
     },
     {
+      "story_id": "story_649199d0a31d",
+      "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "importance_score": 0.829,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_ff6dae2c415b",
+      "title": "不再充当人工智能的中间人：与 QoderWake Groups 的人类代理团队合作 / Stop Being the Go-Between for AI: Human-Agent Teamwork with QoderWake Groups",
+      "url": "https://www.alibabacloud.com/blog/stop-being-the-go-between-for-ai-human-agent-teamwork-with-qoderwake-groups_603914",
+      "importance_score": 0.828,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_cfd92624af83",
       "title": "HappyWan及Wan3.0上线阿里云AI网关 / HappyWan and Wan3.0 Launch on Alibaba Cloud AI Gateway",
       "url": "https://www.alibabacloud.com/blog/happywan-and-wan3-0-launch-on-alibaba-cloud-ai-gateway_603913",
-      "importance_score": 0.8309,
+      "importance_score": 0.828,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -290,53 +303,12 @@
       "story_id": "story_037093b8c367",
       "title": "人工智能原生，现在 |阿里云Milvus AI功能：从能力集成到生产部署 / AI Native, Now | Alibaba Cloud Milvus AI Function: From Capability Integration to Production Deployment",
       "url": "https://www.alibabacloud.com/blog/ai-native-now-%7C-alibaba-cloud-milvus-ai-function-from-capability-integration-to-production-deployment_603911",
-      "importance_score": 0.8309,
+      "importance_score": 0.828,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
       "company_topics": [],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_d7ff5f1df975",
-      "title": "为编码代理构建 CLI / Building a CLI for coding agents",
-      "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
-      "importance_score": 0.8287,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_f2227a9044d3",
-      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
-      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
-      "importance_score": 0.8276,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_d3933bba18d0",
-      "title": "Granite Switch 4.1.2 发布：升级 Decision 适配器并新增 MCP 智能体工具 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "importance_score": 0.8273,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_d493a0f05097",
@@ -365,6 +337,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_d7ff5f1df975",
+      "title": "为编码代理构建 CLI / Building a CLI for coding agents",
+      "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+      "importance_score": 0.8257,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_03e528160c5a",
       "title": "当LLM调用进入执行引擎时：StarRocks AI函数内部 / When LLM Calls Enter the Execution Engine: Inside StarRocks AI Function",
       "url": "https://www.alibabacloud.com/blog/when-llm-calls-enter-the-execution-engine-inside-starrocks-ai-function_603894",
@@ -390,34 +375,31 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_214b1e9ba7cf",
-      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "importance_score": 0.8251,
+      "story_id": "story_f2227a9044d3",
+      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "importance_score": 0.8247,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
-      "company_topics": [
-        "microsoft"
-      ],
+      "company_topics": [],
       "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
+        "agent-ecosystem"
       ]
     },
     {
-      "story_id": "story_3f797cc5ec95",
-      "title": "千问办公客户端更新：千问办公 2.8.0",
-      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月18日",
-      "importance_score": 0.8249,
+      "story_id": "story_d3933bba18d0",
+      "title": "Granite Switch 4.1.2 发布：升级 Decision 适配器并新增 MCP 智能体工具 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "importance_score": 0.8246,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
       "company_topics": [
-        "qwen"
+        "huggingface"
       ],
       "lens_topics": [
-        "workplace"
+        "agent-ecosystem"
       ]
     },
     {
@@ -449,6 +431,37 @@
       ]
     },
     {
+      "story_id": "story_214b1e9ba7cf",
+      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "importance_score": 0.8224,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_3f797cc5ec95",
+      "title": "千问办公客户端更新：千问办公 2.8.0",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月18日",
+      "importance_score": 0.822,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_387b5800afc9",
       "title": "n8n 企业助手：更多构建者，相同治理 / n8n Assistant for Enterprise: more builders, same governance",
       "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2",
@@ -458,21 +471,6 @@
       "archive_date": "2026-12-16",
       "company_topics": [],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_a75c5b96f3c7",
-      "title": "Replit Cloud Agents 现在通过 OpenAI Daybreak Trusted Access 确保您的应用程序安全 / Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
-      "url": "https://replit.com/blog/openai-daybreak-early-access",
-      "importance_score": 0.8214,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_f2a406bc1ea3",
@@ -518,6 +516,21 @@
       ]
     },
     {
+      "story_id": "story_a75c5b96f3c7",
+      "title": "Replit Cloud Agents 现在通过 OpenAI Daybreak Trusted Access 确保您的应用程序安全 / Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
+      "url": "https://replit.com/blog/openai-daybreak-early-access",
+      "importance_score": 0.8187,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_141886ae06a5",
       "title": "New channels for n8n Agents: Microsoft Teams, WhatsApp (Business Platform), and your own apps",
       "url": "https://blog.n8n.io/agent-channels",
@@ -551,19 +564,6 @@
       "source_count": 1,
       "archive_date": "2026-12-16",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_0dd2815edc4c",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "importance_score": 0.8175,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "openai"
-      ],
       "lens_topics": []
     },
     {
