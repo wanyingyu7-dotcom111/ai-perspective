@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-18T16:48:54.552311Z",
+  "generated_at": "2026-12-18T17:54:29.227888Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
-  "total_events": 18,
+  "total_events": 20,
   "events": [
-    {
-      "story_id": "story_bf0e3fc135f7",
-      "item_id": "15383076f31f6d0fb4cf011a1d4d40f210ab2fb4",
-      "merged_into": "story_bf0e3fc135f7",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
     {
       "story_id": "story_28786d7ab2bd",
       "item_id": "fc5a1f6c240613700e4745a71d8860aa3ea2bd72",
@@ -42,6 +35,13 @@
       "story_id": "story_7a1cb3b134fc",
       "item_id": "0bb0ab465258683a0ec2465b57390c3f0dc6791a",
       "merged_into": "story_7a1cb3b134fc",
+      "reason": "title_similarity",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_9c9a441f41d7",
+      "item_id": "343136bcc15458758fff9cae68ee49e78a0f8bda",
+      "merged_into": "story_9c9a441f41d7",
       "reason": "title_similarity",
       "similarity": 1.0
     },
@@ -116,9 +116,9 @@
       "similarity": 1.0
     },
     {
-      "story_id": "story_fe75f9ef3aea",
-      "item_id": "c5c3510f626ab068540923bb0401b1dbf3fb9f52",
-      "merged_into": "story_fe75f9ef3aea",
+      "story_id": "story_95da44b6d290",
+      "item_id": "5bc5956b689e972f795925ee5a63bf5fbadb3308",
+      "merged_into": "story_95da44b6d290",
       "reason": "canonical_url",
       "similarity": 1.0
     },
@@ -126,6 +126,20 @@
       "story_id": "story_b576b8f6f237",
       "item_id": "0b3416a6598103c24b5e4fa97f88b42899ec5394",
       "merged_into": "story_b576b8f6f237",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_72733d8622e7",
+      "item_id": "2e816d5dcb376b5d91e73cb54351f4d94e5473f0",
+      "merged_into": "story_72733d8622e7",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_fe75f9ef3aea",
+      "item_id": "0b152106b735eb82fde56b5ab5d6871df8c2856c",
+      "merged_into": "story_fe75f9ef3aea",
       "reason": "canonical_url",
       "similarity": 1.0
     }

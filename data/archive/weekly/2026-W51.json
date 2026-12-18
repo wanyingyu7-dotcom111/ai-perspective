@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-18T16:48:54.552311Z",
+  "generated_at": "2026-12-18T17:54:29.227888Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -13,49 +13,62 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "story_count": 2354,
-  "unique_story_count": 2047,
+  "story_count": 2352,
+  "unique_story_count": 2074,
   "counts": {
     "by_company_topic": {
-      "anthropic": 369,
+      "anthropic": 368,
       "apple": 29,
       "cursor": 2,
       "deepseek": 74,
       "doubao": 36,
-      "google-gemini": 260,
-      "huggingface": 32,
+      "google-gemini": 263,
+      "huggingface": 30,
       "hunyuan": 10,
       "kimi": 17,
       "meta-llama": 10,
-      "microsoft": 50,
+      "microsoft": 49,
       "minimax": 24,
-      "nvidia": 86,
-      "openai": 416,
+      "nvidia": 85,
+      "openai": 421,
       "openrouter": 15,
-      "perplexity": 31,
+      "perplexity": 28,
       "qwen": 26,
       "xai": 30,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 499,
+      "agent-ecosystem": 492,
       "monetization": 61,
       "product-entry": 45,
-      "workplace": 102
+      "workplace": 101
     },
     "by_importance_label": {
-      "值得关注": 1819,
+      "值得关注": 1817,
       "多源热议": 47,
-      "官方更新": 263,
-      "行业动态": 225
+      "官方更新": 262,
+      "行业动态": 226
     },
     "by_source_count_bucket": {
-      "1": 2211,
+      "1": 2208,
       "2": 92,
-      "3+": 51
+      "3+": 52
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_95da44b6d290",
+      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频 / Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "importance_score": 0.886,
+      "importance_label": "官方更新",
+      "source_count": 3,
+      "archive_date": "2026-12-19",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
     {
       "story_id": "story_359ddcdcf3b2",
       "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -83,19 +96,6 @@
       "lens_topics": [
         "workplace"
       ]
-    },
-    {
-      "story_id": "story_95da44b6d290",
-      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频 / Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "importance_score": 0.8635,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-19",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_9e4504a3e5c8",
@@ -164,82 +164,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_edbbcaa3919d",
-      "title": "Agents Are Going Async",
-      "url": "https://www.langchain.com/blog/agents-are-going-async",
-      "importance_score": 0.8428,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_b8e817e4b963",
-      "title": "为什么托管代理是代理建设的下一个重大事件 / Why managed agents are the next big thing in agent building",
-      "url": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building",
-      "importance_score": 0.8427,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_4ff814a9f8cb",
-      "title": "我们如何优化深度代理的浏览器使用 / How We Optimized Browser Use for Deep Agents",
-      "url": "https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents",
-      "importance_score": 0.8427,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_d439afce7407",
-      "title": "如何使用托管代理中的 Schedules SDK 构建主动、始终在线的代理 / How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents",
-      "url": "https://www.langchain.com/blog/proactive-agents",
-      "importance_score": 0.8426,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_27bfdc9e7fbb",
-      "title": "我们在中断时运送的所有物品 / Everything we shipped at Interrupt",
-      "url": "https://www.langchain.com/blog/interrupt-2026-overview",
-      "importance_score": 0.8426,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_a1b99cc82da7",
-      "title": "适用于广告的最佳人工智能视频调整器：将一个视频适合每个展示位置 / Best AI Video Resizers for Ads: Fit One Video to Every Placement",
-      "url": "https://lumalabs.ai/news/ai-video-resizers-ads",
-      "importance_score": 0.8424,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_2ab09c233fc8",
       "title": "适合创意团队的最佳企业人工智能平台：除了试点之外还要寻找什么 / Best Enterprise AI Platforms for Creative Teams: What to Look for Beyond the Pilot",
       "url": "https://lumalabs.ai/news/enterprise-ai-platforms-creative-teams",
@@ -247,17 +171,6 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6d479058974b",
-      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "importance_score": 0.8419,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
       "company_topics": [],
       "lens_topics": []
     },
@@ -275,17 +188,15 @@
       ]
     },
     {
-      "story_id": "story_70d2b38a2ece",
-      "title": "最佳免费人工智能视频编辑器：无需付费即可编辑素材的工具 / Best Free AI Video Editors: Tools That Edit Footage Without a Paywall",
-      "url": "https://lumalabs.ai/news/free-ai-video-editors",
-      "importance_score": 0.8418,
+      "story_id": "story_e70dc2b4a077",
+      "title": "最佳动态创意优化 (DCO) 平台 / Best Dynamic Creative Optimization (DCO) Platforms",
+      "url": "https://lumalabs.ai/news/dynamic-creative-optimization-platforms",
+      "importance_score": 0.8414,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-19",
       "company_topics": [],
-      "lens_topics": [
-        "monetization"
-      ]
+      "lens_topics": []
     },
     {
       "story_id": "story_dd39ce7dde47",
@@ -327,6 +238,82 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_edbbcaa3919d",
+      "title": "Agents Are Going Async",
+      "url": "https://www.langchain.com/blog/agents-are-going-async",
+      "importance_score": 0.84,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_b8e817e4b963",
+      "title": "为什么托管代理是代理建设的下一个重大事件 / Why managed agents are the next big thing in agent building",
+      "url": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building",
+      "importance_score": 0.8399,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_4ff814a9f8cb",
+      "title": "我们如何优化深度代理的浏览器使用 / How We Optimized Browser Use for Deep Agents",
+      "url": "https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents",
+      "importance_score": 0.8399,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_d439afce7407",
+      "title": "如何使用托管代理中的 Schedules SDK 构建主动、始终在线的代理 / How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents",
+      "url": "https://www.langchain.com/blog/proactive-agents",
+      "importance_score": 0.8398,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_27bfdc9e7fbb",
+      "title": "我们在中断时运送的所有物品 / Everything we shipped at Interrupt",
+      "url": "https://www.langchain.com/blog/interrupt-2026-overview",
+      "importance_score": 0.8398,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_a1b99cc82da7",
+      "title": "适用于广告的最佳人工智能视频调整器：将一个视频适合每个展示位置 / Best AI Video Resizers for Ads: Fit One Video to Every Placement",
+      "url": "https://lumalabs.ai/news/ai-video-resizers-ads",
+      "importance_score": 0.8396,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_882e616c91e4",
       "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
       "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
@@ -338,10 +325,10 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_ace969533cb9",
-      "title": "Best Free Image to Video AI Generators: What Each Free Plan Actually Gives You",
-      "url": "https://lumalabs.ai/news/free-image-video-ai-generators",
-      "importance_score": 0.8387,
+      "story_id": "story_6d479058974b",
+      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "importance_score": 0.8391,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-19",
@@ -349,10 +336,36 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_70d2b38a2ece",
+      "title": "最佳免费人工智能视频编辑器：无需付费即可编辑素材的工具 / Best Free AI Video Editors: Tools That Edit Footage Without a Paywall",
+      "url": "https://lumalabs.ai/news/free-ai-video-editors",
+      "importance_score": 0.839,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": [
+        "monetization"
+      ]
+    },
+    {
+      "story_id": "story_9c9a441f41d7",
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "importance_score": 0.836,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-19",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_7a1cb3b134fc",
       "title": "摩根士丹利与Claude合作调查财务差异并帮助基金管理 / Morgan Stanley works with Claude to investigate financial differences and help fund administration",
       "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
-      "importance_score": 0.8382,
+      "importance_score": 0.836,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-19",
@@ -362,6 +375,30 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_ace969533cb9",
+      "title": "最佳免费图像到视频人工智能生成器：每个免费计划实际上为您提供了什么 / Best Free Image to Video AI Generators: What Each Free Plan Actually Gives You",
+      "url": "https://lumalabs.ai/news/free-image-video-ai-generators",
+      "importance_score": 0.836,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_421112a64e6c",
+      "title": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程 / How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "importance_score": 0.836,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_6e623f569900",
@@ -379,21 +416,6 @@
       ]
     },
     {
-      "story_id": "story_fe75f9ef3aea",
-      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本 / Introducing Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
-      "importance_score": 0.8295,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-19",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_d493a0f05097",
       "title": "我们如何构建符合我们公司价值观的 AI SDR / How we built an AI SDR that aligns with our company values",
       "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values",
@@ -402,6 +424,21 @@
       "source_count": 1,
       "archive_date": "2026-12-17",
       "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_fe75f9ef3aea",
+      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本 / Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "importance_score": 0.8267,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-19",
+      "company_topics": [
+        "google-gemini"
+      ],
       "lens_topics": [
         "agent-ecosystem"
       ]
@@ -512,17 +549,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_fbc80ad08db8",
-      "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-      "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
-      "importance_score": 0.8201,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_f2a406bc1ea3",
       "title": "2026 年最佳 Higgsfield 替代品：定价、运动控制和 MCP / Best Higgsfield Alternatives in 2026: Pricing, Motion Control, and MCP",
       "url": "https://viggle.ai/blog/best-higgsfield-alternatives",
@@ -548,38 +574,6 @@
         "openai"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_63214b8ee2bd",
-      "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-      "importance_score": 0.8192,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_7ae9faac1bb6",
-      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-      "importance_score": 0.8189,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
     }
   ]
 }
