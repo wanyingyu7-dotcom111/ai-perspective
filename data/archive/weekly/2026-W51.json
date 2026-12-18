@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-17T21:57:48.031282Z",
+  "generated_at": "2026-12-17T23:51:37.272963Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -12,46 +12,46 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "story_count": 2093,
-  "unique_story_count": 1855,
+  "story_count": 2084,
+  "unique_story_count": 1870,
   "counts": {
     "by_company_topic": {
-      "anthropic": 318,
-      "apple": 29,
+      "anthropic": 316,
+      "apple": 30,
       "cursor": 2,
-      "deepseek": 69,
+      "deepseek": 71,
       "doubao": 37,
-      "google-gemini": 251,
-      "huggingface": 24,
+      "google-gemini": 248,
+      "huggingface": 25,
       "hunyuan": 11,
       "kimi": 19,
       "meta-llama": 12,
-      "microsoft": 38,
+      "microsoft": 39,
       "minimax": 26,
-      "nvidia": 83,
+      "nvidia": 84,
       "openai": 383,
-      "openrouter": 12,
+      "openrouter": 11,
       "perplexity": 25,
       "qwen": 26,
-      "xai": 17,
+      "xai": 20,
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 447,
-      "monetization": 59,
-      "product-entry": 42,
-      "workplace": 80
+      "agent-ecosystem": 445,
+      "monetization": 60,
+      "product-entry": 43,
+      "workplace": 81
     },
     "by_importance_label": {
-      "值得关注": 1623,
-      "多源热议": 46,
-      "官方更新": 224,
-      "行业动态": 200
+      "值得关注": 1613,
+      "多源热议": 45,
+      "官方更新": 229,
+      "行业动态": 197
     },
     "by_source_count_bucket": {
-      "1": 1964,
-      "2": 78,
-      "3+": 51
+      "1": 1955,
+      "2": 79,
+      "3+": 50
     }
   },
   "top_stories": [
@@ -84,19 +84,6 @@
       ]
     },
     {
-      "story_id": "story_d02eeb275abe",
-      "title": "如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "importance_score": 0.8615,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_9e4504a3e5c8",
       "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面 / Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
@@ -123,10 +110,23 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_d02eeb275abe",
+      "title": "如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "importance_score": 0.8568,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_ef4b415b6ee8",
       "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源 / Mistral 5. Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5",
-      "importance_score": 0.8569,
+      "importance_score": 0.8527,
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-18",
@@ -138,31 +138,18 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_f2227a9044d3",
-      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
-      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "story_id": "story_649199d0a31d",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
       "importance_score": 0.8512,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_d3933bba18d0",
-      "title": "Granite Switch 4.1.2 发布：升级 Decision 适配器并新增 MCP 智能体工具 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "importance_score": 0.8497,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
       "company_topics": [
-        "huggingface"
+        "microsoft"
       ],
       "lens_topics": [
-        "agent-ecosystem"
+        "workplace"
       ]
     },
     {
@@ -177,10 +164,38 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_f2227a9044d3",
+      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "importance_score": 0.8463,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_d3933bba18d0",
+      "title": "Granite Switch 4.1.2 发布：升级 Decision 适配器并新增 MCP 智能体工具 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "importance_score": 0.8451,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_214b1e9ba7cf",
       "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
       "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "importance_score": 0.8474,
+      "importance_score": 0.8428,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
@@ -190,21 +205,6 @@
       "lens_topics": [
         "agent-ecosystem",
         "workplace"
-      ]
-    },
-    {
-      "story_id": "story_a75c5b96f3c7",
-      "title": "Replit Cloud Agents 现在通过 OpenAI Daybreak Trusted Access 确保您的应用程序安全 / Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
-      "url": "https://replit.com/blog/openai-daybreak-early-access",
-      "importance_score": 0.8431,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
       ]
     },
     {
@@ -249,19 +249,6 @@
       ]
     },
     {
-      "story_id": "story_0dd2815edc4c",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "importance_score": 0.8396,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_882e616c91e4",
       "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
       "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
@@ -273,39 +260,30 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_4c07a7ad91df",
-      "title": "基于您自己的数据的人工智能投资研究 / AI for investment research, built on your own data",
-      "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
-      "importance_score": 0.8344,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_17460bb088a9",
-      "title": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-      "importance_score": 0.8316,
+      "story_id": "story_a75c5b96f3c7",
+      "title": "Replit Cloud Agents 现在通过 OpenAI Daybreak Trusted Access 确保您的应用程序安全 / Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
+      "url": "https://replit.com/blog/openai-daybreak-early-access",
+      "importance_score": 0.8387,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
       "company_topics": [
-        "google-gemini"
+        "openai"
       ],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
-      "story_id": "story_16753a22c19d",
-      "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "importance_score": 0.8316,
+      "story_id": "story_0dd2815edc4c",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "importance_score": 0.835,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-18",
       "company_topics": [
-        "google-gemini"
+        "openai"
       ],
       "lens_topics": []
     },
@@ -325,44 +303,14 @@
       ]
     },
     {
-      "story_id": "story_d00c7071b302",
-      "title": "Talk instead of type with Claude in more apps and languages",
-      "url": "https://claude.com/resources/articles/talk-instead-of-type",
-      "importance_score": 0.8281,
+      "story_id": "story_4c07a7ad91df",
+      "title": "基于您自己的数据的人工智能投资研究 / AI for investment research, built on your own data",
+      "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
+      "importance_score": 0.8298,
       "importance_label": "官方更新",
-      "source_count": 2,
+      "source_count": 1,
       "archive_date": "2026-12-18",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": [
-        "monetization"
-      ]
-    },
-    {
-      "story_id": "story_9b83351b422d",
-      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
-      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
-      "importance_score": 0.8281,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_939b81353070",
-      "title": "The path to an AI-native SDLC: where and how to start",
-      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-      "importance_score": 0.8281,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "anthropic"
-      ],
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -377,6 +325,32 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_17460bb088a9",
+      "title": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "importance_score": 0.827,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_16753a22c19d",
+      "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "importance_score": 0.827,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_fbe6f1e9b1c5",
@@ -417,17 +391,45 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_d2d49463363c",
-      "title": "您的数据资产中最被低估的数据集 / The Most Underestimated Dataset In Your Data Estate",
-      "url": "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
-      "importance_score": 0.824,
+      "story_id": "story_d00c7071b302",
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "importance_score": 0.8245,
       "importance_label": "官方更新",
-      "source_count": 1,
+      "source_count": 2,
       "archive_date": "2026-12-18",
-      "company_topics": [],
+      "company_topics": [
+        "anthropic"
+      ],
       "lens_topics": [
-        "agent-ecosystem"
+        "monetization"
       ]
+    },
+    {
+      "story_id": "story_9b83351b422d",
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "importance_score": 0.8245,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_939b81353070",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "importance_score": 0.8245,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-18",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_539bdae96e05",
@@ -494,6 +496,19 @@
         "openai"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_d2d49463363c",
+      "title": "您的数据资产中最被低估的数据集 / The Most Underestimated Dataset In Your Data Estate",
+      "url": "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
+      "importance_score": 0.8194,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-18",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_63214b8ee2bd",
@@ -572,23 +587,6 @@
         "openai"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_05328842237c",
-      "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-      "importance_score": 0.8153,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "anthropic",
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
     }
   ]
 }

@@ -3,13 +3,13 @@
   "name": "端侧 AI",
   "description": "跑在手机、电脑与边缘设备上的小模型、本地推理与端侧芯片。",
   "group": "tech",
-  "item_count": 1,
-  "listed_count": 1,
-  "recent_item_count": 1,
+  "item_count": 2,
+  "listed_count": 2,
+  "recent_item_count": 2,
   "latest_title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
   "latest_published_at": "2026-12-17T20:16:22Z",
   "items_url": "data/topics/on-device.json",
-  "generated_at": "2026-12-17T21:57:48.031282Z",
+  "generated_at": "2026-12-17T23:51:37.272963Z",
   "items": [
     {
       "id": "story_a45159441635",
@@ -26,6 +26,22 @@
       "published_at": "2026-12-17T20:16:22Z",
       "source_count": 1,
       "curated": false
+    },
+    {
+      "id": "story_057c97a10a8c",
+      "story_id": "story_057c97a10a8c",
+      "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+      "title_zh": null,
+      "title_en": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+      "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+      "summary": "Mixture-of-Experts (MoE) models are increasingly deployed alongside Speculative Decoding (SD) to accelerate inference, but combining the two is challenging. SD improves the inference speed of dense models by verifying groups of tokens in parallel. However, the inference speedup…",
+      "recommend_reason_zh": null,
+      "source": "Apple Machine Learning Research",
+      "source_name": "Apple Machine Learning Research",
+      "site_id": "official_ai",
+      "published_at": "2026-12-17T00:00:00Z",
+      "source_count": 1,
+      "curated": true
     }
   ]
 }
