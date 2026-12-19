@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:56:52.450850Z",
+  "generated_at": "2026-12-19T04:48:12.879681Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -138,16 +138,16 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8669,
-      "importance": 0.8669,
-      "importance_score": 0.8669,
+      "score": 0.8633,
+      "importance": 0.8633,
+      "importance_score": 0.8633,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7606,
+        "recency": 0.7405,
         "story_heat": 0.5
       },
       "category": "official",
@@ -171,6 +171,100 @@
         "url": "https://openai.com/index/introducing-gpt-live-1-2",
         "source": "OpenAI News",
         "source_name": "OpenAI News"
+      }
+    },
+    {
+      "story_id": "story_b57b3e311592",
+      "editorial_focus": "general",
+      "title": "Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
+      "url": "https://lumalabs.ai/news/stable-diffusion-vs-midjourney",
+      "primary_url": "https://lumalabs.ai/news/stable-diffusion-vs-midjourney",
+      "source": "Luma News",
+      "source_name": "Luma News",
+      "sources": [
+        {
+          "id": "778fa67c6b8bae0415aa0a2d2ff42c20782fcbac",
+          "title": "Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
+          "title_zh": null,
+          "title_en": "Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
+          "title_original": "Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
+          "summary": "",
+          "recommend_reason_zh": null,
+          "url": "https://lumalabs.ai/news/stable-diffusion-vs-midjourney",
+          "source": "Luma News",
+          "source_name": "Luma News",
+          "site_id": "official_ai",
+          "select_tier": "T1",
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-19T03:12:39.753000Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Luma News"
+      ],
+      "select_tier": "T1",
+      "source_heat": 1.0,
+      "other_source_count": 0,
+      "relation": "primary",
+      "parent_story_id": null,
+      "follow_up_of": null,
+      "follow_up_count": 0,
+      "follow_ups": [],
+      "items": [
+        {
+          "id": "778fa67c6b8bae0415aa0a2d2ff42c20782fcbac",
+          "title": "Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
+          "title_zh": null,
+          "title_en": "Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
+          "title_original": "Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
+          "summary": "",
+          "recommend_reason_zh": null,
+          "url": "https://lumalabs.ai/news/stable-diffusion-vs-midjourney",
+          "source": "Luma News",
+          "source_name": "Luma News",
+          "site_id": "official_ai",
+          "select_tier": "T1",
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-19T03:12:39.753000Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8479,
+      "importance": 0.8479,
+      "importance_score": 0.8479,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "technical_penalty": 0.0,
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9773,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-19T03:12:39.753000Z",
+      "latest_at": "2026-12-19T03:12:39.753000Z",
+      "primary_item": {
+        "id": "778fa67c6b8bae0415aa0a2d2ff42c20782fcbac",
+        "site_id": "official_ai",
+        "title": "Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
+        "title_zh": null,
+        "title_en": "Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
+        "title_original": "Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
+        "summary": "",
+        "recommend_reason_zh": null,
+        "url": "https://lumalabs.ai/news/stable-diffusion-vs-midjourney",
+        "source": "Luma News",
+        "source_name": "Luma News"
       }
     },
     {
@@ -237,16 +331,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8499,
-      "importance": 0.8499,
-      "importance_score": 0.8499,
+      "score": 0.8452,
+      "importance": 0.8452,
+      "importance_score": 0.8452,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9881,
+        "recency": 0.962,
         "story_heat": 0.0
       },
       "category": "official",
@@ -269,100 +363,6 @@
         "url": "https://community.perplexity.ai/t/gemini-helium-is-now-available-on-the-perplexity-agent-api-and-orchestrator-api/7109",
         "source": "Perplexity API Announcements",
         "source_name": "Perplexity API Announcements"
-      }
-    },
-    {
-      "story_id": "story_d5afbe1dcd71",
-      "editorial_focus": "general",
-      "title": "Leonardo AI 与 Midjourney：哪种图像生成器更适合团队？ / Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
-      "url": "https://lumalabs.ai/news/leonardo-ai-vs-midjourney",
-      "primary_url": "https://lumalabs.ai/news/leonardo-ai-vs-midjourney",
-      "source": "Luma News",
-      "source_name": "Luma News",
-      "sources": [
-        {
-          "id": "75d0e35f54f79502f26e8bb0aa1a7bfd1a492497",
-          "title": "Leonardo AI 与 Midjourney：哪种图像生成器更适合团队？ / Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
-          "title_zh": "Leonardo AI 与 Midjourney：哪种图像生成器更适合团队？",
-          "title_en": "Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
-          "title_original": "Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
-          "summary": "",
-          "recommend_reason_zh": null,
-          "url": "https://lumalabs.ai/news/leonardo-ai-vs-midjourney",
-          "source": "Luma News",
-          "source_name": "Luma News",
-          "site_id": "official_ai",
-          "select_tier": "T1",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-19T02:09:57.036000Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Luma News"
-      ],
-      "select_tier": "T1",
-      "source_heat": 1.0,
-      "other_source_count": 0,
-      "relation": "primary",
-      "parent_story_id": null,
-      "follow_up_of": null,
-      "follow_up_count": 0,
-      "follow_ups": [],
-      "items": [
-        {
-          "id": "75d0e35f54f79502f26e8bb0aa1a7bfd1a492497",
-          "title": "Leonardo AI 与 Midjourney：哪种图像生成器更适合团队？ / Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
-          "title_zh": "Leonardo AI 与 Midjourney：哪种图像生成器更适合团队？",
-          "title_en": "Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
-          "title_original": "Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
-          "summary": "",
-          "recommend_reason_zh": null,
-          "url": "https://lumalabs.ai/news/leonardo-ai-vs-midjourney",
-          "source": "Luma News",
-          "source_name": "Luma News",
-          "site_id": "official_ai",
-          "select_tier": "T1",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-19T02:09:57.036000Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.842,
-      "importance": 0.842,
-      "importance_score": 0.842,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "technical_penalty": 0.0,
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9888,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-19T02:09:57.036000Z",
-      "latest_at": "2026-12-19T02:09:57.036000Z",
-      "primary_item": {
-        "id": "75d0e35f54f79502f26e8bb0aa1a7bfd1a492497",
-        "site_id": "official_ai",
-        "title": "Leonardo AI 与 Midjourney：哪种图像生成器更适合团队？ / Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
-        "title_zh": "Leonardo AI 与 Midjourney：哪种图像生成器更适合团队？",
-        "title_en": "Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
-        "title_original": "Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
-        "summary": "",
-        "recommend_reason_zh": null,
-        "url": "https://lumalabs.ai/news/leonardo-ai-vs-midjourney",
-        "source": "Luma News",
-        "source_name": "Luma News"
       }
     },
     {
@@ -425,16 +425,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8404,
-      "importance": 0.8404,
-      "importance_score": 0.8404,
+      "score": 0.8362,
+      "importance": 0.8362,
+      "importance_score": 0.8362,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8913,
+        "recency": 0.8677,
         "story_heat": 0.0
       },
       "category": "official",
@@ -519,16 +519,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8268,
-      "importance": 0.8268,
-      "importance_score": 0.8268,
+      "score": 0.8225,
+      "importance": 0.8225,
+      "importance_score": 0.8225,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9047,
+        "recency": 0.8808,
         "story_heat": 0.0
       },
       "category": "official",
@@ -551,6 +551,100 @@
         "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
         "source": "Meta AI / Muse Newsroom",
         "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_d7fd1369124f",
+      "editorial_focus": "general",
+      "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog",
+      "source_name": "Hugging Face Blog",
+      "sources": [
+        {
+          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+          "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_zh": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要",
+          "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "summary": "",
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "Hugging Face Blog",
+          "source_name": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "select_tier": "T1",
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-18T05:00:13Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "select_tier": "T1",
+      "source_heat": 1.0,
+      "other_source_count": 0,
+      "relation": "primary",
+      "parent_story_id": null,
+      "follow_up_of": null,
+      "follow_up_count": 0,
+      "follow_ups": [],
+      "items": [
+        {
+          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+          "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_zh": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要",
+          "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "summary": "",
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "Hugging Face Blog",
+          "source_name": "Hugging Face Blog",
+          "site_id": "official_ai",
+          "select_tier": "T1",
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-18T05:00:13Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8156,
+      "importance": 0.8156,
+      "importance_score": 0.8156,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "technical_penalty": 0.0,
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.99,
+        "recency": 0.7092,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T05:00:13Z",
+      "latest_at": "2026-12-18T05:00:13Z",
+      "primary_item": {
+        "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+        "site_id": "official_ai",
+        "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "title_zh": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要",
+        "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "summary": "",
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "source": "Hugging Face Blog",
+        "source_name": "Hugging Face Blog"
       }
     },
     {
@@ -617,16 +711,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8191,
-      "importance": 0.8191,
-      "importance_score": 0.8191,
+      "score": 0.8147,
+      "importance": 0.8147,
+      "importance_score": 0.8147,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.82,
-        "recency": 0.917,
+        "recency": 0.8928,
         "story_heat": 0.0
       },
       "category": "official",
@@ -649,100 +743,6 @@
         "url": "https://suno.com/blog/a-look-back-at-the-spark-program",
         "source": "Suno Blog",
         "source_name": "Suno Blog"
-      }
-    },
-    {
-      "story_id": "story_d7fd1369124f",
-      "editorial_focus": "general",
-      "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face Blog",
-      "source_name": "Hugging Face Blog",
-      "sources": [
-        {
-          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-          "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "title_zh": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要",
-          "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "summary": "",
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "source": "Hugging Face Blog",
-          "source_name": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "select_tier": "T1",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-18T05:00:13Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "select_tier": "T1",
-      "source_heat": 1.0,
-      "other_source_count": 0,
-      "relation": "primary",
-      "parent_story_id": null,
-      "follow_up_of": null,
-      "follow_up_count": 0,
-      "follow_ups": [],
-      "items": [
-        {
-          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-          "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "title_zh": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要",
-          "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "summary": "",
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "source": "Hugging Face Blog",
-          "source_name": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "select_tier": "T1",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-18T05:00:13Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8191,
-      "importance": 0.8191,
-      "importance_score": 0.8191,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "technical_penalty": 0.0,
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.99,
-        "recency": 0.7284,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T05:00:13Z",
-      "latest_at": "2026-12-18T05:00:13Z",
-      "primary_item": {
-        "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-        "site_id": "official_ai",
-        "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "title_zh": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要",
-        "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "summary": "",
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-        "source": "Hugging Face Blog",
-        "source_name": "Hugging Face Blog"
       }
     },
     {
@@ -805,16 +805,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8184,
-      "importance": 0.8184,
-      "importance_score": 0.8184,
+      "score": 0.8144,
+      "importance": 0.8144,
+      "importance_score": 0.8144,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.858,
+        "recency": 0.8353,
         "story_heat": 0.0
       },
       "category": "official",
@@ -899,16 +899,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8177,
-      "importance": 0.8177,
-      "importance_score": 0.8177,
+      "score": 0.8136,
+      "importance": 0.8136,
+      "importance_score": 0.8136,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8538,
+        "recency": 0.8312,
         "story_heat": 0.0
       },
       "category": "official",
@@ -993,16 +993,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8177,
-      "importance": 0.8177,
-      "importance_score": 0.8177,
+      "score": 0.8136,
+      "importance": 0.8136,
+      "importance_score": 0.8136,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8538,
+        "recency": 0.8312,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1028,30 +1028,30 @@
       }
     },
     {
-      "story_id": "story_5772c5a67ecc",
+      "story_id": "story_1e54f2e53bbf",
       "editorial_focus": "general",
-      "title": "HeyGen 与 D-ID：AI 头像视频工具比较 / HeyGen vs D-ID: AI Avatar Video Tools Compared",
-      "url": "https://lumalabs.ai/news/heygen-vs-d-id",
-      "primary_url": "https://lumalabs.ai/news/heygen-vs-d-id",
+      "title": "Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
+      "url": "https://lumalabs.ai/news/luma-vs-node-based-tools",
+      "primary_url": "https://lumalabs.ai/news/luma-vs-node-based-tools",
       "source": "Luma News",
       "source_name": "Luma News",
       "sources": [
         {
-          "id": "f5898a2acf9a1b2550f5a100af78e57a04572a81",
-          "title": "HeyGen 与 D-ID：AI 头像视频工具比较 / HeyGen vs D-ID: AI Avatar Video Tools Compared",
-          "title_zh": "HeyGen 与 D-ID：AI 头像视频工具比较",
-          "title_en": "HeyGen vs D-ID: AI Avatar Video Tools Compared",
-          "title_original": "HeyGen vs D-ID: AI Avatar Video Tools Compared",
+          "id": "5402c3ef6d140240585e9aef56112451732661f8",
+          "title": "Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
+          "title_zh": null,
+          "title_en": "Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
+          "title_original": "Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
           "summary": "",
           "recommend_reason_zh": null,
-          "url": "https://lumalabs.ai/news/heygen-vs-d-id",
+          "url": "https://lumalabs.ai/news/luma-vs-node-based-tools",
           "source": "Luma News",
           "source_name": "Luma News",
           "site_id": "official_ai",
           "select_tier": "T1",
           "editorial_focus": "general",
           "editorial_tags": [],
-          "published_at": "2026-12-19T01:51:03.517000Z"
+          "published_at": "2026-12-19T04:16:31.515000Z"
         }
       ],
       "source_count": 1,
@@ -1068,35 +1068,35 @@
       "follow_ups": [],
       "items": [
         {
-          "id": "f5898a2acf9a1b2550f5a100af78e57a04572a81",
-          "title": "HeyGen 与 D-ID：AI 头像视频工具比较 / HeyGen vs D-ID: AI Avatar Video Tools Compared",
-          "title_zh": "HeyGen 与 D-ID：AI 头像视频工具比较",
-          "title_en": "HeyGen vs D-ID: AI Avatar Video Tools Compared",
-          "title_original": "HeyGen vs D-ID: AI Avatar Video Tools Compared",
+          "id": "5402c3ef6d140240585e9aef56112451732661f8",
+          "title": "Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
+          "title_zh": null,
+          "title_en": "Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
+          "title_original": "Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
           "summary": "",
           "recommend_reason_zh": null,
-          "url": "https://lumalabs.ai/news/heygen-vs-d-id",
+          "url": "https://lumalabs.ai/news/luma-vs-node-based-tools",
           "source": "Luma News",
           "source_name": "Luma News",
           "site_id": "official_ai",
           "select_tier": "T1",
           "editorial_focus": "general",
           "editorial_tags": [],
-          "published_at": "2026-12-19T01:51:03.517000Z"
+          "published_at": "2026-12-19T04:16:31.515000Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8412,
-      "importance": 0.8412,
-      "importance_score": 0.8412,
+      "score": 0.8426,
+      "importance": 0.8426,
+      "importance_score": 0.8426,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9843,
+        "recency": 0.9924,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1105,18 +1105,18 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-19T01:51:03.517000Z",
-      "latest_at": "2026-12-19T01:51:03.517000Z",
+      "earliest_at": "2026-12-19T04:16:31.515000Z",
+      "latest_at": "2026-12-19T04:16:31.515000Z",
       "primary_item": {
-        "id": "f5898a2acf9a1b2550f5a100af78e57a04572a81",
+        "id": "5402c3ef6d140240585e9aef56112451732661f8",
         "site_id": "official_ai",
-        "title": "HeyGen 与 D-ID：AI 头像视频工具比较 / HeyGen vs D-ID: AI Avatar Video Tools Compared",
-        "title_zh": "HeyGen 与 D-ID：AI 头像视频工具比较",
-        "title_en": "HeyGen vs D-ID: AI Avatar Video Tools Compared",
-        "title_original": "HeyGen vs D-ID: AI Avatar Video Tools Compared",
+        "title": "Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
+        "title_zh": null,
+        "title_en": "Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
+        "title_original": "Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
         "summary": "",
         "recommend_reason_zh": null,
-        "url": "https://lumalabs.ai/news/heygen-vs-d-id",
+        "url": "https://lumalabs.ai/news/luma-vs-node-based-tools",
         "source": "Luma News",
         "source_name": "Luma News"
       }
@@ -1220,16 +1220,16 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8053,
-      "importance": 0.8053,
-      "importance_score": 0.8053,
+      "score": 0.8012,
+      "importance": 0.8012,
+      "importance_score": 0.8012,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.85,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8538,
+        "recency": 0.8312,
         "story_heat": 0.25
       },
       "category": "industry",
@@ -1314,16 +1314,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8332,
-      "importance": 0.8332,
-      "importance_score": 0.8332,
+      "score": 0.8289,
+      "importance": 0.8289,
+      "importance_score": 0.8289,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8954,
+        "recency": 0.8718,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1349,37 +1349,35 @@
       }
     },
     {
-      "story_id": "story_fbc80ad08db8",
-      "editorial_focus": "product",
-      "title": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍 / The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-      "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
-      "primary_url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
-      "source": "Databricks Blog",
-      "source_name": "Databricks Blog",
+      "story_id": "story_1e7da3450110",
+      "editorial_focus": "general",
+      "title": "Kling 4.5 Preview 动作大片创作赛火热进行中！",
+      "url": "https://mp.weixin.qq.com/s/01e9kkgKtJ_hZcJ0lfqwMw",
+      "primary_url": "https://mp.weixin.qq.com/s/01e9kkgKtJ_hZcJ0lfqwMw",
+      "source": "公众号：可灵AI",
+      "source_name": "官方公众号",
       "sources": [
         {
-          "id": "f0f7119bb177ac1eade7a1ab1a96f0fad9c47bf1",
-          "title": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍 / The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-          "title_zh": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍",
-          "title_en": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-          "title_original": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-          "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
+          "id": "73c12286f8dd1e05d22f5fe24ddf6a186eb93409",
+          "title": "Kling 4.5 Preview 动作大片创作赛火热进行中！",
+          "title_zh": "Kling 4.5 Preview 动作大片创作赛火热进行中！",
+          "title_en": null,
+          "title_original": "Kling 4.5 Preview 动作大片创作赛火热进行中！",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
-          "source": "Databricks Blog",
-          "source_name": "Databricks Blog",
-          "site_id": "official_ai",
+          "url": "https://mp.weixin.qq.com/s/01e9kkgKtJ_hZcJ0lfqwMw",
+          "source": "公众号：可灵AI",
+          "source_name": "官方公众号",
+          "site_id": "wechat_bridge",
           "select_tier": "T1",
-          "editorial_focus": "product",
-          "editorial_tags": [
-            "product_update"
-          ],
-          "published_at": "2026-12-18T03:17:27Z"
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-19T03:17:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Databricks Blog"
+        "公众号：可灵AI"
       ],
       "select_tier": "T1",
       "source_heat": 1.0,
@@ -1391,59 +1389,56 @@
       "follow_ups": [],
       "items": [
         {
-          "id": "f0f7119bb177ac1eade7a1ab1a96f0fad9c47bf1",
-          "title": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍 / The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-          "title_zh": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍",
-          "title_en": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-          "title_original": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-          "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
+          "id": "73c12286f8dd1e05d22f5fe24ddf6a186eb93409",
+          "title": "Kling 4.5 Preview 动作大片创作赛火热进行中！",
+          "title_zh": "Kling 4.5 Preview 动作大片创作赛火热进行中！",
+          "title_en": null,
+          "title_original": "Kling 4.5 Preview 动作大片创作赛火热进行中！",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
-          "source": "Databricks Blog",
-          "source_name": "Databricks Blog",
-          "site_id": "official_ai",
+          "url": "https://mp.weixin.qq.com/s/01e9kkgKtJ_hZcJ0lfqwMw",
+          "source": "公众号：可灵AI",
+          "source_name": "官方公众号",
+          "site_id": "wechat_bridge",
           "select_tier": "T1",
-          "editorial_focus": "product",
-          "editorial_tags": [
-            "product_update"
-          ],
-          "published_at": "2026-12-18T03:17:27Z"
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-19T03:17:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7999,
-      "importance": 0.7999,
-      "importance_score": 0.7999,
+      "score": 0.7961,
+      "importance": 0.7961,
+      "importance_score": 0.7961,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7106,
+        "ai_relevance": 0.65,
+        "recency": 0.9783,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-18T03:17:27Z",
-      "latest_at": "2026-12-18T03:17:27Z",
+      "earliest_at": "2026-12-19T03:17:00Z",
+      "latest_at": "2026-12-19T03:17:00Z",
       "primary_item": {
-        "id": "f0f7119bb177ac1eade7a1ab1a96f0fad9c47bf1",
-        "site_id": "official_ai",
-        "title": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍 / The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-        "title_zh": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍",
-        "title_en": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-        "title_original": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-        "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
+        "id": "73c12286f8dd1e05d22f5fe24ddf6a186eb93409",
+        "site_id": "wechat_bridge",
+        "title": "Kling 4.5 Preview 动作大片创作赛火热进行中！",
+        "title_zh": "Kling 4.5 Preview 动作大片创作赛火热进行中！",
+        "title_en": null,
+        "title_original": "Kling 4.5 Preview 动作大片创作赛火热进行中！",
+        "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
-        "source": "Databricks Blog",
-        "source_name": "Databricks Blog"
+        "url": "https://mp.weixin.qq.com/s/01e9kkgKtJ_hZcJ0lfqwMw",
+        "source": "公众号：可灵AI",
+        "source_name": "官方公众号"
       }
     },
     {
@@ -1549,16 +1544,16 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7975,
-      "importance": 0.7975,
-      "importance_score": 0.7975,
+      "score": 0.793,
+      "importance": 0.793,
+      "importance_score": 0.793,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.77,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.944,
+        "recency": 0.919,
         "story_heat": 0.25
       },
       "category": "industry",
@@ -1643,16 +1638,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7969,
-      "importance": 0.7969,
-      "importance_score": 0.7969,
+      "score": 0.7928,
+      "importance": 0.7928,
+      "importance_score": 0.7928,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.74,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.8608,
+        "recency": 0.838,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1736,16 +1731,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8184,
-      "importance": 0.8184,
-      "importance_score": 0.8184,
+      "score": 0.8143,
+      "importance": 0.8143,
+      "importance_score": 0.8143,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8576,
+        "recency": 0.8349,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1834,16 +1829,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8169,
-      "importance": 0.8169,
-      "importance_score": 0.8169,
+      "score": 0.8133,
+      "importance": 0.8133,
+      "importance_score": 0.8133,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7606,
+        "recency": 0.7405,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1866,6 +1861,104 @@
         "url": "https://openai.com/index/how-we-built-intelligent-ui",
         "source": "OpenAI News",
         "source_name": "OpenAI News"
+      }
+    },
+    {
+      "story_id": "story_05bc44b05b2f",
+      "editorial_focus": "product",
+      "title": "Runway vs Pika: Which AI Video Generator Is Better?",
+      "url": "https://lumalabs.ai/news/runway-vs-pika",
+      "primary_url": "https://lumalabs.ai/news/runway-vs-pika",
+      "source": "Luma News",
+      "source_name": "Luma News",
+      "sources": [
+        {
+          "id": "008674eaea8a98c3aa24cd40ae1145e2aea2afa0",
+          "title": "Runway vs Pika: Which AI Video Generator Is Better?",
+          "title_zh": null,
+          "title_en": "Runway vs Pika: Which AI Video Generator Is Better?",
+          "title_original": "Runway vs Pika: Which AI Video Generator Is Better?",
+          "summary": "",
+          "recommend_reason_zh": null,
+          "url": "https://lumalabs.ai/news/runway-vs-pika",
+          "source": "Luma News",
+          "source_name": "Luma News",
+          "site_id": "official_ai",
+          "select_tier": "T1",
+          "editorial_focus": "product",
+          "editorial_tags": [
+            "product_update"
+          ],
+          "published_at": "2026-12-19T03:49:20.505000Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Luma News"
+      ],
+      "select_tier": "T1",
+      "source_heat": 1.0,
+      "other_source_count": 0,
+      "relation": "primary",
+      "parent_story_id": null,
+      "follow_up_of": null,
+      "follow_up_count": 0,
+      "follow_ups": [],
+      "items": [
+        {
+          "id": "008674eaea8a98c3aa24cd40ae1145e2aea2afa0",
+          "title": "Runway vs Pika: Which AI Video Generator Is Better?",
+          "title_zh": null,
+          "title_en": "Runway vs Pika: Which AI Video Generator Is Better?",
+          "title_original": "Runway vs Pika: Which AI Video Generator Is Better?",
+          "summary": "",
+          "recommend_reason_zh": null,
+          "url": "https://lumalabs.ai/news/runway-vs-pika",
+          "source": "Luma News",
+          "source_name": "Luma News",
+          "site_id": "official_ai",
+          "select_tier": "T1",
+          "editorial_focus": "product",
+          "editorial_tags": [
+            "product_update"
+          ],
+          "published_at": "2026-12-19T03:49:20.505000Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8415,
+      "importance": 0.8415,
+      "importance_score": 0.8415,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "technical_penalty": 0.0,
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9859,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-19T03:49:20.505000Z",
+      "latest_at": "2026-12-19T03:49:20.505000Z",
+      "primary_item": {
+        "id": "008674eaea8a98c3aa24cd40ae1145e2aea2afa0",
+        "site_id": "official_ai",
+        "title": "Runway vs Pika: Which AI Video Generator Is Better?",
+        "title_zh": null,
+        "title_en": "Runway vs Pika: Which AI Video Generator Is Better?",
+        "title_original": "Runway vs Pika: Which AI Video Generator Is Better?",
+        "summary": "",
+        "recommend_reason_zh": null,
+        "url": "https://lumalabs.ai/news/runway-vs-pika",
+        "source": "Luma News",
+        "source_name": "Luma News"
       }
     },
     {
@@ -1967,16 +2060,16 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7805,
-      "importance": 0.7805,
-      "importance_score": 0.7805,
+      "score": 0.777,
+      "importance": 0.777,
+      "importance_score": 0.777,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.83,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7497,
+        "recency": 0.7299,
         "story_heat": 0.25
       },
       "category": "industry",
@@ -2000,109 +2093,12 @@
         "source": "Meta AI：Research Blog（网页）",
         "source_name": "AI HOT"
       }
-    },
-    {
-      "story_id": "story_ed36fc4f1b5f",
-      "editorial_focus": "product",
-      "title": "Claude 项目支持语音通话 / You can now talk to your projects!",
-      "url": "https://x.com/ClaudeDevs/status/2134024460596638018",
-      "primary_url": "https://x.com/ClaudeDevs/status/2134024460596638018",
-      "source": "X：Claude Devs (@ClaudeDevs)",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "dc11a0cf2e3f7a4343da7c1f31db90275aa368df",
-          "title": "Claude 项目支持语音通话 / You can now talk to your projects!",
-          "title_zh": "Claude 项目支持语音通话",
-          "title_en": "You can now talk to your projects!",
-          "title_original": "You can now talk to your projects!",
-          "summary": "现在可以和你的项目对话了！\n发起通话，像打字一样提出任何需求。Claude 会在你继续说话时完成工作，并告诉你结果。",
-          "recommend_reason_zh": null,
-          "url": "https://x.com/ClaudeDevs/status/2134024460596638018",
-          "source": "X：Claude Devs (@ClaudeDevs)",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "select_tier": "T1_5",
-          "editorial_focus": "product",
-          "editorial_tags": [
-            "product_update"
-          ],
-          "published_at": "2026-12-18T20:34:14Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "X：Claude Devs (@ClaudeDevs)"
-      ],
-      "select_tier": "T1_5",
-      "source_heat": 1.0,
-      "other_source_count": 0,
-      "relation": "primary",
-      "parent_story_id": null,
-      "follow_up_of": null,
-      "follow_up_count": 0,
-      "follow_ups": [],
-      "items": [
-        {
-          "id": "dc11a0cf2e3f7a4343da7c1f31db90275aa368df",
-          "title": "Claude 项目支持语音通话 / You can now talk to your projects!",
-          "title_zh": "Claude 项目支持语音通话",
-          "title_en": "You can now talk to your projects!",
-          "title_original": "You can now talk to your projects!",
-          "summary": "现在可以和你的项目对话了！\n发起通话，像打字一样提出任何需求。Claude 会在你继续说话时完成工作，并告诉你结果。",
-          "recommend_reason_zh": null,
-          "url": "https://x.com/ClaudeDevs/status/2134024460596638018",
-          "source": "X：Claude Devs (@ClaudeDevs)",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "select_tier": "T1_5",
-          "editorial_focus": "product",
-          "editorial_tags": [
-            "product_update"
-          ],
-          "published_at": "2026-12-18T20:34:14Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7672,
-      "importance": 0.7672,
-      "importance_score": 0.7672,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "technical_penalty": 0.0,
-        "editorial": 0.61,
-        "source_tier": 1.0,
-        "ai_relevance": 1.0,
-        "recency": 0.912,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T20:34:14Z",
-      "latest_at": "2026-12-18T20:34:14Z",
-      "primary_item": {
-        "id": "dc11a0cf2e3f7a4343da7c1f31db90275aa368df",
-        "site_id": "aihot",
-        "title": "Claude 项目支持语音通话 / You can now talk to your projects!",
-        "title_zh": "Claude 项目支持语音通话",
-        "title_en": "You can now talk to your projects!",
-        "title_original": "You can now talk to your projects!",
-        "summary": "现在可以和你的项目对话了！\n发起通话，像打字一样提出任何需求。Claude 会在你继续说话时完成工作，并告诉你结果。",
-        "recommend_reason_zh": null,
-        "url": "https://x.com/ClaudeDevs/status/2134024460596638018",
-        "source": "X：Claude Devs (@ClaudeDevs)",
-        "source_name": "AI HOT"
-      }
     }
   ],
   "processing_window": {
     "window_hours": 24,
-    "start": "2026-12-18T02:56:52.450850Z",
-    "end": "2026-12-19T02:56:52.450850Z",
+    "start": "2026-12-18T04:48:12.879681Z",
+    "end": "2026-12-19T04:48:12.879681Z",
     "reasons": [],
     "truncated_to_archive_retention": false
   }
