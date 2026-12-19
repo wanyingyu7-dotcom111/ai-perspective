@@ -9,7 +9,7 @@
   "latest_title": "OpenRouter 单一端点接入 16 个实时模型",
   "latest_published_at": "2026-12-18T23:15:53Z",
   "items_url": "data/topics/qwen.json",
-  "generated_at": "2026-12-19T06:04:22.900027Z",
+  "generated_at": "2026-12-19T08:51:23.026670Z",
   "items": [
     {
       "id": "story_87bd78c8cc13",
@@ -60,16 +60,16 @@
       "curated": true
     },
     {
-      "id": "story_b2b35d8318ef",
-      "story_id": "story_b2b35d8318ef",
+      "id": "eee71ff0cb4566e398a6c321b8b44835fec1648d",
+      "story_id": null,
       "title": "华为论文：4-bit量化推理模型为何思考过长",
-      "title_zh": "华为论文：4-bit量化推理模型为何思考过长",
-      "title_en": "New Huawei paper finds that 4-bit quantized reasoning models lose part of their speed gain because they think too long. And thats becaus...",
+      "title_zh": null,
+      "title_en": null,
       "url": "https://x.com/rohanpaul_ai/status/2133819300150653054",
-      "summary": "华为一篇新论文发现，4-bit量化推理模型会因思考过长而损失部分速度收益，原因是量化把停止思考token排到了候选之外。 在GPQA上，4-bit Qwen3.6-27B比全精度多生成40.4%的token，8条回答被截断；强制停止token并提示模型不要复查后，平均输出下降23.6%，198题中答对从162题升至173题。",
+      "summary": "华为一篇新论文发现，4-bit量化推理模型会因思考过长而损失部分速度收益，原因是量化把停止思考token排到了候选之外。在GPQA上，4-bit Qwen3.6-27B比全精度多生成40.4%的token，8条回答被截断；强制停止token并提示模型不要复查后，平均输出下降23.6%，198题中答对从162题升至173题。",
       "recommend_reason_zh": null,
       "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "source_name": "AI HOT",
+      "source_name": "X：Rohan Paul (@rohanpaul_ai)",
       "site_id": "aihot",
       "published_at": "2026-12-18T06:59:00Z",
       "source_count": 1,
