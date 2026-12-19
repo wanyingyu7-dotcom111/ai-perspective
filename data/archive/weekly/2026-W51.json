@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-19T04:48:12.879681Z",
+  "generated_at": "2026-12-19T06:04:22.900027Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -13,8 +13,8 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "story_count": 2321,
-  "unique_story_count": 2185,
+  "story_count": 2317,
+  "unique_story_count": 2187,
   "counts": {
     "by_company_topic": {
       "anthropic": 360,
@@ -23,14 +23,14 @@
       "deepseek": 71,
       "doubao": 33,
       "google-gemini": 272,
-      "huggingface": 26,
+      "huggingface": 25,
       "hunyuan": 10,
       "kimi": 19,
       "meta-llama": 13,
       "microsoft": 47,
-      "minimax": 23,
-      "nvidia": 83,
-      "openai": 430,
+      "minimax": 22,
+      "nvidia": 82,
+      "openai": 429,
       "openrouter": 18,
       "perplexity": 27,
       "qwen": 27,
@@ -38,21 +38,21 @@
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 494,
+      "agent-ecosystem": 493,
       "monetization": 67,
       "product-entry": 46,
       "workplace": 96
     },
     "by_importance_label": {
-      "值得关注": 1791,
-      "多源热议": 52,
+      "值得关注": 1793,
+      "多源热议": 51,
       "官方更新": 261,
-      "行业动态": 217
+      "行业动态": 212
     },
     "by_source_count_bucket": {
-      "1": 2177,
+      "1": 2174,
       "2": 87,
-      "3+": 57
+      "3+": 56
     }
   },
   "top_stories": [
@@ -88,7 +88,7 @@
       "story_id": "story_95da44b6d290",
       "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频 / Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "importance_score": 0.8633,
+      "importance_score": 0.8609,
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-19",
@@ -151,30 +151,14 @@
     },
     {
       "story_id": "story_b57b3e311592",
-      "title": "Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
+      "title": "稳定扩散与中途：创意团队应该使用哪个？ / Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
       "url": "https://lumalabs.ai/news/stable-diffusion-vs-midjourney",
-      "importance_score": 0.8479,
+      "importance_score": 0.8447,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-19",
       "company_topics": [],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_9863b919ea0f",
-      "title": "Gemini Helium 现已在 Perplexity Agent API 和 Orchestrator API 上提供 / Gemini Helium is now available on the Perplexity Agent API and Orchestrator API",
-      "url": "https://community.perplexity.ai/t/gemini-helium-is-now-available-on-the-perplexity-agent-api-and-orchestrator-api/7109",
-      "importance_score": 0.8452,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [
-        "google-gemini",
-        "perplexity"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_d7fd1369124f",
@@ -191,17 +175,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_1e54f2e53bbf",
-      "title": "Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
-      "url": "https://lumalabs.ai/news/luma-vs-node-based-tools",
-      "importance_score": 0.8426,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_2ab09c233fc8",
       "title": "适合创意团队的最佳企业人工智能平台：除了试点之外还要寻找什么 / Best Enterprise AI Platforms for Creative Teams: What to Look for Beyond the Pilot",
       "url": "https://lumalabs.ai/news/enterprise-ai-platforms-creative-teams",
@@ -211,6 +184,22 @@
       "archive_date": "2026-12-18",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_9863b919ea0f",
+      "title": "Gemini Helium 现已在 Perplexity Agent API 和 Orchestrator API 上提供 / Gemini Helium is now available on the Perplexity Agent API and Orchestrator API",
+      "url": "https://community.perplexity.ai/t/gemini-helium-is-now-available-on-the-perplexity-agent-api-and-orchestrator-api/7109",
+      "importance_score": 0.842,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [
+        "google-gemini",
+        "perplexity"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_fea03bab9e5d",
@@ -226,17 +215,6 @@
       ]
     },
     {
-      "story_id": "story_05bc44b05b2f",
-      "title": "Runway vs Pika: Which AI Video Generator Is Better?",
-      "url": "https://lumalabs.ai/news/runway-vs-pika",
-      "importance_score": 0.8415,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_dd39ce7dde47",
       "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
@@ -247,17 +225,6 @@
       "company_topics": [
         "google-gemini"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_646736a46f34",
-      "title": "Arcads vs Creatify: Which AI UGC Ad Tool Is Better?",
-      "url": "https://lumalabs.ai/news/arcads-vs-creatify",
-      "importance_score": 0.8408,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -287,6 +254,28 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_5a60c05ef67d",
+      "title": "28 创意专业人士的生成式人工智能投资回报率统计 / 28 Generative AI ROI for Creative Professionals Statistics",
+      "url": "https://lumalabs.ai/news/generative-ai-roi-creative-professionals-statistics",
+      "importance_score": 0.8401,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_1e54f2e53bbf",
+      "title": "Luma 与基于节点的工具：面向非技术设计师的 Flora、Weave 和 ComfyUI / Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
+      "url": "https://lumalabs.ai/news/luma-vs-node-based-tools",
+      "importance_score": 0.8394,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_882e616c91e4",
       "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
       "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
@@ -298,10 +287,32 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_05bc44b05b2f",
+      "title": "Runway vs Pika：哪个 AI 视频生成器更好？ / Runway vs Pika: Which AI Video Generator Is Better?",
+      "url": "https://lumalabs.ai/news/runway-vs-pika",
+      "importance_score": 0.8382,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_646736a46f34",
+      "title": "Arcads 与 Creatify：哪种 AI UGC 广告工具更好？ / Arcads vs Creatify: Which AI UGC Ad Tool Is Better?",
+      "url": "https://lumalabs.ai/news/arcads-vs-creatify",
+      "importance_score": 0.8376,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_ddf18f8470cb",
-      "title": "Synthesia vs Colossyan: Which AI Avatar Platform Is Better?",
+      "title": "Synthesia 与 Colossyan：哪个 AI 化身平台更好？ / Synthesia vs Colossyan: Which AI Avatar Platform Is Better?",
       "url": "https://lumalabs.ai/news/synthesia-vs-colossyan",
-      "importance_score": 0.8387,
+      "importance_score": 0.8355,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-19",
@@ -312,7 +323,7 @@
       "story_id": "story_d5afbe1dcd71",
       "title": "Leonardo AI 与 Midjourney：哪种图像生成器更适合团队？ / Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
       "url": "https://lumalabs.ai/news/leonardo-ai-vs-midjourney",
-      "importance_score": 0.8373,
+      "importance_score": 0.8341,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-19",
@@ -323,7 +334,7 @@
       "story_id": "story_5772c5a67ecc",
       "title": "HeyGen 与 D-ID：AI 头像视频工具比较 / HeyGen vs D-ID: AI Avatar Video Tools Compared",
       "url": "https://lumalabs.ai/news/heygen-vs-d-id",
-      "importance_score": 0.8365,
+      "importance_score": 0.8334,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-19",
@@ -334,7 +345,7 @@
       "story_id": "story_46361161c9bc",
       "title": "Gemini Helium in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "importance_score": 0.8362,
+      "importance_score": 0.8334,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-19",
@@ -363,22 +374,6 @@
       ]
     },
     {
-      "story_id": "story_3d90968c8468",
-      "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "importance_score": 0.8289,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_d493a0f05097",
       "title": "我们如何构建符合我们公司价值观的 AI SDR / How we built an AI SDR that aligns with our company values",
       "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values",
@@ -389,6 +384,22 @@
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_3d90968c8468",
+      "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "importance_score": 0.8261,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
       ]
     },
     {
@@ -486,21 +497,6 @@
       ]
     },
     {
-      "story_id": "story_4cc76ab9d528",
-      "title": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来 / Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
-      "importance_score": 0.8225,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [
-        "meta-llama"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_387b5800afc9",
       "title": "n8n 企业助手：更多构建者，相同治理 / n8n Assistant for Enterprise: more builders, same governance",
       "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2",
@@ -510,6 +506,21 @@
       "archive_date": "2026-12-16",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_4cc76ab9d528",
+      "title": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来 / Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
+      "importance_score": 0.8197,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-19",
+      "company_topics": [
+        "meta-llama"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_f2a406bc1ea3",
@@ -567,21 +578,6 @@
       ],
       "lens_topics": [
         "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_1bf3282ff6c9",
-      "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
-      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
-      "importance_score": 0.8185,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-18",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
         "workplace"
       ]
     }
