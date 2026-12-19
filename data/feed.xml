@@ -5,8 +5,16 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 19 Dec 2026 14:53:41 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 16:44:08 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
+<item>
+<title>构建持久代理的模式 / Patterns for building persistent agents</title>
+<link>https://www.langchain.com/blog/patterns-for-building-persistent-agents</link>
+<guid isPermaLink="true">https://www.langchain.com/blog/patterns-for-building-persistent-agents</guid>
+<description>Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.（LangChain Blog）</description>
+<category>官方更新</category>
+<pubDate>Sat, 19 Dec 2026 16:44:10 +0000</pubDate>
+</item>
 <item>
 <title>稳定扩散与中途：创意团队应该使用哪个？ / Stable Diffusion vs Midjourney: Which Should Creative Teams Use?</title>
 <link>https://lumalabs.ai/news/stable-diffusion-vs-midjourney</link>
@@ -40,30 +48,6 @@
 <pubDate>Fri, 18 Dec 2026 20:00:47 +0000</pubDate>
 </item>
 <item>
-<title>Agents Are Going Async</title>
-<link>https://www.langchain.com/blog/agents-are-going-async</link>
-<guid isPermaLink="true">https://www.langchain.com/blog/agents-are-going-async</guid>
-<description>Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.（LangChain Blog）</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 16:20:23 +0000</pubDate>
-</item>
-<item>
-<title>将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning</title>
-<link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</link>
-<guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</guid>
-<description>Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .（GitHub AI &amp; ML）</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-</item>
-<item>
-<title>谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
-<link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</guid>
-<description>Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.（Google AI Blog）</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-</item>
-<item>
 <title>A look back at the Spark program</title>
 <link>https://suno.com/blog/a-look-back-at-the-spark-program</link>
 <guid isPermaLink="true">https://suno.com/blog/a-look-back-at-the-spark-program</guid>
@@ -80,28 +64,12 @@
 <pubDate>Sat, 19 Dec 2026 04:34:22 +0000</pubDate>
 </item>
 <item>
-<title>Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本 / Introducing Gemini Helium</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium</guid>
-<description>Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。（Google Blog：AI（RSS））</description>
-<category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 17:03:48 +0000</pubDate>
-</item>
-<item>
 <title>GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026</title>
 <link>https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026</guid>
 <description>As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .（GitHub Changelog）</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 19:18:01 +0000</pubDate>
-</item>
-<item>
-<title>Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型 / It comes with a minimal thinking level for fast, simple requests, alongside cleaner code edits and sharper analysis.</title>
-<link>https://x.com/GoogleDeepMind/status/2133963961175314607</link>
-<guid isPermaLink="true">https://x.com/GoogleDeepMind/status/2133963961175314607</guid>
-<description>Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z（X：Google DeepMind (@GoogleDeepMind)）</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 16:33:50 +0000</pubDate>
 </item>
 <item>
 <title>Kling 4.5 Preview 动作大片创作赛火热进行中！</title>
@@ -118,14 +86,6 @@
 <description>OpenAI 正式推出语音模型 GPT-Live-1.2，原生支持全双工视频，ChatGPT 可同时听、说、看，并支持摄像头实时指导和屏幕共享讨论。（IT之家·人工智能）</description>
 <category>行业动态</category>
 <pubDate>Fri, 18 Dec 2026 22:57:26 +0000</pubDate>
-</item>
-<item>
-<title>为什么托管代理是代理建设的下一个重大事件 / Why managed agents are the next big thing in agent building</title>
-<link>https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building</link>
-<guid isPermaLink="true">https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building</guid>
-<description>Managed Agents gives developers a managed way to build, run, and deploy Deep Agents with built-in runtime, streaming, sandboxes, evals, memory, and auth.（LangChain Blog）</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 16:18:24 +0000</pubDate>
 </item>
 <item>
 <title>Luma 与基于节点的工具：面向非技术设计师的 Flora、Weave 和 ComfyUI / Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers</title>
@@ -145,14 +105,6 @@
 <pubDate>Fri, 18 Dec 2026 20:34:14 +0000</pubDate>
 </item>
 <item>
-<title>OpenAI 推出实时视频理解，可接入摄像头与共享屏幕 / With live video understanding, you can bring a camera feed or shared screen into the conversation.</title>
-<link>https://x.com/OpenAIDevs/status/2133961427245506743</link>
-<guid isPermaLink="true">https://x.com/OpenAIDevs/status/2133961427245506743</guid>
-<description>OpenAI 开发者账号宣布推出实时视频理解能力，可将摄像头画面或共享屏幕带入对话。官方列出 5 类可构建的应用：能看见客户问题的客服 Agent、跟随共享屏幕的软件 copilot、免手操作的组装与烹饪助手、货架商品比价购物助手，以及点评节奏与表达的演讲教练。（X：OpenAI Developers (@OpenAIDevs)）</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 16:23:45 +0000</pubDate>
-</item>
-<item>
 <title>Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全 / This is a more and more common sentiment among my colleagues on alignment and safety research</title>
 <link>https://x.com/janleike/status/2134043129854714321</link>
 <guid isPermaLink="true">https://x.com/janleike/status/2134043129854714321</guid>
@@ -161,12 +113,65 @@
 <pubDate>Fri, 18 Dec 2026 21:48:25 +0000</pubDate>
 </item>
 <item>
-<title>OpenAI 为 ChatGPT 发布可理解视频的 GPT-Live-1.2 语音模型 / OpenAI adds live video chat to ChatGPT</title>
-<link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt</guid>
-<description>OpenAI 发布支持视频理解的 GPT-Live-1.2 全双工模型及 GPT-Live-1.2-Quip 变体，用户可用手机摄像头让 ChatGPT 识别周围环境，也可共享手机屏幕获取答案，新模型在智能、音频感知和指令遵循上有提升。（TechCrunch：AI（RSS））</description>
+<title>Meta 发布 Muse Realtime Voice 语音到语音模型，每分钟 $0.02 / Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute</title>
+<link>https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech</link>
+<guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech</guid>
+<description>Meta Superintelligence Labs 发布语音到语音模型 Muse Realtime Voice，可通过 Meta Model API 以每分钟 $0.02 调用，单次会话最长 60 分钟，仅托管在 Cosmos 推理平台且不开放权重。（MarkTechPost（RSS））</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 01:33:27 +0000</pubDate>
+</item>
+<item>
+<title>Gemini Helium 开始全球推送，登录网页、移动和桌面端 / Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection, and for Google AI Plus, Pro, and Ult...</title>
+<link>https://x.com/GeminiApp/status/2134104112803488137</link>
+<guid isPermaLink="true">https://x.com/GeminiApp/status/2134104112803488137</guid>
+<description>Google 宣布 Gemini Helium 正在全球范围推出，网页、移动和桌面端可通过 Auto model selection 使用，Google AI Plus、Pro 和 Ultra 订阅用户也可在模型菜单中选择。用户可在 Gemini 的聊天或任务中试用：https://gemini.google.com（X：Gemini (@GeminiApp)）</description>
+<category>行业动态</category>
+<pubDate>Sat, 19 Dec 2026 01:50:44 +0000</pubDate>
+</item>
+<item>
+<title>Runway vs Pika：哪个 AI 视频生成器更好？ / Runway vs Pika: Which AI Video Generator Is Better?</title>
+<link>https://lumalabs.ai/news/runway-vs-pika</link>
+<guid isPermaLink="true">https://lumalabs.ai/news/runway-vs-pika</guid>
+<description>Luma News</description>
+<category>官方更新</category>
+<pubDate>Sat, 19 Dec 2026 03:49:20 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic 想给 AI 发展踩刹车，华尔街却在押注加速 / Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
+<link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration</guid>
+<description>JPMorgan 和 Wells Fargo 本周首次覆盖 Anthropic 并给出增持评级，预计其到 2031 年年收入可超 1 万亿美元，目标价分别为 $175 和 $150。两家投行的增长假设依赖 Anthropic 持续投入算力、并让 Claude 帮助构建下一代模型，这与 Anthropic 自身放缓前沿发展的承诺相冲突。加州 SB 27 法案和四州总检察长周三的诉讼可能带来强制减速。（TechCrunch：AI（RSS））</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
+</item>
+<item>
+<title>Arcads 与 Creatify：哪种 AI UGC 广告工具更好？ / Arcads vs Creatify: Which AI UGC Ad Tool Is Better?</title>
+<link>https://lumalabs.ai/news/arcads-vs-creatify</link>
+<guid isPermaLink="true">https://lumalabs.ai/news/arcads-vs-creatify</guid>
+<description>Luma News</description>
+<category>官方更新</category>
+<pubDate>Sat, 19 Dec 2026 03:34:19 +0000</pubDate>
+</item>
+<item>
+<title>Issue 126 BestBlogs.dev Issue #126: The Judgement Bubble BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #126. If the world’s best lawyer could coach you through an earpiece, would you be ready to argue a case in court? In “The Judgement Bubble,” a personal essay published on OpenAI’s site, Hemanth Asirvatham and Elliott Mokski take the thought experiment further. Imagine an AI better than any lawyer, able to tell you exactly what to say and where to pause. While you’re listening to those instructions, would you catch the unexpected turn in a witness’s answer? Advice can be free and still cost you attention. When the benefit of one more tip falls short of the effort it takes to absorb and act on it, you’re better off deciding for yourself. The authors call that space the “judgement bubble.” The bubble can shrink. Hand off the preparation of a case file and you can wait for the finished work. It can also grow. You might once have asked only whether to sign a contract. With someone to walk you through the clauses, you can weigh the risks yourself and decide which terms to renegotiate. That’s one reason I keep reading. A little more understanding today can put another decision in my hands tomorrow. We’ve made a few changes to Dujian this week. You can now sign in with your BestBlogs account and start a private column from an article that left you wanting to know more. Pro members can preview a sample issue before activating the column. We’re also rolling out source recommendations and controls so you can add writers you want to keep reading. We’re inviting 10 founding curators to build columns with us through Dujian’s 天使人招募 program. Start with a question you’ve always wanted to explore. Participants get six months of membership , direct access to our team whenever they need help, and priority placement in column recommendations. We hope you’ll get more out of your reading and meet people who share your curiosity. To join, add guang_guang77 on WeChat and include the note “天使主理人”. Here are 10 highlights worth your attention this week. 🫧 Who gets more from the same adviser? In the essay, one hint can help a seasoned lawyer spot a follow-up question. A novice may still be waiting for the next line. Even with an expert always available, it pays to practice the calls you’ll have to make on the spot. 🎙️ How much rework can a quick “wait” save? Tencent’s Hy ASR 3.0 uses context to recognize dialects and specialized terms. OpenAI’s Skydive can operate your computer as you speak and give you control the moment you move the mouse. It’s easier to delegate when you know you can change course midstream. 📋 Sometimes the hard part is writing the question. Gemini Decision 2 can flag unsigned contracts in a batch. Tencent’s data team faced a trickier request. Why did revenue fall last month? The business had three valid definitions of revenue. Pick the wrong one and every calculation can be correct while the answer is wrong. 🌙 A working example for the night shift. About 95% of Block’s engineers were using AI tools, yet Angie Jones saw little change in delivery speed. At Kuaishou, engineers validate a feature on one platform before AI ports it overnight. The team reports roughly 41% shorter delivery cycles on the other platforms for work using this process. By nightfall, the agent has a working example it can check repeatedly on a real device. ⚙️ The second frontier of intelligence. What does it cost to get a job done with the models we have? LangChain routes requests to its engineering assistant Robin based on how much the model must figure out for itself. Average cost per thread fell 42% compared with using Opus every time. DeepSeek runs tools in parallel. Qoder frees up idle compute. All three ask where time and money go to waste on the way to a finished task. 🧰 What would convince you to delete that code? Tencent Ads cut roughly 300,000 net lines from a million-line project in five months. Ghostty creator Mitchell Hashimoto asks agents to split changes into commits he can review independently. In both cases, how can the next engineer tell that a change is safe? 🔎 Go back after the release. PostHog’s agents can spot trouble in a replay of a frustrated user’s session and check whether the original failure disappears after a fix ships. Jeff Patton tells of a company with 2.65 million users that quickly delivered a redesign people hated. Before starting, I want to know whose behavior I’ll revisit and what I’ll look for. 🎨 Taste shows up in the second draft. Simon Willison opened an animation made with GPT-6.3 Astra and found three-panel illustrations and code that brought them to life. Lyria 4 lets musicians replace an instrument while keeping a melody. Google’s Gemini team learns from the edits designers make to a page. Compare an AI draft with the version you kept. The changes you insisted on might be the clearest expression of your standards. 📈 When do saved hours turn into gains? Anthropic found that since 2025, labor productivity growth has accelerated more in the US industries with the highest AI exposure. Wages and unemployment showed no equally clear shift, and other factors could explain the industry differences. Investor Alan Waxman describes another kind of delay. The chips have arrived, but the data center is still waiting for power. 🌱 What is efficiency for? DHH asks Tobi Lütke whether 300 people could run Shopify. Tobi’s reply, in essence, is that maybe they could, but why would they want to? Part of the joy for him is working alongside smart people on a shared mission. If AI gave you half a day back next week, what would you save it for? Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-18 Read full newsletter</title>
+<link>https://www.bestblogs.dev/en/newsletter/issue126</link>
+<guid isPermaLink="true">https://www.bestblogs.dev/en/newsletter/issue126</guid>
+<description>Weekly Newsletter</description>
+<category>值得关注</category>
+<pubDate>Sat, 19 Dec 2026 16:44:08 +0000</pubDate>
+</item>
+<item>
+<title>Claude 推出自托管 Managed Agents / Self-hosted Claude Managed Agents lets you run autonomous agents in your own cloud or on-prem:</title>
+<link>https://x.com/ClaudeDevs/status/2134007389573517371</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2134007389573517371</guid>
+<description>自托管 Claude Managed Agents 让你在自己的云或本地运行自主智能体：
+- 会话历史留在你的基础设施上
+- 工具在你的沙箱中运行
+- 模型调用发往 Claude API 或你的云服务商
+
+观看 Agents Forum 演讲：https://www.youtube.com/playlist?list=PLG2nl3g6Nmxw（X：Claude Devs (@ClaudeDevs)）</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 19:26:24 +0000</pubDate>
 </item>
 </channel>
 </rss>

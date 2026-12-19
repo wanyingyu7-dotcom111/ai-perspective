@@ -4,55 +4,56 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-19T14:53:41.148279Z",
+  "generated_at": "2026-12-19T16:44:08.548475Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
-  "story_count": 2288,
-  "unique_story_count": 2243,
+  "story_count": 2488,
+  "unique_story_count": 2257,
   "counts": {
     "by_company_topic": {
-      "anthropic": 359,
-      "apple": 29,
+      "anthropic": 402,
+      "apple": 30,
       "cursor": 2,
-      "deepseek": 71,
+      "deepseek": 74,
       "doubao": 32,
-      "google-gemini": 277,
+      "google-gemini": 304,
       "huggingface": 25,
       "hunyuan": 9,
-      "kimi": 19,
-      "meta-llama": 12,
-      "microsoft": 43,
+      "kimi": 21,
+      "meta-llama": 14,
+      "microsoft": 45,
       "minimax": 21,
-      "nvidia": 80,
-      "openai": 425,
-      "openrouter": 16,
-      "perplexity": 26,
-      "qwen": 26,
-      "xai": 26,
+      "nvidia": 83,
+      "openai": 465,
+      "openrouter": 19,
+      "perplexity": 28,
+      "qwen": 28,
+      "xai": 29,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 477,
-      "monetization": 67,
-      "product-entry": 46,
-      "workplace": 89
+      "agent-ecosystem": 509,
+      "monetization": 73,
+      "product-entry": 49,
+      "workplace": 91
     },
     "by_importance_label": {
-      "值得关注": 1780,
-      "多源热议": 51,
-      "官方更新": 254,
-      "行业动态": 203
+      "值得关注": 1941,
+      "多源热议": 58,
+      "官方更新": 281,
+      "行业动态": 208
     },
     "by_source_count_bucket": {
-      "1": 2149,
-      "2": 84,
-      "3+": 55
+      "1": 2337,
+      "2": 89,
+      "3+": 62
     }
   },
   "top_stories": [
@@ -134,6 +135,19 @@
       ],
       "lens_topics": [
         "workplace"
+      ]
+    },
+    {
+      "story_id": "story_fc30fa266ba9",
+      "title": "构建持久代理的模式 / Patterns for building persistent agents",
+      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "importance_score": 0.844,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-20",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
       ]
     },
     {
@@ -564,19 +578,6 @@
       "source_count": 1,
       "archive_date": "2026-12-19",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_ca49fb5feb6d",
-      "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "importance_score": 0.8167,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [
-        "openai"
-      ],
       "lens_topics": []
     }
   ]
