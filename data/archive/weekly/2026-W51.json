@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-19T20:45:18.736239Z",
+  "generated_at": "2026-12-19T21:52:49.935876Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -14,16 +14,16 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "story_count": 2450,
-  "unique_story_count": 2278,
+  "story_count": 2438,
+  "unique_story_count": 2283,
   "counts": {
     "by_company_topic": {
-      "anthropic": 397,
+      "anthropic": 394,
       "apple": 30,
       "cursor": 3,
       "deepseek": 74,
       "doubao": 33,
-      "google-gemini": 297,
+      "google-gemini": 296,
       "huggingface": 25,
       "hunyuan": 9,
       "kimi": 21,
@@ -31,29 +31,29 @@
       "microsoft": 43,
       "minimax": 21,
       "nvidia": 82,
-      "openai": 446,
+      "openai": 445,
       "openrouter": 18,
       "perplexity": 29,
-      "qwen": 28,
+      "qwen": 27,
       "xai": 28,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 501,
+      "agent-ecosystem": 498,
       "monetization": 71,
-      "product-entry": 48,
+      "product-entry": 47,
       "workplace": 89
     },
     "by_importance_label": {
-      "值得关注": 1919,
-      "多源热议": 56,
-      "官方更新": 269,
-      "行业动态": 206
+      "值得关注": 1908,
+      "多源热议": 57,
+      "官方更新": 268,
+      "行业动态": 205
     },
     "by_source_count_bucket": {
-      "1": 2301,
-      "2": 89,
-      "3+": 60
+      "1": 2290,
+      "2": 87,
+      "3+": 61
     }
   },
   "top_stories": [
@@ -229,7 +229,7 @@
       "story_id": "story_3992ed50e8b7",
       "title": "现在可以在 Perplexity Orchestrator API 上生成图像和视频 / Image and video generation are now available on the Perplexity Orchestrator API",
       "url": "https://community.perplexity.ai/t/image-and-video-generation-are-now-available-on-the-perplexity-orchestrator-api/7115",
-      "importance_score": 0.8348,
+      "importance_score": 0.8321,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-20",
@@ -238,19 +238,6 @@
         "perplexity"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_fc30fa266ba9",
-      "title": "构建持久代理的模式 / Patterns for building persistent agents",
-      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-      "importance_score": 0.8339,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-20",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_6e623f569900",
@@ -263,6 +250,19 @@
       "company_topics": [
         "google-gemini"
       ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_fc30fa266ba9",
+      "title": "构建持久代理的模式 / Patterns for building persistent agents",
+      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "importance_score": 0.8311,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-20",
+      "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
       ]
