@@ -3,13 +3,13 @@
   "name": "部署工程",
   "description": "把模型跑起来：推理优化、显存与成本、Serving 与基础设施。",
   "group": "tech",
-  "item_count": 6,
-  "listed_count": 6,
-  "recent_item_count": 6,
+  "item_count": 5,
+  "listed_count": 5,
+  "recent_item_count": 5,
   "latest_title": "给娃做个 AI 陪写作业助手：LangChain4j 入门（十六）：一键部署",
   "latest_published_at": "2026-12-19T11:45:26.758000Z",
   "items_url": "data/topics/inference.json",
-  "generated_at": "2026-12-19T16:44:08.548475Z",
+  "generated_at": "2026-12-19T17:50:37.611371Z",
   "items": [
     {
       "id": "story_b6565c858029",
@@ -74,22 +74,6 @@
       "published_at": "2026-12-18T21:35:36Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "story_35cd5577e5b9",
-      "story_id": "story_35cd5577e5b9",
-      "title": "使用更加模块化的 Dynamo 在其自己的容器中运行任何推理引擎",
-      "title_zh": "使用更加模块化的 Dynamo 在其自己的容器中运行任何推理引擎",
-      "title_en": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
-      "summary": "vLLM、SGLang 或 NVIDIA TensorRT-LLM 中的优化可以帮助相同的 GPU 每秒生成更多令牌。用户获得的收益有多少取决于……",
-      "recommend_reason_zh": null,
-      "source": "NVIDIA Generative AI Blog",
-      "source_name": "OPML RSS",
-      "site_id": "opmlrss",
-      "published_at": "2026-12-18T17:00:00Z",
-      "source_count": 1,
-      "curated": false
     },
     {
       "id": "a285414248d17b0c6822dba4db3f48ceab02add7",

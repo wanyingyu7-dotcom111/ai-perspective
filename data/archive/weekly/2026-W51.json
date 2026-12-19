@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-19T16:44:08.548475Z",
+  "generated_at": "2026-12-19T17:50:37.611371Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -14,45 +14,45 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "story_count": 2488,
-  "unique_story_count": 2257,
+  "story_count": 2465,
+  "unique_story_count": 2261,
   "counts": {
     "by_company_topic": {
-      "anthropic": 402,
+      "anthropic": 399,
       "apple": 30,
       "cursor": 2,
       "deepseek": 74,
-      "doubao": 32,
-      "google-gemini": 304,
+      "doubao": 33,
+      "google-gemini": 300,
       "huggingface": 25,
       "hunyuan": 9,
       "kimi": 21,
       "meta-llama": 14,
       "microsoft": 45,
       "minimax": 21,
-      "nvidia": 83,
-      "openai": 465,
-      "openrouter": 19,
-      "perplexity": 28,
+      "nvidia": 82,
+      "openai": 453,
+      "openrouter": 18,
+      "perplexity": 29,
       "qwen": 28,
       "xai": 29,
       "zhipu": 4
     },
     "by_lens_topic": {
       "agent-ecosystem": 509,
-      "monetization": 73,
+      "monetization": 71,
       "product-entry": 49,
       "workplace": 91
     },
     "by_importance_label": {
-      "值得关注": 1941,
+      "值得关注": 1924,
       "多源热议": 58,
-      "官方更新": 281,
+      "官方更新": 275,
       "行业动态": 208
     },
     "by_source_count_bucket": {
-      "1": 2337,
-      "2": 89,
+      "1": 2317,
+      "2": 86,
       "3+": 62
     }
   },
@@ -138,19 +138,6 @@
       ]
     },
     {
-      "story_id": "story_fc30fa266ba9",
-      "title": "构建持久代理的模式 / Patterns for building persistent agents",
-      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-      "importance_score": 0.844,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-20",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_d7fd1369124f",
       "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -161,6 +148,20 @@
       "company_topics": [
         "nvidia",
         "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3992ed50e8b7",
+      "title": "现在可以在 Perplexity Orchestrator API 上生成图像和视频 / Image and video generation are now available on the Perplexity Orchestrator API",
+      "url": "https://community.perplexity.ai/t/image-and-video-generation-are-now-available-on-the-perplexity-orchestrator-api/7115",
+      "importance_score": 0.8422,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-20",
+      "company_topics": [
+        "doubao",
+        "perplexity"
       ],
       "lens_topics": []
     },
@@ -200,6 +201,19 @@
         "google-gemini"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_fc30fa266ba9",
+      "title": "构建持久代理的模式 / Patterns for building persistent agents",
+      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "importance_score": 0.8411,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-20",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_02dc94138f27",
@@ -568,17 +582,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_646736a46f34",
-      "title": "Arcads 与 Creatify：哪种 AI UGC 广告工具更好？ / Arcads vs Creatify: Which AI UGC Ad Tool Is Better?",
-      "url": "https://lumalabs.ai/news/arcads-vs-creatify",
-      "importance_score": 0.8168,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-19",
-      "company_topics": [],
-      "lens_topics": []
     }
   ]
 }
