@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-19T21:52:49.935876Z",
+  "generated_at": "2026-12-19T23:47:26.405336Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -14,45 +14,45 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "story_count": 2438,
-  "unique_story_count": 2283,
+  "story_count": 2423,
+  "unique_story_count": 2289,
   "counts": {
     "by_company_topic": {
-      "anthropic": 394,
-      "apple": 30,
+      "anthropic": 392,
+      "apple": 29,
       "cursor": 3,
       "deepseek": 74,
       "doubao": 33,
-      "google-gemini": 296,
+      "google-gemini": 293,
       "huggingface": 25,
-      "hunyuan": 9,
-      "kimi": 21,
-      "meta-llama": 13,
+      "hunyuan": 10,
+      "kimi": 20,
+      "meta-llama": 12,
       "microsoft": 43,
       "minimax": 21,
       "nvidia": 82,
-      "openai": 445,
-      "openrouter": 18,
+      "openai": 439,
+      "openrouter": 16,
       "perplexity": 29,
-      "qwen": 27,
-      "xai": 28,
+      "qwen": 26,
+      "xai": 26,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 498,
-      "monetization": 71,
-      "product-entry": 47,
+      "agent-ecosystem": 495,
+      "monetization": 70,
+      "product-entry": 46,
       "workplace": 89
     },
     "by_importance_label": {
-      "值得关注": 1908,
+      "值得关注": 1893,
       "多源热议": 57,
       "官方更新": 268,
       "行业动态": 205
     },
     "by_source_count_bucket": {
-      "1": 2290,
-      "2": 87,
+      "1": 2274,
+      "2": 88,
       "3+": 61
     }
   },
@@ -226,20 +226,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_3992ed50e8b7",
-      "title": "现在可以在 Perplexity Orchestrator API 上生成图像和视频 / Image and video generation are now available on the Perplexity Orchestrator API",
-      "url": "https://community.perplexity.ai/t/image-and-video-generation-are-now-available-on-the-perplexity-orchestrator-api/7115",
-      "importance_score": 0.8321,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-20",
-      "company_topics": [
-        "doubao",
-        "perplexity"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_6e623f569900",
       "title": "认识新的 Gemini 代理，旨在保持领先地位 / Meet the new Gemini agent, built to stay steps ahead",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
@@ -255,17 +241,18 @@
       ]
     },
     {
-      "story_id": "story_fc30fa266ba9",
-      "title": "构建持久代理的模式 / Patterns for building persistent agents",
-      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-      "importance_score": 0.8311,
+      "story_id": "story_3992ed50e8b7",
+      "title": "现在可以在 Perplexity Orchestrator API 上生成图像和视频 / Image and video generation are now available on the Perplexity Orchestrator API",
+      "url": "https://community.perplexity.ai/t/image-and-video-generation-are-now-available-on-the-perplexity-orchestrator-api/7115",
+      "importance_score": 0.8275,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-20",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
+      "company_topics": [
+        "doubao",
+        "perplexity"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_d493a0f05097",
@@ -275,6 +262,19 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_fc30fa266ba9",
+      "title": "构建持久代理的模式 / Patterns for building persistent agents",
+      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "importance_score": 0.8266,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-20",
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
