@@ -3,13 +3,13 @@
   "name": "MCP 与工具调用",
   "description": "模型连接外部世界：MCP 生态、function calling 与工具链集成。",
   "group": "tech",
-  "item_count": 4,
-  "listed_count": 4,
-  "recent_item_count": 4,
+  "item_count": 1,
+  "listed_count": 1,
+  "recent_item_count": 1,
   "latest_title": "从零写一个 MCP Demo：用 Node.js + Ollama 让大模型真正调用本地工具",
   "latest_published_at": "2026-12-19T04:52:22.586000Z",
   "items_url": "data/topics/mcp.json",
-  "generated_at": "2026-12-19T17:50:37.611371Z",
+  "generated_at": "2026-12-19T20:45:18.736239Z",
   "items": [
     {
       "id": "story_b8b1057135cf",
@@ -26,54 +26,6 @@
       "published_at": "2026-12-19T04:52:22.586000Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_251b941127b6",
-      "story_id": "story_251b941127b6",
-      "title": "Suno 教你设置 MCP",
-      "title_zh": "Suno 教你设置 MCP",
-      "title_en": "Learn how to setup MCP: https://suno.com/mcp",
-      "url": "https://x.com/suno/status/2134025530521309487",
-      "summary": "了解如何设置 MCP：https://suno.com/mcp",
-      "recommend_reason_zh": null,
-      "source": "X：Suno (@suno)",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-18T20:38:29Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_4913ca503593",
-      "story_id": "story_4913ca503593",
-      "title": "v2.1.353",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-      "summary": "更改内容 MCP 服务器的技能现在普遍可用 在 claude -p --output-format json 中添加了 previous_results ：当后台工作开始另一轮时，先前轮次的答案 添加了 ctrl+x d 以拒绝被阻止的站点或命令并继续到下一个提示 在 Ghostty 和 kitty 中的全屏记录中添加了图像缩略图，第三方提供商除外；单击放大，或设置 CLAUDE_CODE_IMAGE_THUMBNAILS=0 将其关闭 添加了在 h 上显示链接地址的工具提示",
-      "recommend_reason_zh": null,
-      "source": "Claude Code Releases",
-      "source_name": "Curated Media",
-      "site_id": "curated_media",
-      "published_at": "2026-12-18T20:34:55Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_46361161c9bc",
-      "story_id": "story_46361161c9bc",
-      "title": "Gemini Helium in GitHub Copilot",
-      "title_zh": null,
-      "title_en": "Gemini Helium in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "summary": "Google 的 Gemini Helium 现已在 GitHub Copilot 中全面发布。其预期用途包括代理编码、使用一系列工具调用来完成任务。尝试使用工具辅助的多模式... GitHub Copilot 中的 Gemini Helium 帖子首先出现在 GitHub 博客上。",
-      "recommend_reason_zh": null,
-      "source": "GitHub Changelog",
-      "source_name": "GitHub Changelog",
-      "site_id": "official_ai",
-      "published_at": "2026-12-18T18:58:43Z",
-      "source_count": 1,
-      "curated": true
     }
   ]
 }
