@@ -3,13 +3,13 @@
   "name": "端侧 AI",
   "description": "跑在手机、电脑与边缘设备上的小模型、本地推理与端侧芯片。",
   "group": "tech",
-  "item_count": 3,
-  "listed_count": 3,
-  "recent_item_count": 3,
+  "item_count": 2,
+  "listed_count": 2,
+  "recent_item_count": 2,
   "latest_title": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
   "latest_published_at": "2026-12-18T07:45:00.422346Z",
   "items_url": "data/topics/on-device.json",
-  "generated_at": "2026-12-18T23:51:47.741568Z",
+  "generated_at": "2026-12-19T01:03:03.782975Z",
   "items": [
     {
       "id": "story_139e9cd5e2e0",
@@ -42,22 +42,6 @@
       "published_at": "2026-12-18T01:05:06.129513Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_ea808b80a3e7",
-      "story_id": "story_ea808b80a3e7",
-      "title": "不要让一个 NPU 阻碍您的 MoE 集群：vLLM Ascend 的异步 EPLB 内部",
-      "title_zh": "不要让一个 NPU 阻碍您的 MoE 集群：vLLM Ascend 的异步 EPLB 内部",
-      "title_en": "Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB",
-      "url": "https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb",
-      "summary": "How vLLM Ascend tackles MoE load imbalance with STAIR scheduling, HIXL native FRACTAL_NZ transfers, ACL Graph fusion, and Atlas A3 / 8× A5 benchmarks.",
-      "recommend_reason_zh": null,
-      "source": "vLLM Blog",
-      "source_name": "vLLM Blog",
-      "site_id": "official_ai",
-      "published_at": "2026-12-18T00:00:00Z",
-      "source_count": 1,
-      "curated": true
     }
   ]
 }
