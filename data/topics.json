@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:55:57.904699Z",
+  "generated_at": "2026-12-19T14:53:41.148279Z",
   "config_version": 1,
   "matching": {
     "method": "keyword_alias_heuristic",
@@ -70,8 +70,8 @@
       "item_count": 45,
       "listed_count": 45,
       "recent_item_count": 44,
-      "latest_title": "太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！",
-      "latest_published_at": "2026-12-19T12:45:30.547000Z",
+      "latest_title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "latest_published_at": "2026-12-19T14:53:41.148279Z",
       "items_url": "data/topics/agent-ecosystem.json"
     },
     {
@@ -153,7 +153,7 @@
       "group": "company",
       "item_count": 193,
       "listed_count": 193,
-      "recent_item_count": 136,
+      "recent_item_count": 135,
       "latest_title": "DeepSeek-V4.1-Flash-1214",
       "latest_published_at": "2026-12-19T12:45:01.444000Z",
       "items_url": "data/topics/deepseek.json"
@@ -165,7 +165,7 @@
       "group": "company",
       "item_count": 94,
       "listed_count": 94,
-      "recent_item_count": 82,
+      "recent_item_count": 81,
       "latest_title": "Issue 125 12-11 BestBlogs.dev Issue #125: RSI BestBlogs Weekly 12-11 Hey there! Welcome to BestBlogs.dev Issue #125. A code review catches an edge case an AI agent missed. Will it make the same mistake on the next job? This week we're looking at RSI, or recursive self-improvement. We'll start with what engineering teams can already do, then ask how a model might learn from its own trials and use that experience to do better in the next round. This week we're testing public columns on BestBlogs.dev and Dujian. If you're part of the test, feel free to share the column you curate with friends. We'd also love to hear where editing, sharing, or reading could work better. We'll keep improving the experience as feedback comes in and expect to open public columns to everyone next week. Here are 10 highlights worth your attention this week. 🧪 What carries over to the next round? Richard Socher puts rewriting a prompt and proposing and testing changes to training at different points on the self-improvement spectrum. StepFun's Zhang Xiangyu offers an image reconstruction example. A model compares a render with the original, tries to fix the differences, and produces traces that can be used in training. That gives us something concrete to look for when the next model attempts a similar task. 📏 Who looks after the test set? In the Alibaba engineering account, sessions that edit code cannot edit the tests. If a developer spots a bad test case, an independent evaluator checks it. Anthropic's agent-team experiments also compare ways to coordinate work, including written instructions and individual quotas. Clear instructions helped with urgent fixes in one simulated review. Both pieces show how much the setup matters when you interpret a result. 📝 Save the review comments that keep coming up. Factory demonstrates a feature project that had been running for about two weeks, with shared plans, handoffs, and screen recordings for reviewers. The team turns recurring comments into skills and lint rules so the next run can catch similar problems earlier. LangChain's piece on persistent agents asks a related question. When a job spans several sessions, which parts of the goal, progress, and checklist should the next run pick up? 💬 Who picks up a request from yesterday's chat? Tencent's Super Agent analysis starts with the interface. Where can people see progress after handing off a task, and when should they step in? Datawhale's Wang Dapeng then shows what this looks like in Feishu after bringing DeepSeek Super-agent into his team. The setup filters chatter, creates tickets from actionable requests, and routes follow-ups back to the job already in progress. 🛠️ Agree on what done looks like. Anthropic's deployment engineers set acceptance criteria before building a prototype and run agents alongside the existing team before launch. Meituan gives a retail search agent business definitions up front, then checks dates and numbers. At Taobao, a livestream deposit-waiver feature touched rules for refunds, promotions, and payments. A simulation environment gave the team room to test, while people kept responsibility for review and fallback. 🔍 How quickly can you check a good suggestion? Meta's agents look for capacity savings across its ads inference fleet and assemble telemetry and load-test results to support a recommendation. Engineers review proposals and monitor rollouts. The team's agents now surface opportunities faster than people can validate the changes. That makes time spent checking a proposal part of the efficiency calculation. 🧮 Where does the cost of a task go? GitHub Copilot Fusion selects a model and reasoning level at each turn. Reading a file and changing a difficult piece of logic can take different routes. MiniMax Code's team compares agent harnesses using the same underlying model and grader to see how retaining or compressing context changes costs. Each test has its own setup. Read together, they can help you decide what to track the next time you try a coding tool. 🎛️ Change the part that needs changing. Nano Banana 3 can replace text in a poster, recolor a product, or isolate an object against a transparent background. Try several revisions and see how well it keeps the layout you started with. Google's two Gemini transcription models also have distinct jobs. On a noisy call, getting a name right quickly matters. In a long recording, word-level timestamps help you find the line you're looking for. 🌐 How does progress show up in people's lives? Ollama's co-founder describes the pivot from Kubernetes infrastructure to local inference and how the team turns customer calls into engineering tickets. Pew Research Center asked people how they see the technology more broadly. In its survey, 72% of U.S. adults said AI was moving too fast. The responses give product teams a window into what people are weighing, including education, the environment, and the effects they expect in their own lives. 🎓 What do you remember when the answer goes away? Stanford's Cynthia Bailey uses practice exams to show the difference between reading a solution, attempting the problem yourself, and writing a good question. Wang Peng at Tencent Research Institute looks at a high school math experiment and school practice to discuss how independent assessments and projects can work together. Take that question into your next unfamiliar task. How will you tell whether the last bit of feedback helped you learn? New to BestBlogs? Set your reading preferences during onboarding to claim a 14-day Pro trial if you're eligible. Each successful referral can earn you up to seven days of Pro, subject to the program's overall limit. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-11 Read →",
       "latest_published_at": "2026-12-18T09:02:06.895934Z",
       "items_url": "data/topics/minimax.json"
@@ -175,11 +175,11 @@
       "name": "OpenAI / ChatGPT",
       "description": "OpenAI 的模型、产品与公司动态：GPT 系列、ChatGPT、Sora、Codex 与 API。",
       "group": "company",
-      "item_count": 2871,
-      "listed_count": 2871,
-      "recent_item_count": 1162,
-      "latest_title": "OpenAI 新模型的视频不是生成的，是它自己写代码做出来的",
-      "latest_published_at": "2026-12-19T11:45:26.758000Z",
+      "item_count": 2875,
+      "listed_count": 2875,
+      "recent_item_count": 1161,
+      "latest_title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+      "latest_published_at": "2026-12-19T13:39:22Z",
       "items_url": "data/topics/openai.json"
     },
     {
@@ -187,11 +187,11 @@
       "name": "Anthropic / Claude",
       "description": "Anthropic 与 Claude 系列：模型发布、Claude Code、安全研究与公司进展。",
       "group": "company",
-      "item_count": 1684,
-      "listed_count": 1684,
-      "recent_item_count": 1334,
-      "latest_title": "Claude+",
-      "latest_published_at": "2026-12-19T11:44:55.365000Z",
+      "item_count": 1691,
+      "listed_count": 1691,
+      "recent_item_count": 1336,
+      "latest_title": "Anthropic 构建了 Rattle，这是一种受 Rust 启发的语言，可正式验证机器级别的代码",
+      "latest_published_at": "2026-12-19T14:17:14Z",
       "items_url": "data/topics/anthropic.json"
     },
     {
@@ -199,11 +199,11 @@
       "name": "Google / Gemini",
       "description": "Google 与 DeepMind 的 AI 动态：Gemini、Veo、Gemma、Imagen 与研究发布。",
       "group": "company",
-      "item_count": 1102,
-      "listed_count": 1102,
-      "recent_item_count": 747,
-      "latest_title": "Gemini Helium",
-      "latest_published_at": "2026-12-19T12:45:01.444000Z",
+      "item_count": 1103,
+      "listed_count": 1103,
+      "recent_item_count": 746,
+      "latest_title": "Google Tasks with Gemini 是我单独工作时唯一需要的待办事项设置",
+      "latest_published_at": "2026-12-19T13:45:10Z",
       "items_url": "data/topics/google-gemini.json"
     },
     {
@@ -225,7 +225,7 @@
       "group": "company",
       "item_count": 168,
       "listed_count": 168,
-      "recent_item_count": 121,
+      "recent_item_count": 120,
       "latest_title": "OpenRouter 单一端点接入 16 个实时模型",
       "latest_published_at": "2026-12-18T23:15:53Z",
       "items_url": "data/topics/xai.json"
@@ -249,7 +249,7 @@
       "group": "company",
       "item_count": 158,
       "listed_count": 158,
-      "recent_item_count": 110,
+      "recent_item_count": 109,
       "latest_title": "苹果推迟人工智能始终聆听功能",
       "latest_published_at": "2026-12-18T23:00:00Z",
       "items_url": "data/topics/apple.json"
@@ -273,7 +273,7 @@
       "group": "company",
       "item_count": 1496,
       "listed_count": 1496,
-      "recent_item_count": 1003,
+      "recent_item_count": 1001,
       "latest_title": "Nvidia's Board Tells Congress It Had To Bring Jensen Huang Back",
       "latest_published_at": "2026-12-19T03:30:00Z",
       "items_url": "data/topics/nvidia.json"
@@ -334,8 +334,8 @@
       "item_count": 40,
       "listed_count": 40,
       "recent_item_count": 40,
-      "latest_title": "太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！",
-      "latest_published_at": "2026-12-19T12:45:30.547000Z",
+      "latest_title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "latest_published_at": "2026-12-19T14:53:41.148279Z",
       "items_url": "data/topics/agent.json"
     },
     {
@@ -343,9 +343,9 @@
       "name": "AI 编码",
       "description": "AI 写代码的一切：编码助手、代码模型、Vibe Coding 与开发工作流。",
       "group": "tech",
-      "item_count": 12,
-      "listed_count": 12,
-      "recent_item_count": 12,
+      "item_count": 11,
+      "listed_count": 11,
+      "recent_item_count": 11,
       "latest_title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
       "latest_published_at": "2026-12-19T03:05:01Z",
       "items_url": "data/topics/coding.json"
@@ -406,8 +406,8 @@
       "item_count": 9,
       "listed_count": 9,
       "recent_item_count": 9,
-      "latest_title": "Salesforce 论文：提高推理强度让 AI 代码审查更贵",
-      "latest_published_at": "2026-12-19T05:48:00Z",
+      "latest_title": "前研究人员指责 OpenAI 和 Anthropic 扭曲安全标准以跟上人工智能竞赛",
+      "latest_published_at": "2026-12-19T12:31:48Z",
       "items_url": "data/topics/model-releases.json"
     },
     {
