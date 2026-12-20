@@ -20,6 +20,8 @@ ROOT = Path(__file__).resolve().parents[1]
 STATS = ("at", "ok", "searched_accounts", "candidates", "verified", "added", "covered_companies", "covered_accounts")
 # Exact codes only: never copy upstream messages, account identifiers or headers.
 PUBLIC_DISCOVERY_ERRORS = frozenset({
+    "wechat_verification_required", "blocked_or_missing_article_metadata",
+    *(f"aihot_http_{code}" for code in (429, 500, 502, 503, 504, 522, 524, 566, 567)),
     "discovery_failed", "wemprss_stopped_after_auth_or_quota_error", "wemprss_worker_failed",
     *(f"wemprss_api_{code}" for code in (-2010, -2012, -2013, -2014, -2041, 401, 403, 429, 499)),
     *(f"search_http_{code}" for code in (401, 403, 429, 500, 502, 503, 504)),
