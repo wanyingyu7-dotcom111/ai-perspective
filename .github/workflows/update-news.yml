@@ -106,10 +106,10 @@ jobs:
           run['collector'] = 'public_search'
           discovery = json.loads(Path(os.environ['RUNNER_TEMP'], 'wechat-candidates.json').read_text(encoding='utf-8'))
           if discovery.get('supplemental_discovery', {}).get('ok') is False:
-              run['errors'].append({'error': 'supplemental_discovery_failed'})
+              run['errors'].append({'error': discovery['supplemental_discovery'].get('error') or 'supplemental_discovery_failed'})
           for probe in discovery.get('supplemental_discovery', {}).get('pilot_queries', []):
               if not probe.get('ok'):
-                  run['errors'].append({'error': 'pilot_discovery_failed'})
+                  run['errors'].append({'error': probe.get('error') or 'pilot_discovery_failed'})
           run['collection_state'] = collection_state(run, discovery)
           run['ok'] = run['collection_state'] == 'complete'
           run['search_errors'] = [r for r in discovery['searches'] if not r['ok']]
