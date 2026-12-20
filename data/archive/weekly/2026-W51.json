@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-19T23:47:26.405336Z",
+  "generated_at": "2026-12-20T01:04:17.353713Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -14,44 +14,44 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "story_count": 2423,
-  "unique_story_count": 2289,
+  "story_count": 2415,
+  "unique_story_count": 2288,
   "counts": {
     "by_company_topic": {
-      "anthropic": 392,
+      "anthropic": 389,
       "apple": 29,
       "cursor": 3,
       "deepseek": 74,
       "doubao": 33,
-      "google-gemini": 293,
+      "google-gemini": 292,
       "huggingface": 25,
       "hunyuan": 10,
       "kimi": 20,
       "meta-llama": 12,
       "microsoft": 43,
       "minimax": 21,
-      "nvidia": 82,
-      "openai": 439,
+      "nvidia": 81,
+      "openai": 437,
       "openrouter": 16,
-      "perplexity": 29,
+      "perplexity": 28,
       "qwen": 26,
       "xai": 26,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 495,
+      "agent-ecosystem": 494,
       "monetization": 70,
       "product-entry": 46,
       "workplace": 89
     },
     "by_importance_label": {
-      "值得关注": 1893,
+      "值得关注": 1887,
       "多源热议": 57,
-      "官方更新": 268,
-      "行业动态": 205
+      "官方更新": 267,
+      "行业动态": 204
     },
     "by_source_count_bucket": {
-      "1": 2274,
+      "1": 2266,
       "2": 88,
       "3+": 61
     }
@@ -241,20 +241,6 @@
       ]
     },
     {
-      "story_id": "story_3992ed50e8b7",
-      "title": "现在可以在 Perplexity Orchestrator API 上生成图像和视频 / Image and video generation are now available on the Perplexity Orchestrator API",
-      "url": "https://community.perplexity.ai/t/image-and-video-generation-are-now-available-on-the-perplexity-orchestrator-api/7115",
-      "importance_score": 0.8275,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-20",
-      "company_topics": [
-        "doubao",
-        "perplexity"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_d493a0f05097",
       "title": "我们如何构建符合我们公司价值观的 AI SDR / How we built an AI SDR that aligns with our company values",
       "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values",
@@ -262,19 +248,6 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_fc30fa266ba9",
-      "title": "构建持久代理的模式 / Patterns for building persistent agents",
-      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-      "importance_score": 0.8266,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-20",
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
@@ -334,6 +307,20 @@
       ]
     },
     {
+      "story_id": "story_3992ed50e8b7",
+      "title": "现在可以在 Perplexity Orchestrator API 上生成图像和视频 / Image and video generation are now available on the Perplexity Orchestrator API",
+      "url": "https://community.perplexity.ai/t/image-and-video-generation-are-now-available-on-the-perplexity-orchestrator-api/7115",
+      "importance_score": 0.8245,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-20",
+      "company_topics": [
+        "doubao",
+        "perplexity"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_b57b3e311592",
       "title": "稳定扩散与中途：创意团队应该使用哪个？ / Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
       "url": "https://lumalabs.ai/news/stable-diffusion-vs-midjourney",
@@ -343,6 +330,19 @@
       "archive_date": "2026-12-19",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_fc30fa266ba9",
+      "title": "构建持久代理的模式 / Patterns for building persistent agents",
+      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "importance_score": 0.8236,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-20",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_d02eeb275abe",

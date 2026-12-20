@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T23:47:26.405336Z",
+  "generated_at": "2026-12-20T01:04:17.353713Z",
   "ok": true,
-  "active_count": 0,
+  "active_count": 1,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 0
+      "active_count": 1
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "id": "01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "provider": "OpenAI",
+      "title": "Elevated errors and latency across several APIs",
+      "title_zh": "Elevated errors and latency across several APIs",
+      "status": "investigating",
+      "impact": "major",
+      "started_at": "2026-12-20T01:03:17Z",
+      "updated_at": "2026-12-20T01:03:17Z",
+      "message": "We’re investigating elevated errors affecting Live session creation, Realtime call creation, and some Moderations API requests. Some Embeddings and Chat Completions requests are also taking longer than usual. We’ll provide another update within 30 minutes.",
+      "affected_components": [],
+      "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ"
+    }
+  ]
 }
