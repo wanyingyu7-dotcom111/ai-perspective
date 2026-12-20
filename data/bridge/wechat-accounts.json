@@ -1,13 +1,13 @@
 {
   "schema": "wechat_accounts_v1",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "accounts": {
     "doubao": [
       {
         "title": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
         "account_name": "火山引擎",
         "published": "2026-12-20T05:41:00Z",
-        "verified_at": "2026-12-20T08:47:28.000839Z",
+        "verified_at": "2026-12-20T16:59:59.224516Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
         "url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
@@ -1477,17 +1477,71 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-20T12:54:18.795997Z",
+    "at": "2026-12-20T16:59:59.224516Z",
     "ok": false,
-    "searched_accounts": 56,
-    "candidates": 162,
-    "verified": 0,
+    "searched_accounts": 37,
+    "candidates": 106,
+    "verified": 1,
     "added": 0,
     "covered_companies": 13,
     "covered_accounts": 17,
     "errors": [
       {
-        "error": "discovery_failed"
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_http_429"
+      },
+      {
+        "error": "search_backend_unavailable"
       },
       {
         "error": "supplemental_discovery_failed"
@@ -1501,11 +1555,11 @@
     ],
     "collector": "public_search",
     "recent_24h": 1,
-    "rejected": 161,
+    "rejected": 105,
     "rejection_counts": {
-      "account_mismatch": 161
+      "account_mismatch": 105
     },
-    "collection_state": "failed",
+    "collection_state": "partial",
     "pilot_recent_7d": {
       "千问APP": 7,
       "通义实验室": 0
