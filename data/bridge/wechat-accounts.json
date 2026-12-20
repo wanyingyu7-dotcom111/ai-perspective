@@ -1477,50 +1477,35 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-20T08:47:28.000839Z",
+    "at": "2026-12-20T12:54:18.795997Z",
     "ok": false,
-    "searched_accounts": 50,
-    "candidates": 156,
-    "verified": 10,
-    "added": 1,
+    "searched_accounts": 56,
+    "candidates": 162,
+    "verified": 0,
+    "added": 0,
     "covered_companies": 13,
     "covered_accounts": 17,
     "errors": [
-      {
-        "error": "search_rate_limited"
-      },
-      {
-        "error": "search_backend_unavailable"
-      },
-      {
-        "error": "search_backend_unavailable"
-      },
-      {
-        "error": "search_backend_unavailable"
-      },
-      {
-        "error": "search_backend_unavailable"
-      },
-      {
-        "error": "search_backend_unavailable"
-      },
-      {
-        "error": "discovery_failed"
-      },
       {
         "error": "discovery_failed"
       },
       {
         "error": "supplemental_discovery_failed"
+      },
+      {
+        "error": "pilot_discovery_failed"
+      },
+      {
+        "error": "pilot_discovery_failed"
       }
     ],
     "collector": "public_search",
     "recent_24h": 1,
-    "rejected": 144,
+    "rejected": 161,
     "rejection_counts": {
-      "account_mismatch": 144
+      "account_mismatch": 161
     },
-    "collection_state": "partial",
+    "collection_state": "failed",
     "pilot_recent_7d": {
       "千问APP": 7,
       "通义实验室": 0
