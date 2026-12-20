@@ -135,7 +135,9 @@ def changelog_rows(soup, spec):
         if not tm or not heading:
             continue
         version = article.get("id") or heading.get("id", "")
-        if not re.fullmatch(r"v\d+(?:\.\d+){1,3}", version):
+        stamp = dated(tm.get("datetime"))
+        date_anchor = stamp and version == stamp.date().isoformat()
+        if not stamp or not (date_anchor or re.fullmatch(r"v\d+(?:\.\d+){1,3}", version)):
             continue
         title = heading.get_text(" ", strip=True)
         if not title.startswith("Grok Bot "):
@@ -143,7 +145,7 @@ def changelog_rows(soup, spec):
         rows.append({"title": title,
                      "url": spec["url"] + "#" + version,
                      "published_at": dated(tm.get("datetime")),
-                     "summary": " ".join(li.get_text(" ", strip=True) for li in article.select("section:first-of-type li"))[:500]})
+                     "summary": " ".join(li.get_text(" ", strip=True) for li in (article.select("section:first-of-type li") or article.select("li")))[:500]})
     return rows
 
 
