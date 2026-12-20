@@ -54,7 +54,7 @@ def update_fragment(parsed) -> str:
         ("learn.qwenwork.cn", "/whatsnew"): r"d\d{8}",
         ("docs.qwenwork.cn", "/release-notes/desktop"): r"\d{4}-\d{2}-\d{2}",
         ("docs.qwenwork.cn", "/release-notes/web"): r"(?:d\d{8}|\d{4}-\d{2}-\d{2})",
-        ("grok.com", "/product/bot/changelog"): r"v\d+(?:\.\d+){1,3}",
+        ("grok.com", "/product/bot/changelog"): r"(?:v\d+(?:\.\d+){1,3}|20\d{2}-\d{2}-\d{2})",
         ("learn.chatgpt.com", "/docs/whats-new"): r"[a-z0-9-]+",
         ("gemini.google", "/release-notes"): r":~:text=\d{4}\.\d{2}\.\d{2}",
         ("apps.apple.com", "/cn/app/id6480446430"): r":~:text=\d+(?:\.\d+){1,3}",
