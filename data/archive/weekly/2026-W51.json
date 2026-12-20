@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-20T04:09:37.782011Z",
+  "generated_at": "2026-12-20T04:48:31.871947Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -14,11 +14,11 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "story_count": 2399,
-  "unique_story_count": 2296,
+  "story_count": 2397,
+  "unique_story_count": 2297,
   "counts": {
     "by_company_topic": {
-      "anthropic": 389,
+      "anthropic": 388,
       "apple": 29,
       "cursor": 3,
       "deepseek": 76,
@@ -47,11 +47,11 @@
     "by_importance_label": {
       "值得关注": 1880,
       "多源热议": 56,
-      "官方更新": 259,
+      "官方更新": 257,
       "行业动态": 204
     },
     "by_source_count_bucket": {
-      "1": 2249,
+      "1": 2247,
       "2": 90,
       "3+": 60
     }
@@ -518,20 +518,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_3992ed50e8b7",
-      "title": "现在可以在 Perplexity Orchestrator API 上生成图像和视频 / Image and video generation are now available on the Perplexity Orchestrator API",
-      "url": "https://community.perplexity.ai/t/image-and-video-generation-are-now-available-on-the-perplexity-orchestrator-api/7115",
-      "importance_score": 0.8175,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-20",
-      "company_topics": [
-        "doubao",
-        "perplexity"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_05bc44b05b2f",
       "title": "Runway vs Pika：哪个 AI 视频生成器更好？ / Runway vs Pika: Which AI Video Generator Is Better?",
       "url": "https://lumalabs.ai/news/runway-vs-pika",
@@ -579,6 +565,19 @@
       "source_count": 1,
       "archive_date": "2026-12-19",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_ca49fb5feb6d",
+      "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "importance_score": 0.8167,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "openai"
+      ],
       "lens_topics": []
     }
   ]
