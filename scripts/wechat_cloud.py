@@ -74,7 +74,7 @@ def search_articles(account, now, *, broad=False, post=requests.post):
         response.raise_for_status()
         response.encoding = "utf-8"
         return rpc_result(response.text)
-    content = retry(request)
+    content = retry(request, attempts=2)
     urls = []
     known = next((record for company in targets() if (record := identity(company, account))), None)
     for match in URL_PATTERN.finditer(content):
@@ -99,6 +99,8 @@ def discover(now, *, search=search_articles, companies=None):
         if unavailable.is_set():
             return {"account_name": account, "ok": False, "error": "search_backend_unavailable"}, []
         try:
+            if search is search_articles:
+                time.sleep(1.1)
             urls = search(account, now)
             if not urls:
                 urls = search(account, now, broad=True)
@@ -115,7 +117,7 @@ def discover(now, *, search=search_articles, companies=None):
             if code in {"search_provider_error", "search_rpc_error", 'search_rate_limited'}:
                 unavailable.set()
             return {"account_name": account, "ok": False, "error": code}, []
-    with ThreadPoolExecutor(max_workers=2) as pool:
+    with ThreadPoolExecutor(max_workers=1) as pool:
         checked = list(pool.map(one, jobs))
     return {"searches": [s for s, _ in checked], "candidates": [c for _, rows in checked for c in rows]}
 
@@ -251,9 +253,11 @@ def main():
         if not args.output:
             parser.error("--output or --verify-deployment is required")
         now = datetime.now(timezone.utc)
-        with ThreadPoolExecutor(max_workers=3) as pool:
-            api_jobs = [pool.submit(aihot_candidates, now)] + [pool.submit(aihot_candidates, now, companies={'qwen': targets()['qwen']}, max_pages=3, query=q) for q in ('千问', '通义')]
-            api_results = [f.result() for f in api_jobs]
+        api_results = [aihot_candidates(now)]
+        for q in ('千问', '通义'):
+            if api_results[-1].get('error') in {'aihot_http_429', 'aihot_http_566', 'aihot_http_567'}:
+                break
+            api_results.append(aihot_candidates(now, companies={'qwen': targets()['qwen']}, max_pages=3, query=q))
         supplemental = api_results[0]
         local = local_leads(os.environ.get('WECHAT_LOCAL_IDS'))
         supplemental['local_count'] = len(local)
