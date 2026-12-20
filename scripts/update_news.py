@@ -1460,6 +1460,9 @@ def create_session() -> requests.Session:
         allowed_methods=frozenset(["GET", "POST"]),
     )
     adapter = HTTPAdapter(max_retries=retry)
+    # Avoid repeating long origin failures on a sequential collection pass.
+    session.mount("https://iris.findtruman.io/", HTTPAdapter(max_retries=0))
+    session.mount("https://aihot.news/", HTTPAdapter(max_retries=0))
     session.mount("http://", adapter)
     session.mount("https://", adapter)
     session.headers.update({"User-Agent": BROWSER_UA, "Accept-Language": "zh-CN,zh;q=0.9"})
@@ -1630,13 +1633,13 @@ def fetch_iris(session: requests.Session, now: datetime) -> list[RawItem]:
     site_id = "iris"
     site_name = "Info Flow"
 
-    r = session.get("https://iris.findtruman.io/web/info_flow", timeout=30)
+    r = session.get("https://iris.findtruman.io/web/info_flow", timeout=(4, 9))
     r.raise_for_status()
     html = r.text
 
     m = re.search(r"const\s+feeds\s*=\s*\[(.*?)\]\s*;", html, re.S)
     if not m:
-        return []
+        raise ValueError("iris_feed_list_missing")
 
     section = m.group(1)
     feeds = re.findall(
@@ -1699,6 +1702,8 @@ def fetch_iris(session: requests.Session, now: datetime) -> list[RawItem]:
         except Exception:
             # Skip blocked/broken sub feeds and keep remaining feeds.
             continue
+    if not out:
+        raise ValueError("iris_no_readable_feeds")
     return out
 
 
@@ -3230,27 +3235,47 @@ def parse_aihot_api_items(payload: dict[str, Any], now: datetime | None = None, 
     return out
 
 
+def _aihot_page(session, params):
+    if isinstance(session, requests.Session) and time.monotonic() < getattr(session, "_radar_hot_until", 0.0):
+        raise ValueError("aihot_cooldown")
+    for attempt in range(2):
+        try:
+            response = session.get(AIHOT_ITEMS_API_URL, timeout=(5, 22), params=params,
+                headers={"User-Agent": AIHOT_API_UA, "Accept": "application/json"})
+            response.raise_for_status()
+            break
+        except requests.RequestException as exc:
+            code = getattr(exc.response, "status_code", None)
+            if code in (429, 566, 567):
+                session._radar_hot_until = time.monotonic() + 3600
+            if attempt or code not in (None, 500, 502, 503, 504, 522, 524):
+                raise ValueError(f"aihot_http_{code}" if code else "aihot_connection_failure") from exc
+            time.sleep(2)
+    payload = response.json()
+    if not isinstance(payload, dict) or payload.get("schemaVersion") != 1 or not isinstance(payload.get("page"), dict) or not isinstance(payload.get("items"), list):
+        raise ValueError("Unsupported AIHOT v1 response envelope")
+    if payload["page"].get("hasMore") and (not payload["page"].get("nextCursor") or payload["page"]["nextCursor"] == params.get("cursor")):
+        raise ValueError("AIHOT invalid nextCursor")
+    return payload
+
+
 def fetch_aihot(session: requests.Session, now: datetime) -> list[RawItem]:
     out: list[RawItem] = []
     cursor = ""
+    fetch_aihot.last_coverage = {"pages": 0, "truncated": False}
     for _ in range(AIHOT_API_MAX_PAGES):
-        params: dict[str, Any] = {"mode": "selected", "window": "7d", "by": "published", "limit": AIHOT_API_TAKE}
+        params = {"mode": "selected", "window": "7d", "by": "published", "limit": AIHOT_API_TAKE}
         if cursor:
             params["cursor"] = cursor
-        r = session.get(
-            AIHOT_ITEMS_API_URL,
-            timeout=30,
-            params=params,
-            headers={
-                "User-Agent": AIHOT_API_UA,
-                "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
-                "Accept": "application/json",
-            },
-        )
-        r.raise_for_status()
-        payload = r.json()
-        if payload.get("schemaVersion") != 1 or not isinstance(payload.get("page"), dict) or not isinstance(payload.get("items"), list):
-            raise ValueError("Unsupported AIHOT v1 response envelope")
+        try:
+            payload = _aihot_page(session, params)
+        except (ValueError, requests.RequestException) as exc:
+            if not fetch_aihot.last_coverage["pages"]:
+                raise
+            fetch_aihot.last_coverage.update(error=str(exc), truncated=True)
+            break
+        fetch_aihot.last_coverage["pages"] += 1
+        fetch_aihot.last_coverage["truncated"] = bool(payload["page"].get("hasMore"))
         out.extend(parse_aihot_api_items(payload, now))
         page = payload["page"]
         cursor = str(page.get("nextCursor") or "")
@@ -3274,12 +3299,13 @@ def fetch_aihot_focus(session: requests.Session, now: datetime) -> list[RawItem]
         params = {"mode": "all", "window": "7d", "by": "published", "limit": 100}
         if cursor:
             params["cursor"] = cursor
-        response = session.get(AIHOT_ITEMS_API_URL, params=params, timeout=30,
-                               headers={"User-Agent": AIHOT_API_UA, "Accept": "application/json"})
-        response.raise_for_status()
-        payload = response.json()
-        if payload.get("schemaVersion") != 1 or not isinstance(payload.get("page"), dict) or not isinstance(payload.get("items"), list):
-            raise ValueError("Unsupported AIHOT focus response envelope")
+        try:
+            payload = _aihot_page(session, params)
+        except (ValueError, requests.RequestException) as exc:
+            if not page_index:
+                raise
+            fetch_aihot_focus.last_coverage.update(error=str(exc), truncated=True)
+            break
         for item in parse_aihot_api_items(payload, now, min_score=0):
             # Shared WeChat hosts require the separate original-account verifier.
             if host_of_url(item.url) == "mp.weixin.qq.com" or not item.published_at or item.published_at > now:
@@ -3539,7 +3565,9 @@ def collect_all(session: requests.Session, now: datetime) -> tuple[list[RawItem]
                 "error": error,
             }
         )
-        if fn is fetch_aihot_focus and hasattr(fn, "last_coverage"):
+        if fn in (fetch_aihot, fetch_aihot_focus) and hasattr(fn, "last_coverage"):
+            if fn.last_coverage.get("error"):
+                statuses[-1].update(ok=False, error="partial: " + fn.last_coverage["error"])
             statuses[-1]["coverage"] = dict(fn.last_coverage)
 
     return raw_items, statuses
