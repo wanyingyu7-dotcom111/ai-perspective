@@ -763,6 +763,16 @@
     "ant": [],
     "baidu": [
       {
+        "title": "百度FDE人才培养计划全面升级！首期伙伴实训营落地深圳",
+        "account_name": "百度智能云",
+        "published": "2026-12-18T12:06:00Z",
+        "verified_at": "2026-12-20T04:05:23.659539Z",
+        "account_verified": true,
+        "evidence_url": "https://mp.weixin.qq.com/s/pzt7UlP5OcLWD8Hr6jjvgw",
+        "url": "https://mp.weixin.qq.com/s/pzt7UlP5OcLWD8Hr6jjvgw",
+        "account_id": "MzA5NTQ5MzE5OQ=="
+      },
+      {
         "title": "破晓智能🤝百度智能云：2.15倍训练提速，让机器人更快练出“手感”",
         "account_name": "百度智能云",
         "published": "2026-12-17T12:18:00Z",
@@ -950,16 +960,6 @@
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/MfHd6LEuNcBsD80_woyaeg",
         "url": "https://mp.weixin.qq.com/s/MfHd6LEuNcBsD80_woyaeg",
-        "account_id": "MzA5NTQ5MzE5OQ=="
-      },
-      {
-        "title": "百度搭子上岗箭牌卫浴！",
-        "account_name": "百度智能云",
-        "published": "2026-12-10T14:08:00Z",
-        "verified_at": "2026-12-17T13:04:19.857477Z",
-        "account_verified": true,
-        "evidence_url": "https://mp.weixin.qq.com/s/BEhVk5LemeUbyQVdZ4G7rA",
-        "url": "https://mp.weixin.qq.com/s/BEhVk5LemeUbyQVdZ4G7rA",
         "account_id": "MzA5NTQ5MzE5OQ=="
       }
     ],
@@ -1477,24 +1477,30 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-20T00:59:02.344678Z",
+    "at": "2026-12-20T04:05:23.659539Z",
     "ok": false,
     "searched_accounts": 56,
-    "candidates": 206,
-    "verified": 35,
-    "added": 0,
+    "candidates": 176,
+    "verified": 1,
+    "added": 1,
     "covered_companies": 13,
     "covered_accounts": 17,
     "errors": [
       {
         "error": "discovery_failed"
+      },
+      {
+        "error": "supplemental_discovery_failed"
+      },
+      {
+        "error": "pilot_discovery_failed"
       }
     ],
     "collector": "public_search",
-    "recent_24h": 2,
-    "rejected": 170,
+    "recent_24h": 0,
+    "rejected": 174,
     "rejection_counts": {
-      "account_mismatch": 170
+      "account_mismatch": 174
     },
     "collection_state": "partial",
     "pilot_recent_7d": {
