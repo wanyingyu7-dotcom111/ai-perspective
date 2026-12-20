@@ -121,6 +121,8 @@ def js_value(source, name):
 
 def parse_article(source, requested_account, url, now):
     soup = BeautifulSoup(source, "html.parser")
+    if "当前环境异常" in soup.get_text(strip=True) and not soup.select_one("#activity-name"):
+        raise ValueError("wechat_verification_required")
     nickname = soup.select_one("#js_name, .rich_media_meta_nickname")
     account = nickname.get_text(" ", strip=True) if nickname else js_value(source, "nick_name")
     title_node = soup.select_one("#activity-name, .rich_media_title")
@@ -199,7 +201,7 @@ def verify_candidate(candidate, now):
         row = parse(read_page(url))
         evidence = url
     except ValueError as exc:
-        if str(exc) in {"account_mismatch", "future_publication_date"}:
+        if str(exc) in {"account_mismatch", "future_publication_date", "wechat_verification_required"}:
             raise
         evidence = f"https://web.archive.org/web/{now.year}id_/{url}"
         row = parse(read_page(evidence))
