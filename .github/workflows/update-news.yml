@@ -338,7 +338,7 @@ jobs:
           version = subprocess.check_output(['git', 'rev-parse', '--short', 'HEAD'], text=True).strip()
           deployed = '部署成功' if os.environ['DEPLOYMENT_OUTCOME'] == 'success' else '部署失败或未执行'
           state = {'complete': '采集完成', 'partial': '采集部分失败', 'failed': '采集不可用'}[run['collection_state']]
-          summary = f"公众号：搜索候选名 {run['searched_accounts']} 个，覆盖 {run['covered_companies']} 个机构/{run['covered_accounts']} 个实际账号，新增归档 {run['added']} 条（含历史），留存 {bridge.get('item_count', 0)} 条，近24小时入池 {bridge.get('recent_window_item_count', '未知')} 条，正常剔除 {run.get('rejected', 0)} 条，{state}，{deployed}，版本 {version}。"
+          summary = f"公众号：搜索候选名 {run['searched_accounts']} 个，覆盖 {run['covered_companies']} 个机构/{run['covered_accounts']} 个实际账号，新增归档 {run['added']} 条（含历史），留存 {bridge.get('item_count', 0)} 条，近24小时发布 {run.get('recent_24h', '未知')} 条，处理窗口内 {bridge.get('recent_window_item_count', '未知')} 条，正常剔除 {run.get('rejected', 0)} 条，{state}，{deployed}，版本 {version}。"
           print(summary)
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as handle:
               handle.write(summary + '\n')
