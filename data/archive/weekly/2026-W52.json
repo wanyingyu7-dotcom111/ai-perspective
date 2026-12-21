@@ -4,48 +4,48 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-20T23:58:57.311037Z",
+  "generated_at": "2026-12-21T01:40:36.392064Z",
   "daily_dates": [
     "2026-12-21"
   ],
-  "story_count": 713,
-  "unique_story_count": 713,
+  "story_count": 740,
+  "unique_story_count": 740,
   "counts": {
     "by_company_topic": {
-      "anthropic": 141,
-      "apple": 2,
+      "anthropic": 146,
+      "apple": 3,
       "cursor": 3,
-      "deepseek": 13,
+      "deepseek": 14,
       "doubao": 6,
-      "google-gemini": 76,
+      "google-gemini": 79,
       "huggingface": 8,
       "hunyuan": 2,
-      "kimi": 3,
-      "meta-llama": 4,
+      "kimi": 4,
+      "meta-llama": 5,
       "microsoft": 15,
       "minimax": 3,
-      "nvidia": 20,
-      "openai": 122,
+      "nvidia": 21,
+      "openai": 130,
       "openrouter": 6,
       "perplexity": 11,
-      "qwen": 5,
-      "xai": 15
+      "qwen": 6,
+      "xai": 18
     },
     "by_lens_topic": {
-      "agent-ecosystem": 143,
+      "agent-ecosystem": 146,
       "monetization": 16,
-      "product-entry": 10,
+      "product-entry": 13,
       "workplace": 20
     },
     "by_importance_label": {
-      "值得关注": 594,
+      "值得关注": 609,
       "多源热议": 16,
       "官方更新": 96,
-      "行业动态": 7
+      "行业动态": 19
     },
     "by_source_count_bucket": {
-      "1": 665,
-      "2": 30,
+      "1": 691,
+      "2": 31,
       "3+": 18
     }
   },
@@ -54,7 +54,7 @@
       "story_id": "story_95da44b6d290",
       "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频 / Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "importance_score": 0.8015,
+      "importance_score": 0.7997,
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-21",
@@ -67,7 +67,7 @@
       "story_id": "story_824aae6bf87a",
       "title": "Grok Bot 2026-12-20：指向和聊天、应用程序连接和机器人计算机 / Grok Bot 2026-12-20: Point and Chat, app connecting, and bot computer",
       "url": "https://grok.com/product/bot/changelog#2026-12-20",
-      "importance_score": 0.7993,
+      "importance_score": 0.7962,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -82,7 +82,7 @@
       "story_id": "story_3992ed50e8b7",
       "title": "现在可以在 Perplexity Orchestrator API 上生成图像和视频 / Image and video generation are now available on the Perplexity Orchestrator API",
       "url": "https://community.perplexity.ai/t/image-and-video-generation-are-now-available-on-the-perplexity-orchestrator-api/7115",
-      "importance_score": 0.7793,
+      "importance_score": 0.7765,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -96,7 +96,7 @@
       "story_id": "story_fc30fa266ba9",
       "title": "构建持久代理的模式 / Patterns for building persistent agents",
       "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-      "importance_score": 0.7786,
+      "importance_score": 0.7759,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -106,10 +106,156 @@
       ]
     },
     {
+      "story_id": "story_ffdb91635719",
+      "title": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+      "url": "https://www.aibase.com/news/33001",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e14045aee130",
+      "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+      "url": "https://www.aibase.com/news/32991",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c564f1698729",
+      "title": "巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧",
+      "url": "https://www.aibase.com/news/32995",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_ab75c6bd998c",
+      "title": "美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二",
+      "url": "https://www.aibase.com/news/32996",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_a4cee72de985",
+      "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+      "url": "https://www.aibase.com/news/32994",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "xai"
+      ],
+      "lens_topics": [
+        "product-entry"
+      ]
+    },
+    {
+      "story_id": "story_79dc5ad9bd5f",
+      "title": "马斯克谈 Grok Bot 限额：不回本就拿数据训 AI",
+      "url": "https://www.aibase.com/news/33000",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "xai"
+      ],
+      "lens_topics": [
+        "product-entry"
+      ]
+    },
+    {
+      "story_id": "story_63a6318160ad",
+      "title": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
+      "url": "https://www.aibase.com/news/32998",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_4fb6fa10eb16",
+      "title": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
+      "url": "https://www.aibase.com/news/32999",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_4fae4e4a1eaf",
+      "title": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+      "url": "https://www.aibase.com/news/32992",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "apple"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_4e34ac2f4e7d",
+      "title": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+      "url": "https://www.aibase.com/news/32993",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_4a8962d75a6a",
+      "title": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+      "url": "https://www.aibase.com/news/32997",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "openai",
+        "xai"
+      ],
+      "lens_topics": [
+        "product-entry"
+      ]
+    },
+    {
       "story_id": "story_c252f9c6bfb0",
       "title": "元宝 2.98.0 官方版本更新",
       "url": "https://apps.apple.com/cn/app/id6480446430#:~:text=2.98.0",
-      "importance_score": 0.7677,
+      "importance_score": 0.7652,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -122,7 +268,7 @@
       "story_id": "story_b57b3e311592",
       "title": "稳定扩散与中途：创意团队应该使用哪个？ / Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
       "url": "https://lumalabs.ai/news/stable-diffusion-vs-midjourney",
-      "importance_score": 0.7663,
+      "importance_score": 0.764,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -133,7 +279,7 @@
       "story_id": "story_9863b919ea0f",
       "title": "Gemini Helium 现已在 Perplexity Agent API 和 Orchestrator API 上提供 / Gemini Helium is now available on the Perplexity Agent API and Orchestrator API",
       "url": "https://community.perplexity.ai/t/gemini-helium-is-now-available-on-the-perplexity-agent-api-and-orchestrator-api/7109",
-      "importance_score": 0.7648,
+      "importance_score": 0.7626,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -149,7 +295,7 @@
       "story_id": "story_46361161c9bc",
       "title": "Gemini Helium in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "importance_score": 0.7637,
+      "importance_score": 0.7617,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -166,7 +312,7 @@
       "story_id": "story_9c9a441f41d7",
       "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
       "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
-      "importance_score": 0.7607,
+      "importance_score": 0.7591,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-21",
@@ -179,7 +325,7 @@
       "story_id": "story_7a1cb3b134fc",
       "title": "摩根士丹利与Claude合作调查财务差异并帮助基金管理 / Morgan Stanley works with Claude to investigate financial differences and help fund administration",
       "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
-      "importance_score": 0.7607,
+      "importance_score": 0.7591,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-21",
@@ -194,7 +340,7 @@
       "story_id": "story_4b7461524c47",
       "title": "Seven security projects for defenders to start now",
       "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
-      "importance_score": 0.7607,
+      "importance_score": 0.7591,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-21",
@@ -209,7 +355,7 @@
       "story_id": "story_5a60c05ef67d",
       "title": "28 创意专业人士的生成式人工智能投资回报率统计 / 28 Generative AI ROI for Creative Professionals Statistics",
       "url": "https://lumalabs.ai/news/generative-ai-roi-creative-professionals-statistics",
-      "importance_score": 0.7602,
+      "importance_score": 0.7578,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -220,7 +366,7 @@
       "story_id": "story_1e54f2e53bbf",
       "title": "Luma 与基于节点的工具：面向非技术设计师的 Flora、Weave 和 ComfyUI / Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers",
       "url": "https://lumalabs.ai/news/luma-vs-node-based-tools",
-      "importance_score": 0.7598,
+      "importance_score": 0.7574,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -231,7 +377,7 @@
       "story_id": "story_05bc44b05b2f",
       "title": "Runway vs Pika：哪个 AI 视频生成器更好？ / Runway vs Pika: Which AI Video Generator Is Better?",
       "url": "https://lumalabs.ai/news/runway-vs-pika",
-      "importance_score": 0.7591,
+      "importance_score": 0.7568,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -242,7 +388,18 @@
       "story_id": "story_646736a46f34",
       "title": "Arcads 与 Creatify：哪种 AI UGC 广告工具更好？ / Arcads vs Creatify: Which AI UGC Ad Tool Is Better?",
       "url": "https://lumalabs.ai/news/arcads-vs-creatify",
-      "importance_score": 0.7588,
+      "importance_score": 0.7565,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_ddf18f8470cb",
+      "title": "Synthesia 与 Colossyan：哪个 AI 化身平台更好？ / Synthesia vs Colossyan: Which AI Avatar Platform Is Better?",
+      "url": "https://lumalabs.ai/news/synthesia-vs-colossyan",
+      "importance_score": 0.7554,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -253,7 +410,7 @@
       "story_id": "story_e6fdfe655666",
       "title": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
       "url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
-      "importance_score": 0.7582,
+      "importance_score": 0.7549,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -263,43 +420,10 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_ddf18f8470cb",
-      "title": "Synthesia 与 Colossyan：哪个 AI 化身平台更好？ / Synthesia vs Colossyan: Which AI Avatar Platform Is Better?",
-      "url": "https://lumalabs.ai/news/synthesia-vs-colossyan",
-      "importance_score": 0.7576,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d5afbe1dcd71",
-      "title": "Leonardo AI 与 Midjourney：哪种图像生成器更适合团队？ / Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
-      "url": "https://lumalabs.ai/news/leonardo-ai-vs-midjourney",
-      "importance_score": 0.7569,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_5772c5a67ecc",
-      "title": "HeyGen 与 D-ID：AI 头像视频工具比较 / HeyGen vs D-ID: AI Avatar Video Tools Compared",
-      "url": "https://lumalabs.ai/news/heygen-vs-d-id",
-      "importance_score": 0.7565,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_d7fd1369124f",
       "title": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "importance_score": 0.7564,
+      "importance_score": 0.7548,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -310,10 +434,32 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_d5afbe1dcd71",
+      "title": "Leonardo AI 与 Midjourney：哪种图像生成器更适合团队？ / Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?",
+      "url": "https://lumalabs.ai/news/leonardo-ai-vs-midjourney",
+      "importance_score": 0.7546,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_5772c5a67ecc",
+      "title": "HeyGen 与 D-ID：AI 头像视频工具比较 / HeyGen vs D-ID: AI Avatar Video Tools Compared",
+      "url": "https://lumalabs.ai/news/heygen-vs-d-id",
+      "importance_score": 0.7542,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_3d90968c8468",
       "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
       "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "importance_score": 0.7561,
+      "importance_score": 0.7541,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -326,23 +472,10 @@
       ]
     },
     {
-      "story_id": "story_6c3047bfb3d8",
-      "title": "OpenAI 称内部 AI 模型提出 Birch and Swinnerton-Dyer 猜想证明 / OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_f695a49d8136",
       "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "importance_score": 0.7547,
+      "importance_score": 0.7533,
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-21",
@@ -352,10 +485,23 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_6c3047bfb3d8",
+      "title": "OpenAI 称内部 AI 模型提出 Birch and Swinnerton-Dyer 猜想证明 / OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
+      "importance_score": 0.7518,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_6fb8589b548e",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "importance_score": 0.7517,
+      "importance_score": 0.7501,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -368,21 +514,8 @@
       "story_id": "story_421112a64e6c",
       "title": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程 / How we built Intelligent UI in ChatGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "importance_score": 0.7515,
+      "importance_score": 0.7497,
       "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_58cc874fbc3f",
-      "title": "OpenAI 声称解决千禧年大奖难题之一的 Birch and Swinnerton-Dyer 猜想 / OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "importance_score": 0.751,
-      "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-21",
       "company_topics": [
@@ -394,7 +527,7 @@
       "story_id": "story_185e99471056",
       "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
       "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-      "importance_score": 0.7494,
+      "importance_score": 0.7475,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -406,10 +539,23 @@
       ]
     },
     {
+      "story_id": "story_58cc874fbc3f",
+      "title": "OpenAI 声称解决千禧年大奖难题之一的 Birch and Swinnerton-Dyer 猜想 / OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "importance_score": 0.7473,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_4cc76ab9d528",
       "title": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来 / Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
       "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
-      "importance_score": 0.749,
+      "importance_score": 0.7469,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -424,7 +570,7 @@
       "story_id": "story_d02eeb275abe",
       "title": "如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM / Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "importance_score": 0.7476,
+      "importance_score": 0.7461,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-21",
@@ -432,146 +578,6 @@
         "huggingface"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_d6e090885571",
-      "title": "OpenAI 发布研究：测量人类对智能体主导 AI 研究的监督能力 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "importance_score": 0.7472,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_598f8b76afbf",
-      "title": "最佳 Pollo AI 替代方案：模型聚合器比较 / Best Pollo AI Alternatives: Model Aggregators Compared",
-      "url": "https://lumalabs.ai/news/pollo-ai-alternatives",
-      "importance_score": 0.7461,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_e70dc2b4a077",
-      "title": "最佳动态创意优化 (DCO) 平台 / Best Dynamic Creative Optimization (DCO) Platforms",
-      "url": "https://lumalabs.ai/news/dynamic-creative-optimization-platforms",
-      "importance_score": 0.7452,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_5c716092d49a",
-      "title": "Anthropic 限制 AI 研究后，英伟达官号发文质疑",
-      "url": "https://www.ithome.com/1/044/836.htm",
-      "importance_score": 0.7451,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "anthropic",
-        "nvidia"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_edbbcaa3919d",
-      "title": "Agents Are Going Async",
-      "url": "https://www.langchain.com/blog/agents-are-going-async",
-      "importance_score": 0.7446,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_b8e817e4b963",
-      "title": "为什么托管代理是代理建设的下一个重大事件 / Why managed agents are the next big thing in agent building",
-      "url": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building",
-      "importance_score": 0.7446,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_d439afce7407",
-      "title": "如何使用托管代理中的 Schedules SDK 构建主动、始终在线的代理 / How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents",
-      "url": "https://www.langchain.com/blog/proactive-agents",
-      "importance_score": 0.7445,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_4ff814a9f8cb",
-      "title": "我们如何优化深度代理的浏览器使用 / How We Optimized Browser Use for Deep Agents",
-      "url": "https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents",
-      "importance_score": 0.7445,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_27bfdc9e7fbb",
-      "title": "我们在中断时运送的所有物品 / Everything we shipped at Interrupt",
-      "url": "https://www.langchain.com/blog/interrupt-2026-overview",
-      "importance_score": 0.7445,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_a1b99cc82da7",
-      "title": "适用于广告的最佳人工智能视频调整器：将一个视频适合每个展示位置 / Best AI Video Resizers for Ads: Fit One Video to Every Placement",
-      "url": "https://lumalabs.ai/news/ai-video-resizers-ads",
-      "importance_score": 0.7444,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_70d2b38a2ece",
-      "title": "最佳免费人工智能视频编辑器：无需付费即可编辑素材的工具 / Best Free AI Video Editors: Tools That Edit Footage Without a Paywall",
-      "url": "https://lumalabs.ai/news/free-ai-video-editors",
-      "importance_score": 0.7442,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": [
-        "monetization"
-      ]
     }
   ]
 }
