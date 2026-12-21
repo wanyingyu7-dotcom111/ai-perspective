@@ -24,7 +24,7 @@ def test_partial_retains_items(fn,monkeypatch):
     fail = requests.Response()
     fail.status_code = 522
     session = Mock()
-    session.get.side_effect=[first,fail,fail]
+    session.get.side_effect=[first,fail,fail] + [requests.Timeout()] * 4
     assert len(fn(session,NOW)) == 1
     assert fn.last_coverage['error']=='aihot_http_522'
     assert fn.last_coverage['pages']==1
@@ -125,3 +125,44 @@ def test_breakfast_sitemap_crosscheck():
     with pytest.raises(ValueError, match='no_matches'):
         news.fetch_ai_breakfast(client, NOW)
     assert news.fetch_ai_breakfast.last_coverage['pending_urls'] == [link]
+
+
+def test_aihot_official_lists_on_outage(monkeypatch):
+    monkeypatch.setattr(news.time, 'sleep', lambda _: None)
+    def get(url, **kwargs):
+        if url == news.AIHOT_ITEMS_API_URL:
+            r = requests.Response()
+            r.status_code = 522
+            return r
+        if url.endswith('.xml'):
+            data = '<rss><channel>'
+            for uid in (['123', 'wechat'] if url.endswith('feed.xml') else ['123', '456', 'old']):
+                link = 'https://mp.weixin.qq.com/s/abc' if uid == 'wechat' else 'https://x.com/cursor_ai/status/' + uid
+                year = 2024 if uid == 'old' else 2026
+                data += f"""<item><guid>{uid}</guid><title>Cursor AI Agent release</title>
+                    <link>https://aihot.news/items/{uid}</link>
+                    <description><![CDATA[<p>New features</p><a href="{link}">阅读原文</a>]]></description>
+                    <pubDate>Sun, 20 Dec {year} 08:30:00 GMT</pubDate>
+                    <author>noreply@aihot.news (Cursor)</author></item>"""
+            data += '</channel></rss>'
+        else:
+            data = '<article data-item-id="123"><span title="AI 评分 86/100"></span></article>'
+        return Mock(status_code=200, content=data.encode())
+    session = Mock()
+    session.get.side_effect = get
+    selected = news.fetch_aihot(session, NOW)
+    assert len(selected) == 1 and selected[0].meta['aihot_score'] == 86
+    assert selected[0].published_at.hour == 8
+    focus = news.fetch_aihot_focus(session, NOW)
+    assert {r.url.rsplit('/', 1)[-1] for r in focus} == {'123', '456'}
+    assert news.fetch_aihot_focus.last_coverage['web']['unique'] == 3
+    assert news.fetch_aihot.last_coverage['error'] == 'aihot_http_522'
+    assert [c.args[0] for c in session.get.call_args_list if c.args[0] != news.AIHOT_ITEMS_API_URL] == [
+        'https://aihot.news/', 'https://aihot.news/feed.xml',
+        'https://aihot.news/all', 'https://aihot.news/feed/all.xml']
+    first = Mock()
+    first.json.return_value = dict(schemaVersion=1, page=dict(hasMore=True, nextCursor='b'),
+        items=[dict(title='API original', score=96, links={'original': selected[0].url})])
+    session.get.side_effect = [first, get(news.AIHOT_ITEMS_API_URL), get(news.AIHOT_ITEMS_API_URL)]
+    assert [r.title for r in news.fetch_aihot(session, NOW)] == ['API original']
+    assert news.fetch_aihot.last_coverage['web_added'] == 0
