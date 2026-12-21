@@ -81,3 +81,19 @@ def test_wechat_prefers_publisher_id_over_surrounding_text():
     assert wx.parse_article(source,'DeepSeek',url,NOW)['account_name']=='DeepSeek'
     with pytest.raises(ValueError, match='account_mismatch'):
         wx.parse_article(source,'作者 DeepSeek',url,NOW)
+
+@pytest.mark.parametrize("field", ["var biz = 'Mzk0NzY4MjM5MA=='", "window.biz = '' || 'Mzk0NzY4MjM5MA=='", "", "var biz = 'AAAA'", "var other = {biz:'Mzk0NzY4MjM5MA=='}"])
+def test_verified_publisher_name(monkeypatch, field):
+    candidate = dict(company_id='hunyuan', account_name='腾讯元宝',
+                     url='https://mp.weixin.qq.com/s/NUA19rDvJw41XYD6H4m9Fg')
+    page = '<span id="js_name">元宝</span><h1 id="activity-name">测试</h1><script>\n' + field + ';</script>'
+    monkeypatch.setattr(wx, 'read_page', lambda url: page)
+    if field.startswith(('var biz', 'window.biz')) and 'AAAA' not in field:
+        row = wx.verify_candidate(candidate, NOW)
+        assert (row['account_name'], row['published_as']) == ('腾讯元宝', '元宝')
+        assert row['account_id'] == 'Mzk0NzY4MjM5MA=='
+    else:
+        with pytest.raises(ValueError, match='account_id_mismatch'):
+            wx.verify_candidate(candidate, NOW)
+    with pytest.raises(ValueError, match='account_mismatch'):
+        wx.verify_candidate(dict(candidate, company_id='ant', account_name='蚂蚁百灵'), NOW)
