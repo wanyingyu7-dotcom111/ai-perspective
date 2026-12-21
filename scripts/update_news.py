@@ -3356,6 +3356,41 @@ def parse_aihot_api_items(payload: dict[str, Any], now: datetime | None = None, 
     return out
 
 
+def _aihot_backup(session, now, coverage, exc, selected):
+    try:
+        from scripts.wechat_cloud import aihot_web, AIHOT_STOP
+    except ModuleNotFoundError:
+        from wechat_cloud import aihot_web, AIHOT_STOP
+    coverage.update(error=str(exc), truncated=True)
+    if str(exc) in AIHOT_STOP:
+        return []
+    cache = vars(session).get("_radar_web_fallback")
+    if not cache or cache[0] != now:
+        web, stats = aihot_web(session.get, now)
+        session._radar_web_fallback = (now, web, stats)
+        if stats.get("stop"):
+            session._radar_hot_until = time.monotonic() + 3600
+    else:
+        _, web, stats = cache
+    coverage["web"] = stats
+    result = []
+    for row in web:
+        if selected and not row["selected"]:
+            continue
+        if host_of_url(row["links"]["original"]) == "mp.weixin.qq.com":
+            continue  # Only the separate WeChat verifier may ingest these.
+        if selected and row["score"] is not None and row["score"] < AIHOT_MIN_SCORE:
+            continue
+        # RSS has no numeric score. Use the selected feed's explicit membership.
+        for item in parse_aihot_api_items({"items": [dict(row, score=row["score"] or 0)]}, now, min_score=0):
+            if row["score"] is None:
+                item.meta.pop("aihot_score", None)
+            item.meta.pop("api_url", None)
+            item.meta["feed_url"] = row["web_feed"]
+            result.append(item)
+    return result
+
+
 def _aihot_page(session, params):
     if isinstance(session, requests.Session) and time.monotonic() < getattr(session, "_radar_hot_until", 0.0):
         raise ValueError("aihot_cooldown")
@@ -3391,9 +3426,18 @@ def fetch_aihot(session: requests.Session, now: datetime) -> list[RawItem]:
         try:
             payload = _aihot_page(session, params)
         except (ValueError, requests.RequestException) as exc:
-            if not fetch_aihot.last_coverage["pages"]:
+            coverage = fetch_aihot.last_coverage
+            backup = _aihot_backup(session, now, coverage, exc, True)
+            seen = {normalize_url(item.url) for item in out}
+            start = len(out)
+            for item in backup:
+                key = normalize_url(item.url)
+                if key not in seen:
+                    seen.add(key)
+                    out.append(item)
+            coverage["web_added"] = len(out) - start
+            if not out and not coverage["pages"]:
                 raise
-            fetch_aihot.last_coverage.update(error=str(exc), truncated=True)
             break
         fetch_aihot.last_coverage["pages"] += 1
         fetch_aihot.last_coverage["truncated"] = bool(payload["page"].get("hasMore"))
@@ -3423,11 +3467,13 @@ def fetch_aihot_focus(session: requests.Session, now: datetime) -> list[RawItem]
         try:
             payload = _aihot_page(session, params)
         except (ValueError, requests.RequestException) as exc:
-            if not page_index:
+            batch = _aihot_backup(session, now, fetch_aihot_focus.last_coverage, exc, False)
+            if not batch and not page_index:
                 raise
-            fetch_aihot_focus.last_coverage.update(error=str(exc), truncated=True)
-            break
-        for item in parse_aihot_api_items(payload, now, min_score=0):
+            payload = None
+        else:
+            batch = parse_aihot_api_items(payload, now, min_score=0)
+        for item in batch:
             # Shared WeChat hosts require the separate original-account verifier.
             if host_of_url(item.url) == "mp.weixin.qq.com" or not item.published_at or item.published_at > now:
                 continue
@@ -3443,6 +3489,8 @@ def fetch_aihot_focus(session: requests.Session, now: datetime) -> list[RawItem]
             if focus == "general" and all(match.get("identity_kind") in {"personal_account", "team_member_personal_account"} for match in matches):
                 continue
             focused.append((item, matches[0]["id"], focus))
+        if payload is None:
+            break
         page = payload["page"]
         fetch_aihot_focus.last_coverage.update(pages=page_index + 1, truncated=bool(page.get("hasMore")))
         cursor = str(page.get("nextCursor") or "")
@@ -3461,6 +3509,10 @@ def fetch_aihot_focus(session: requests.Session, now: datetime) -> list[RawItem]
         counts[source_id] = counts.get(source_id, 0) + 1
         technical[source_id] = technical.get(source_id, 0) + int(focus == "technical")
         out.append(item)
+    if "web" in fetch_aihot_focus.last_coverage:
+        fetch_aihot_focus.last_coverage["web_added"] = sum("feed_url" in r.meta for r in out)
+        if not out and not fetch_aihot_focus.last_coverage["pages"]:
+            raise ValueError(fetch_aihot_focus.last_coverage["error"])
     return out
 
 
@@ -3671,6 +3723,12 @@ def collect_all(session: requests.Session, now: datetime, archive=None) -> tuple
         count = 0
         try:
             items = fn(session, now, archive) if fn is fetch_ai_breakfast and archive is not None else fn(session, now)
+            if site_id == "aihot_focus" and ("web" in getattr(fn, "last_coverage", {})
+                                              or "web" in getattr(fetch_aihot, "last_coverage", {})):
+                existing = {normalize_url(r.url) for r in raw_items if r.site_id == "aihot"}
+                items = [r for r in items if normalize_url(r.url) not in existing]
+                if "web" in getattr(fn, "last_coverage", {}):
+                    fn.last_coverage["web_added"] = sum("feed_url" in r.meta for r in items)
             count = len(items)
             raw_items.extend(items)
         except Exception as exc:
