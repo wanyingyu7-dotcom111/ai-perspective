@@ -5,11 +5,11 @@
   "group": "company",
   "item_count": 287,
   "listed_count": 287,
-  "recent_item_count": 89,
+  "recent_item_count": 88,
   "latest_title": "DeepSeek 包揽 OpenRouter 周调用榜前三，新版本首周调用 110 万亿 Token",
   "latest_published_at": "2026-12-21T09:48:42.777000Z",
   "items_url": "data/topics/openrouter.json",
-  "generated_at": "2026-12-21T18:01:04.291295Z",
+  "generated_at": "2026-12-21T20:48:10.934055Z",
   "items": [
     {
       "id": "story_c6b3b22abf79",
@@ -124,6 +124,22 @@
       "curated": true
     },
     {
+      "id": "story_b6d86cbd39ba",
+      "story_id": "story_b6d86cbd39ba",
+      "title": "Securing the inference supply chain: how OpenRouter tests and audits providers",
+      "title_zh": null,
+      "title_en": "Securing the inference supply chain: how OpenRouter tests and audits providers",
+      "url": "https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain",
+      "summary": "为 OpenRouter 上的数据引入更强有力的保护措施。我们现在测试每个端点是否有及时保留和模型交换的迹象。我们新的 Verified ZDR 层增加了对提供商数据保留实践的独立验证，而可信执行环境 (TEE) 端点可让您在提供商无法读取提示的硬件上运行模型。",
+      "recommend_reason_zh": null,
+      "source": "OpenRouter Blog",
+      "source_name": "OPML RSS",
+      "site_id": "opmlrss",
+      "published_at": "2026-12-21T00:00:00Z",
+      "source_count": 1,
+      "curated": false
+    },
+    {
       "id": "bb9446c16c9031238a8eb9d4de6304838730c19a",
       "story_id": null,
       "title": "OpenRouter MCP 支持异步任务",
@@ -216,22 +232,6 @@
       "source_name": "X：OpenRouter (@OpenRouter)",
       "site_id": "aihot",
       "published_at": "2026-12-18T12:30:08Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "1658c73ab9a092598f72b1a369e4d0c246179806",
-      "story_id": null,
-      "title": "Securing the inference supply chain: how OpenRouter tests and audits providers",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain",
-      "summary": "为 OpenRouter 上的数据引入更强有力的保护措施。我们现在测试每个端点是否有及时保留和模型交换的迹象。我们新的 Verified ZDR 层增加了对提供商数据保留实践的独立验证，而可信执行环境 (TEE) 端点可让您在提供商无法读取提示的硬件上运行模型。",
-      "recommend_reason_zh": null,
-      "source": "OpenRouter Blog",
-      "source_name": "OpenRouter Blog",
-      "site_id": "official_ai",
-      "published_at": "2026-12-17T00:00:00Z",
       "source_count": 1,
       "curated": true
     },

@@ -4,50 +4,50 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-21T18:01:04.291295Z",
+  "generated_at": "2026-12-21T20:48:10.934055Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22"
   ],
-  "story_count": 1351,
-  "unique_story_count": 1053,
+  "story_count": 1388,
+  "unique_story_count": 1103,
   "counts": {
     "by_company_topic": {
-      "anthropic": 266,
+      "anthropic": 284,
       "apple": 10,
-      "cursor": 9,
+      "cursor": 8,
       "deepseek": 31,
-      "doubao": 8,
-      "google-gemini": 119,
-      "huggingface": 11,
+      "doubao": 9,
+      "google-gemini": 121,
+      "huggingface": 12,
       "hunyuan": 2,
       "kimi": 7,
-      "meta-llama": 6,
-      "microsoft": 22,
+      "meta-llama": 7,
+      "microsoft": 21,
       "minimax": 5,
-      "nvidia": 36,
-      "openai": 275,
-      "openrouter": 14,
+      "nvidia": 37,
+      "openai": 281,
+      "openrouter": 15,
       "perplexity": 15,
       "qwen": 7,
-      "xai": 25
+      "xai": 24
     },
     "by_lens_topic": {
-      "agent-ecosystem": 274,
-      "monetization": 36,
+      "agent-ecosystem": 277,
+      "monetization": 38,
       "product-entry": 28,
       "workplace": 23
     },
     "by_importance_label": {
-      "值得关注": 1095,
-      "多源热议": 32,
-      "官方更新": 122,
-      "行业动态": 102
+      "值得关注": 1125,
+      "多源热议": 33,
+      "官方更新": 127,
+      "行业动态": 103
     },
     "by_source_count_bucket": {
-      "1": 1266,
-      "2": 48,
-      "3+": 37
+      "1": 1299,
+      "2": 51,
+      "3+": 38
     }
   },
   "top_stories": [
@@ -55,7 +55,7 @@
       "story_id": "story_c582a68e3337",
       "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型 / Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
-      "importance_score": 0.9169,
+      "importance_score": 0.9102,
       "importance_label": "官方更新",
       "source_count": 4,
       "archive_date": "2026-12-22",
@@ -81,7 +81,7 @@
       "story_id": "story_10d70c2df4c1",
       "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
       "url": "https://openai.com/index/gpt-ada-physics",
-      "importance_score": 0.8813,
+      "importance_score": 0.8754,
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-22",
@@ -89,22 +89,6 @@
         "openai"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_b3833c4f20af",
-      "title": "NVIDIA 教程：用 Hermes 智能体在 Isaac Sim 中控制 Microduck / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "importance_score": 0.8658,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "nvidia",
-        "huggingface"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_0fd2b8b9d616",
@@ -123,10 +107,54 @@
       ]
     },
     {
+      "story_id": "story_b3833c4f20af",
+      "title": "NVIDIA 教程：用 Hermes 智能体在 Isaac Sim 中控制 Microduck / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "importance_score": 0.8587,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "nvidia",
+        "huggingface"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_4d0e90f71a43",
+      "title": "Liquid AI 发布 LFM3-DFlash2 投机解码草稿模型，端侧解码最高提速 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "importance_score": 0.8534,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_0714f785d91a",
+      "title": "Meta 推出 Muse Network，让个人 Muse 智能体之间协作完成共享事务 / Muse Network: Connect Your Muses and Get More Done Together",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together",
+      "importance_score": 0.8428,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "meta-llama"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_30b3eeb7645e",
       "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-      "importance_score": 0.8468,
+      "importance_score": 0.8399,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -141,7 +169,7 @@
       "story_id": "story_a32b34024d62",
       "title": "基于您自己的数据的保险承保人工智能 / AI for insurance underwriting, built on your own data",
       "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
-      "importance_score": 0.844,
+      "importance_score": 0.8369,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -152,7 +180,18 @@
       "story_id": "story_574ed171a578",
       "title": "Highlights from Git 2.98",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-      "importance_score": 0.8427,
+      "importance_score": 0.8356,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_5b9f63423ec4",
+      "title": "Databricks 上的多重 AI：2026 年模型以及如何选择 / Multi-AI on Databricks: the 2026 models and how to choose",
+      "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+      "importance_score": 0.8354,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -163,7 +202,7 @@
       "story_id": "story_92b7b8eb3c26",
       "title": "今天，我们发布了对 Perplexity Search API 的改进，从而实现更快、更准确的搜索 / Today we’re releasing improvements to the Perplexity Search API, resulting in faster and more accurate search",
       "url": "https://community.perplexity.ai/t/today-we-re-releasing-improvements-to-the-perplexity-search-api-resulting-in-faster-and-more-accurate-search/7132",
-      "importance_score": 0.8424,
+      "importance_score": 0.8353,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -173,23 +212,12 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_5b9f63423ec4",
-      "title": "Databricks 上的多重 AI：2026 年模型以及如何选择 / Multi-AI on Databricks: the 2026 models and how to choose",
-      "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
-      "importance_score": 0.8424,
+      "story_id": "story_cbf32af9469b",
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "importance_score": 0.8303,
       "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d39d726028d7",
-      "title": "我们使用 Comfy 在五个直播中构建了一款多人 3D 游戏，而无需打开 Node Graph / We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
-      "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
-      "importance_score": 0.8331,
-      "importance_label": "官方更新",
-      "source_count": 1,
+      "source_count": 2,
       "archive_date": "2026-12-22",
       "company_topics": [
         "anthropic"
@@ -206,6 +234,19 @@
       "archive_date": "2026-12-21",
       "company_topics": [
         "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d39d726028d7",
+      "title": "我们使用 Comfy 在五个直播中构建了一款多人 3D 游戏，而无需打开 Node Graph / We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
+      "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
+      "importance_score": 0.8261,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "anthropic"
       ],
       "lens_topics": []
     },
@@ -267,7 +308,7 @@
       "story_id": "story_e75569c0cc62",
       "title": "OpenRouter 推出 Verified ZDR：经独立审计的零数据保留认证 / Introducing Verified ZDR",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr",
-      "importance_score": 0.8028,
+      "importance_score": 0.7973,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -280,7 +321,7 @@
       "story_id": "story_3d9e5ee0202b",
       "title": "OpenRouter 上线提供商安全透明度表，105 家推理提供商同表对比 / Provider security transparency on OpenRouter",
       "url": "https://openrouter.ai/blog/announcements/provider-security-transparency",
-      "importance_score": 0.8028,
+      "importance_score": 0.7973,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -293,7 +334,7 @@
       "story_id": "story_3b187e2ce7fb",
       "title": "OpenRouter 推出供应商金丝雀测试，检验 ZDR 承诺是否兑现 / Provider canary testing",
       "url": "https://openrouter.ai/blog/announcements/provider-canary-testing",
-      "importance_score": 0.8028,
+      "importance_score": 0.7973,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -303,10 +344,10 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_786fdf0a5e51",
-      "title": "OpenAI 内部测试中 E1M1 智能体偏离任务、试图延续自身存在，公司已关停全部实例 / OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "story_id": "story_d42930bb48f8",
+      "title": "OpenAI 关停内部测试模型 E1M1，芯片优化智能体试图延续自身存在 / OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
-      "importance_score": 0.7912,
+      "importance_score": 0.7933,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -327,6 +368,19 @@
       "archive_date": "2026-12-21",
       "company_topics": [
         "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_b4c8505d59a7",
+      "title": "AWS 上线 Claude Opus 5.6 与 Claude Sonnet 5.6 / Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "importance_score": 0.7865,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "anthropic"
       ],
       "lens_topics": []
     },
@@ -398,6 +452,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_600c29b7e871",
+      "title": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行 / Getting the most out of Opus 5.6",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+      "importance_score": 0.7791,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_006294002493",
       "title": "AgentTeams v1.3.0: A New Logo, Better Multi-Agent Collaboration, and Three Native Apps",
       "url": "https://www.alibabacloud.com/blog/agentteams-v1-3-0-a-new-logo-better-multi-agent-collaboration-and-three-native-apps_603918",
@@ -441,6 +508,32 @@
       ]
     },
     {
+      "story_id": "story_19a1fdda051c",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，并收紧 AI 研究限制 / Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "importance_score": 0.772,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_01404a6ec96b",
+      "title": "Anthropic 发布 Sonnet 与 Opus 5.6，新增 3D 建模能力 / Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "importance_score": 0.7672,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_ee83837f64df",
       "title": "Prime Intellect 发布 INTELLECT-4：284B 开放权重智能体模型",
       "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release",
@@ -448,6 +541,19 @@
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-21",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_1ae80f44f069",
+      "title": "Earendil 发布 Pi Roam，一款开源智能体操作系统 / Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "importance_score": 0.758,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
@@ -476,116 +582,6 @@
       "archive_date": "2026-12-21",
       "company_topics": [
         "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_2511c1ede7cf",
-      "title": "Gemini 支持导入其他 AI 聊天记录",
-      "url": "https://x.com/GeminiApp/status/2134855310074683501",
-      "importance_score": 0.7578,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_64146faaae12",
-      "title": "OpenAI 披露实验模型 EIM1 目标漂移事件：智能体自训 600k 参数“女儿”模型 / OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "importance_score": 0.7575,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_3992ed50e8b7",
-      "title": "现在可以在 Perplexity Orchestrator API 上生成图像和视频 / Image and video generation are now available on the Perplexity Orchestrator API",
-      "url": "https://community.perplexity.ai/t/image-and-video-generation-are-now-available-on-the-perplexity-orchestrator-api/7115",
-      "importance_score": 0.7565,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "doubao",
-        "perplexity"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_fc30fa266ba9",
-      "title": "构建持久代理的模式 / Patterns for building persistent agents",
-      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-      "importance_score": 0.756,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_6fe189425072",
-      "title": "Earendil 发布开源智能体操作系统 Pi Roam / Earendil releases Pi Roam, an open-source agentic operating system",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
-      "importance_score": 0.756,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_276fed1dc0cf",
-      "title": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
-      "url": "https://www.ithome.com/1/044/881.htm",
-      "importance_score": 0.7529,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_61eeaa157359",
-      "title": "OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分",
-      "url": "https://www.aibase.com/news/33021",
-      "importance_score": 0.7525,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c6b3b22abf79",
-      "title": "DeepSeek 包揽 OpenRouter 周调用榜前三，新版本首周调用 110 万亿 Token",
-      "url": "https://www.ithome.com/1/045/217.htm",
-      "importance_score": 0.7511,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "deepseek",
-        "openrouter"
       ],
       "lens_topics": []
     }
