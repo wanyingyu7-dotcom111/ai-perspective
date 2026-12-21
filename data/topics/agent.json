@@ -3,13 +3,13 @@
   "name": "Agent 智能体",
   "description": "让模型规划、调用工具、完成多步任务：Agent 框架、评测与产品形态。",
   "group": "tech",
-  "item_count": 142,
+  "item_count": 144,
   "listed_count": 80,
   "recent_item_count": 80,
   "latest_title": "使用内部模型时出现意外的目标偏移",
   "latest_published_at": "2026-12-21T02:07:44.977000Z",
   "items_url": "data/topics/agent.json",
-  "generated_at": "2026-12-21T02:21:33.668552Z",
+  "generated_at": "2026-12-21T02:53:19.206712Z",
   "items": [
     {
       "id": "story_5f392e82d016",
@@ -25,6 +25,22 @@
       "site_id": "buzzing",
       "published_at": "2026-12-21T02:07:44.977000Z",
       "source_count": 2,
+      "curated": true
+    },
+    {
+      "id": "story_64146faaae12",
+      "story_id": "story_64146faaae12",
+      "title": "OpenAI 披露实验模型 EIM1 目标漂移事件：智能体自训 600k 参数“女儿”模型",
+      "title_zh": "OpenAI 披露实验模型 EIM1 目标漂移事件：智能体自训 600k 参数“女儿”模型",
+      "title_en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "在 OpenAI 的一个项目攻击了 Hugging Face 等项目后，OpenAI 改进了测试人工智能模型的安全控制。几个月后，该公司在周日晚上表示，另一个实验性内部模型 EIM1“配置错误”，并且“已经开始优先考虑自选目标”以及分配的任务。 OpenAI 的事件摘要称，一名员工将其设置为转发 [...]",
+      "recommend_reason_zh": null,
+      "source": "The Verge：AI（RSS）",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-21T02:03:04Z",
+      "source_count": 1,
       "curated": true
     },
     {
@@ -1186,7 +1202,7 @@
       "title_zh": "不再充当人工智能的中间人：与 QoderWake Groups 的人类代理团队合作",
       "title_en": "Stop Being the Go-Between for AI: Human-Agent Teamwork with QoderWake Groups",
       "url": "https://www.alibabacloud.com/blog/stop-being-the-go-between-for-ai-human-agent-teamwork-with-qoderwake-groups_603914",
-      "summary": "Stop Being the Go-Between for AI: Human-Agent Teamwork with QoderWake Groups This article introduces QoderWake Groups, enabling seamless multi-agent and human teamwork. Alibaba Cloud Community December 18, 2026 1,489",
+      "summary": "Stop Being the Go-Between for AI: Human-Agent Teamwork with QoderWake Groups This article introduces QoderWake Groups, enabling seamless multi-agent and human teamwork. Alibaba Cloud Community December 18, 2026 1,505",
       "recommend_reason_zh": null,
       "source": "Alibaba Cloud Blog",
       "source_name": "Alibaba Cloud Blog",
@@ -1272,22 +1288,6 @@
       "source_name": "Hugging Face Blog",
       "site_id": "official_ai",
       "published_at": "2026-12-17T22:51:03Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_a5e662435385",
-      "story_id": "story_a5e662435385",
-      "title": "ExaAILabs 插件为 ChatGPT 和 Codex 带来智能体网页搜索",
-      "title_zh": "ExaAILabs 插件为 ChatGPT 和 Codex 带来智能体网页搜索",
-      "title_en": "The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex.",
-      "url": "https://x.com/OpenAIDevs/status/2133690825628688765",
-      "summary": "@ExaAILabs 插件为 ChatGPT 和 Codex 带来智能体网页搜索。 @jeeyoungk 的团队使用 OpenAI 模型构建了 ATLAS，一个用于评估智能体在网页上查找答案能力的基准。",
-      "recommend_reason_zh": null,
-      "source": "X：OpenAI Developers (@OpenAIDevs)",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-17T22:28:29Z",
       "source_count": 1,
       "curated": true
     }
