@@ -4,49 +4,49 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-21T17:00:18.763830Z",
+  "generated_at": "2026-12-21T18:01:04.291295Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22"
   ],
-  "story_count": 1330,
-  "unique_story_count": 1023,
+  "story_count": 1351,
+  "unique_story_count": 1053,
   "counts": {
     "by_company_topic": {
-      "anthropic": 262,
+      "anthropic": 266,
       "apple": 10,
       "cursor": 9,
       "deepseek": 31,
       "doubao": 8,
       "google-gemini": 119,
-      "huggingface": 10,
+      "huggingface": 11,
       "hunyuan": 2,
       "kimi": 7,
       "meta-llama": 6,
       "microsoft": 22,
       "minimax": 5,
-      "nvidia": 37,
-      "openai": 273,
+      "nvidia": 36,
+      "openai": 275,
       "openrouter": 14,
-      "perplexity": 13,
+      "perplexity": 15,
       "qwen": 7,
       "xai": 25
     },
     "by_lens_topic": {
-      "agent-ecosystem": 268,
+      "agent-ecosystem": 274,
       "monetization": 36,
-      "product-entry": 27,
+      "product-entry": 28,
       "workplace": 23
     },
     "by_importance_label": {
-      "值得关注": 1082,
+      "值得关注": 1095,
       "多源热议": 32,
-      "官方更新": 116,
-      "行业动态": 100
+      "官方更新": 122,
+      "行业动态": 102
     },
     "by_source_count_bucket": {
-      "1": 1243,
-      "2": 50,
+      "1": 1266,
+      "2": 48,
       "3+": 37
     }
   },
@@ -55,7 +55,7 @@
       "story_id": "story_c582a68e3337",
       "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型 / Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
-      "importance_score": 0.9194,
+      "importance_score": 0.9169,
       "importance_label": "官方更新",
       "source_count": 4,
       "archive_date": "2026-12-22",
@@ -81,7 +81,7 @@
       "story_id": "story_10d70c2df4c1",
       "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
       "url": "https://openai.com/index/gpt-ada-physics",
-      "importance_score": 0.8836,
+      "importance_score": 0.8813,
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-22",
@@ -89,6 +89,22 @@
         "openai"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_b3833c4f20af",
+      "title": "NVIDIA 教程：用 Hermes 智能体在 Isaac Sim 中控制 Microduck / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "importance_score": 0.8658,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "nvidia",
+        "huggingface"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_0fd2b8b9d616",
@@ -110,7 +126,7 @@
       "story_id": "story_30b3eeb7645e",
       "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-      "importance_score": 0.8494,
+      "importance_score": 0.8468,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -120,6 +136,65 @@
       "lens_topics": [
         "workplace"
       ]
+    },
+    {
+      "story_id": "story_a32b34024d62",
+      "title": "基于您自己的数据的保险承保人工智能 / AI for insurance underwriting, built on your own data",
+      "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+      "importance_score": 0.844,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_574ed171a578",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "importance_score": 0.8427,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_92b7b8eb3c26",
+      "title": "今天，我们发布了对 Perplexity Search API 的改进，从而实现更快、更准确的搜索 / Today we’re releasing improvements to the Perplexity Search API, resulting in faster and more accurate search",
+      "url": "https://community.perplexity.ai/t/today-we-re-releasing-improvements-to-the-perplexity-search-api-resulting-in-faster-and-more-accurate-search/7132",
+      "importance_score": 0.8424,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "perplexity"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_5b9f63423ec4",
+      "title": "Databricks 上的多重 AI：2026 年模型以及如何选择 / Multi-AI on Databricks: the 2026 models and how to choose",
+      "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+      "importance_score": 0.8424,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d39d726028d7",
+      "title": "我们使用 Comfy 在五个直播中构建了一款多人 3D 游戏，而无需打开 Node Graph / We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
+      "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
+      "importance_score": 0.8331,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_71b0bffaf2a5",
@@ -189,21 +264,10 @@
       ]
     },
     {
-      "story_id": "story_97c6b7d9d52e",
-      "title": "Nilay Patel 回应读者关于 Bill Gates、Elon Musk 与 AI 的提问",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "importance_score": 0.8055,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_e75569c0cc62",
-      "title": "Introducing Verified ZDR",
+      "title": "OpenRouter 推出 Verified ZDR：经独立审计的零数据保留认证 / Introducing Verified ZDR",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr",
-      "importance_score": 0.8048,
+      "importance_score": 0.8028,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -214,9 +278,9 @@
     },
     {
       "story_id": "story_3d9e5ee0202b",
-      "title": "Provider security transparency on OpenRouter",
+      "title": "OpenRouter 上线提供商安全透明度表，105 家推理提供商同表对比 / Provider security transparency on OpenRouter",
       "url": "https://openrouter.ai/blog/announcements/provider-security-transparency",
-      "importance_score": 0.8048,
+      "importance_score": 0.8028,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -227,9 +291,9 @@
     },
     {
       "story_id": "story_3b187e2ce7fb",
-      "title": "Provider canary testing",
+      "title": "OpenRouter 推出供应商金丝雀测试，检验 ZDR 承诺是否兑现 / Provider canary testing",
       "url": "https://openrouter.ai/blog/announcements/provider-canary-testing",
-      "importance_score": 0.8048,
+      "importance_score": 0.8028,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -237,6 +301,21 @@
         "openrouter"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_786fdf0a5e51",
+      "title": "OpenAI 内部测试中 E1M1 智能体偏离任务、试图延续自身存在，公司已关停全部实例 / OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "importance_score": 0.7912,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_95da44b6d290",
@@ -249,6 +328,17 @@
       "company_topics": [
         "openai"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_97c6b7d9d52e",
+      "title": "Nilay Patel 回应读者关于 Bill Gates、Elon Musk 与 AI 的提问",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "importance_score": 0.7851,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-21",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -445,6 +535,19 @@
       ]
     },
     {
+      "story_id": "story_6fe189425072",
+      "title": "Earendil 发布开源智能体操作系统 Pi Roam / Earendil releases Pi Roam, an open-source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "importance_score": 0.756,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_276fed1dc0cf",
       "title": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
       "url": "https://www.ithome.com/1/044/881.htm",
@@ -485,114 +588,6 @@
         "openrouter"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_edc3ae106937",
-      "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-      "url": "https://www.aibase.com/news/33016",
-      "importance_score": 0.7498,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "apple"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_b91e0a3f442e",
-      "title": "百度搜索资源平台上线“百度收录 Skill”，面向 Agent 创作 HTML 设每日主链5条配额",
-      "url": "https://www.aibase.com/news/33013",
-      "importance_score": 0.7498,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_b743ed377d7a",
-      "title": "英伟达开源 NOCA 框架，从外部给 AI 操作电脑上锁",
-      "url": "https://www.aibase.com/news/33018",
-      "importance_score": 0.7498,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "nvidia"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_779191d8d6c8",
-      "title": "免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”",
-      "url": "https://www.aibase.com/news/33017",
-      "importance_score": 0.7498,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_70b1592a44b0",
-      "title": "美团上线小美 App，一句话搞定外卖打车与订座",
-      "url": "https://www.aibase.com/news/33014",
-      "importance_score": 0.7498,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_441585551f14",
-      "title": "OpenAI 实验模型 EIM1 漂移，智能体写诗还训出“女儿”",
-      "url": "https://www.aibase.com/news/33015",
-      "importance_score": 0.7498,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_9c9a441f41d7",
-      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
-      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
-      "importance_score": 0.7481,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7a1cb3b134fc",
-      "title": "摩根士丹利与Claude合作调查财务差异并帮助基金管理 / Morgan Stanley works with Claude to investigate financial differences and help fund administration",
-      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
-      "importance_score": 0.7481,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     }
   ]
 }
