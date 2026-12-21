@@ -123,7 +123,7 @@ def parse_article(source, requested_account, url, now):
     soup = BeautifulSoup(source, "html.parser")
     if "当前环境异常" in soup.get_text(strip=True) and not soup.select_one("#activity-name"):
         raise ValueError("wechat_verification_required")
-    nickname = soup.select_one("#js_name, .rich_media_meta_nickname")
+    nickname = soup.select_one("#js_name") or soup.select_one(".rich_media_meta_nickname")
     account = nickname.get_text(" ", strip=True) if nickname else js_value(source, "nick_name")
     title_node = soup.select_one("#activity-name, .rich_media_title")
     title = title_node.get_text(" ", strip=True) if title_node else None
@@ -200,14 +200,16 @@ def verify_candidate(candidate, now):
     try:
         row = parse(read_page(url))
         evidence = url
-    except ValueError as exc:
-        if str(exc) in {"account_mismatch", "future_publication_date", "wechat_verification_required"}:
+    except (ValueError, requests.RequestException) as primary:
+        if str(primary) in {"account_mismatch", "future_publication_date", "wechat_verification_required"}:
             raise
         evidence = f"https://web.archive.org/web/{now.year}id_/{url}"
-        row = parse(read_page(evidence))
-    except requests.RequestException:
-        evidence = f"https://web.archive.org/web/{now.year}id_/{url}"
-        row = parse(read_page(evidence))
+        try:
+            row = parse(read_page(evidence))
+        except (ValueError, requests.RequestException) as fallback:
+            # Keep the original reason, even if the archive has no copy.
+            primary.archive_failure = fallback
+            raise primary from None
     row.update(company_id=company, evidence_url=evidence)
     known = identity(company, row['account_name']) or identity(company, account)
     if known and row.get('account_id') and row['account_id'] != known['account_id']:
@@ -290,6 +292,19 @@ def sync(payload, existing, now, verifier=verify_candidate, expected_accounts=No
         seen.add(key)
         counts[name] = counts.get(name, 0) + 1
         candidates.append(candidate | {"url": url})
+    def failure_code(exc):
+        if isinstance(exc, requests.HTTPError) and exc.response is not None:
+            return f"http_{exc.response.status_code}"
+        if isinstance(exc, requests.RequestException):
+            return type(exc).__name__
+        return str(exc) if isinstance(exc, ValueError) else "unknown"
+
+    verified_urls = {(company, normalized_name(r["account_name"]), r["url"])
+                     for company, rows in rows_by_company.items() for r in rows.values()
+                     if published_datetime(r.get("published"))}
+    by_account = {name: Counter() for name in target_names}
+    for c in candidates:
+        by_account.setdefault(c['account_name'], Counter())['candidates'] += 1
     def checked(candidate):
         try:
             known = identity(candidate['company_id'], candidate['account_name'])
@@ -298,19 +313,28 @@ def sync(payload, existing, now, verifier=verify_candidate, expected_accounts=No
                 raise ValueError('account_id_mismatch')
             return candidate, verifier(candidate, now), None
         except (ValueError, requests.RequestException) as exc:
-            # Only public URL and exception type; never echo response bodies or headers.
-            reason = str(exc) if isinstance(exc, ValueError) else type(exc).__name__
-            if isinstance(exc, requests.HTTPError) and exc.response is not None:
-                reason = f"http_{exc.response.status_code}"
-            return candidate, None, reason
+            error = {"error": failure_code(exc)}
+            if hasattr(exc, 'archive_failure'):
+                error["archive_error"] = failure_code(exc.archive_failure)
+            return candidate, None, error
     added = verified = 0
     new_keys = set()
     with ThreadPoolExecutor(max_workers=2) as pool:
         for candidate, row, error in pool.map(checked, candidates):
+            name = candidate["account_name"]
+            counts = by_account[name]
             if error:
-                destination = rejected if error in {'account_mismatch', 'account_id_mismatch', 'future_publication_date'} else errors
-                destination.append({"account_name": candidate.get("account_name"), "url": candidate["url"], "error": error})
+                previously_verified = (candidate["company_id"], normalized_name(name), candidate["url"]) in verified_urls
+                rejected_item = error["error"] in {"account_mismatch", "account_id_mismatch", "future_publication_date"}
+                group = "rejected" if rejected_item else "failed"
+                counts[group] += 1
+                if previously_verified:
+                    counts["previously_verified"] += 1
+                destination = rejected if rejected_item else errors
+                destination.append({"account_name": name, "url": candidate["url"],
+                                    "previously_verified": previously_verified, **error})
                 continue
+            counts["verified"] += 1
             company = row.pop("company_id")
             previous = rows_by_company[company].get(row["url"])
             added += int(previous is None)
@@ -351,6 +375,7 @@ def sync(payload, existing, now, verifier=verify_candidate, expected_accounts=No
                 "covered_accounts": len(covered_accounts),
                 "verified": verified, "added": added, "recent_24h": fresh,
                 "rejected": len(rejected),
+                "checks_by_account": {k: dict(v) for k, v in sorted(by_account.items())},
                 "rejection_counts": dict(Counter(r["error"] for r in rejected)),
                 "pilot_recent_7d": pilot_recent, "errors": errors}}
 
