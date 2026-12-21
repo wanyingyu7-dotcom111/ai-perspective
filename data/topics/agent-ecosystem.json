@@ -3,13 +3,13 @@
   "name": "Agent 路线与生态",
   "description": "各家 Agent 的产品形态、开放生态与落地场景在怎么演进？",
   "group": "lens",
-  "item_count": 147,
+  "item_count": 149,
   "listed_count": 80,
   "recent_item_count": 80,
   "latest_title": "a16z 的 Martin Casado：AI 智能体还很“烂”，我在自建 Westworld",
   "latest_published_at": "2026-12-20T16:10:00Z",
   "items_url": "data/topics/agent-ecosystem.json",
-  "generated_at": "2026-12-20T22:06:34.210540Z",
+  "generated_at": "2026-12-20T23:58:57.311037Z",
   "items": [
     {
       "id": "story_f975ccbb911d",
@@ -216,6 +216,22 @@
       "source_name": "Curated Media",
       "site_id": "curated_media",
       "published_at": "2026-12-20T01:06:51Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
+      "id": "story_828a7e82c410",
+      "story_id": "story_828a7e82c410",
+      "title": "Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用",
+      "title_zh": "Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用",
+      "title_en": "From Patch to Exploit: Automated Exploit Generation for PHP2Shell",
+      "url": "https://rdi.berkeley.edu/blog/cyberbingym-php2shell",
+      "summary": "Berkeley RDI 以 PHP2Shell（2026 年 10 月披露的两个 PHP 关键漏洞之一 CVE-2026-109619）为案例，测试 AI 智能体能否仅凭剥除符号的漏洞版与已修补版二进制自动生成可用远程漏洞利用。",
+      "recommend_reason_zh": null,
+      "source": "Berkeley RDI：Blog（AI 安全与评测）",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-20T00:00:00Z",
       "source_count": 1,
       "curated": true
     },
@@ -1186,7 +1202,7 @@
       "title_zh": "不再充当人工智能的中间人：与 QoderWake Groups 的人类代理团队合作",
       "title_en": "Stop Being the Go-Between for AI: Human-Agent Teamwork with QoderWake Groups",
       "url": "https://www.alibabacloud.com/blog/stop-being-the-go-between-for-ai-human-agent-teamwork-with-qoderwake-groups_603914",
-      "summary": "Stop Being the Go-Between for AI: Human-Agent Teamwork with QoderWake Groups This article introduces QoderWake Groups, enabling seamless multi-agent and human teamwork. Alibaba Cloud Community December 18, 2026 1,374",
+      "summary": "Stop Being the Go-Between for AI: Human-Agent Teamwork with QoderWake Groups This article introduces QoderWake Groups, enabling seamless multi-agent and human teamwork. Alibaba Cloud Community December 18, 2026 1,410",
       "recommend_reason_zh": null,
       "source": "Alibaba Cloud Blog",
       "source_name": "Alibaba Cloud Blog",
@@ -1273,22 +1289,6 @@
       "site_id": "official_ai",
       "published_at": "2026-12-17T22:51:03Z",
       "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_0daf9c08d8c6",
-      "story_id": "story_0daf9c08d8c6",
-      "title": "显示 HN：我的 DeepSeek Harness 插件：看板、Handoff、Sidecar、YAML 工作流程",
-      "title_zh": "显示 HN：我的 DeepSeek Harness 插件：看板、Handoff、Sidecar、YAML 工作流程",
-      "title_en": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://lukstei.com/dsh-plugins",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "site_id": "zeli",
-      "published_at": "2026-12-17T22:30:17Z",
-      "source_count": 2,
       "curated": true
     }
   ]
