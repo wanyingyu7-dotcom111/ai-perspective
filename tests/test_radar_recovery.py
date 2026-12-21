@@ -49,3 +49,35 @@ def test_iris_empty_page():
 def test_wechat_challenge():
     with pytest.raises(ValueError, match='wechat_verification_required'):
         wx.parse_article('<div>当前环境异常，完成验证后即可继续访问</div>','腾讯元宝','',NOW)
+
+
+def test_wechat_original_and_archive_failures_stay_separate(monkeypatch):
+    from scripts.publish_wechat_snapshot import public_snapshot
+    url = 'https://mp.weixin.qq.com/s/public_short_id'
+    def fail(url):
+        response = requests.Response()
+        response.status_code = 404 if 'web.archive.org/' in url else 503
+        response.raise_for_status()
+    monkeypatch.setattr(wx, 'read_page', fail)
+    payload = {'searches':[{'account_name':'DeepSeek','ok':True}],
+               'candidates':[{'url':url,'company_id':'deepseek','account_name':'DeepSeek'}]}
+    old = {'schema':wx.SCHEMA, 'accounts':{'deepseek':[dict(
+        title='Test', url=url, evidence_url=url, published='2026-12-17', account_name='DeepSeek',
+        account_verified=True, verified_at='2026-12-19')]}}
+    result = wx.sync(payload, old, NOW, expected_accounts=['DeepSeek'])
+    result['last_run']['checks_by_account']['OTHER']={'PRIVATE':1}
+    safe = public_snapshot(result, NOW)
+    assert public_snapshot(safe,NOW) == safe
+    assert safe['last_run']['errors'] == [dict(error='http_503',archive_error='http_404',
+                                              account_name='DeepSeek',previously_verified=True)]
+    assert safe['last_run']['checks_by_account'] == {'DeepSeek':dict(candidates=1,failed=1,previously_verified=1)}
+    assert safe['last_run']['added'] == 0 and safe['last_run']['verified'] == 0
+    assert len(safe['accounts']['deepseek']) == 1
+
+
+def test_wechat_prefers_publisher_id_over_surrounding_text():
+    source = '<div class="rich_media_meta_nickname">作者 <a id="js_name">DeepSeek</a></div><h1 id="activity-name">Test</h1>'
+    url = 'https://mp.weixin.qq.com/s/test'
+    assert wx.parse_article(source,'DeepSeek',url,NOW)['account_name']=='DeepSeek'
+    with pytest.raises(ValueError, match='account_mismatch'):
+        wx.parse_article(source,'作者 DeepSeek',url,NOW)
