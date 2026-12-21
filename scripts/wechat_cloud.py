@@ -122,6 +122,110 @@ def discover(now, *, search=search_articles, companies=None):
     return {"searches": [s for s, _ in checked], "candidates": [c for _, rows in checked for c in rows]}
 
 
+AIHOT_HOME = "https://aihot.news/"
+AIHOT_STOP = {"aihot_http_429", "aihot_http_566", "aihot_http_567", "aihot_cooldown"}
+
+
+def aihot_web(get, now):
+    """Cross-check both public lists with their official feeds. No article fetches."""
+    from bs4 import BeautifulSoup
+    from email.utils import parsedate_to_datetime
+    from urllib.parse import urlparse
+    from xml.etree import ElementTree as ET
+
+    stats, cards, rows = {}, {}, {}
+    for mode, page, feed in (("selected", "", "feed.xml"), ("all", "all", "feed/all.xml")):
+        info = stats[mode] = {"cards": 0, "rss": 0}
+        for kind, path in (("page", page), ("feed", feed)):
+            try:
+                response = get(AIHOT_HOME + path, timeout=(4, 10), headers={
+                    "User-Agent": "AI-News-Radar/0.8 aihot-api/2.0.0", "Accept-Encoding": "gzip"})
+                if response.status_code in (429, 566, 567):
+                    stats["stop"] = f"aihot_http_{response.status_code}"
+                    return list(rows.values()), stats
+                response.raise_for_status()
+                body = response.content
+                if not isinstance(body, bytes):
+                    raise ValueError("invalid response")
+                if kind == "page":
+                    soup = BeautifulSoup(body.decode("utf-8"), "html.parser")
+                    for card in soup.select("article[data-item-id]"):
+                        uid = card["data-item-id"]
+                        if not re.fullmatch(r"[a-zA-Z0-9_-]+", uid):
+                            continue
+                        badge = card.select_one('[title^="AI 评分"]')
+                        score = re.search(r"(\d+)/100", badge["title"]) if badge else None
+                        cards.setdefault(uid, (mode, int(score[1]) if score else None))
+                        info["cards"] += 1
+                    if not info["cards"]:
+                        raise ValueError("no cards")
+                    continue
+                for entry in ET.fromstring(body).findall("./channel/item"):
+                    uid = (entry.findtext("guid") or "").strip()
+                    title = (entry.findtext("title") or "").strip()
+                    if not uid or not title or entry.findtext("link") != AIHOT_HOME + "items/" + uid:
+                        continue
+                    try:
+                        stamp = parsedate_to_datetime(entry.findtext("pubDate") or "")
+                        content = BeautifulSoup(entry.findtext("description") or "", "html.parser")
+                        href = next((a["href"] for a in content.select("a[href]")
+                                     if a.get_text(strip=True) == "阅读原文"), "")
+                        parsed = urlparse(href)
+                        if (not stamp.tzinfo or not now - timedelta(days=7) <= stamp <= now
+                                or parsed.scheme not in ("http", "https") or not parsed.hostname
+                                or parsed.hostname == "aihot.news" or parsed.username is not None):
+                            continue
+                    except (TypeError, ValueError, OverflowError):
+                        continue
+                    author = re.fullmatch(r"noreply@aihot\.news \((.+)\)", entry.findtext("author") or "")
+                    info["rss"] += 1
+                    card_mode, score = cards.get(uid, (mode, None))
+                    rows.setdefault(href, dict(id=uid, title=title, publishedAt=stamp.isoformat(),
+                        source={"name": author[1] if author else "AI HOT"}, links={"original": href},
+                        selected=mode == "selected" or card_mode == "selected", score=score,
+                        summary=content.p.get_text(" ", strip=True) if content.p else None,
+                        web_feed=AIHOT_HOME + feed))
+                if not info["rss"]:
+                    raise ValueError("no dated originals")
+            except (requests.RequestException, ValueError, ET.ParseError) as exc:
+                code = getattr(getattr(exc, "response", None), "status_code", None)
+                info[kind + "_error"] = f"http_{code}" if code else type(exc).__name__
+    stats["unique"] = len(rows)
+    unmatched = sorted(set(cards) - {r["id"] for r in rows.values()})
+    stats["unmatched_cards"] = len(unmatched)
+    stats["pending_links"] = [AIHOT_HOME + "items/" + uid for uid in unmatched[:10]]
+    return list(rows.values()), stats
+
+
+def add_aihot_leads(items, companies, candidates, seen, counts):
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        source = item.get("source")
+        name = source.get("name", "") if isinstance(source, dict) else ""
+        if not isinstance(name, str) or not name.startswith("公众号："):
+            continue
+        name = name.removeprefix("公众号：").strip()
+        # Parentheses in the aggregator label are descriptions, never
+        # proof of account ownership. Reject merely matching prefixes.
+        possible = [(company, account) for company, accounts in companies.items() for account in accounts
+                    if name == account or name.startswith(account + "（") or name.startswith(account + " (")]
+        if not possible:
+            continue
+        company, account = max(possible, key=lambda row: len(row[1]))
+        links = item.get("links") if isinstance(item.get("links"), dict) else {}
+        try:
+            url = canonical_url(links.get("original"))
+        except ValueError:
+            continue
+        key = (company, account, url)
+        if key in seen:
+            continue
+        seen.add(key)
+        counts[account] = counts.get(account, 0) + 1
+        candidates.append({"company_id": company, "account_name": account, "url": url})
+
+
 def aihot_candidates(now, *, companies=None, get=requests.get, max_pages=65, query=None, sleep=time.sleep):
     """Discover URLs only; publisher identity and dates still require original-page verification."""
     companies = targets() if companies is None else companies
@@ -153,32 +257,7 @@ def aihot_candidates(now, *, companies=None, get=requests.get, max_pages=65, que
             if data.get("schemaVersion") != 1 or not isinstance(data.get("items"), list) or not isinstance(data.get("page"), dict):
                 raise ValueError("aihot_invalid_response")
             pages += 1
-            for item in data["items"]:
-                if not isinstance(item, dict):
-                    continue
-                source = item.get("source")
-                name = source.get("name", "") if isinstance(source, dict) else ""
-                if not isinstance(name, str) or not name.startswith("公众号："):
-                    continue
-                name = name.removeprefix("公众号：").strip()
-                # Parentheses in the aggregator label are descriptions, never
-                # proof of account ownership. Reject merely matching prefixes.
-                possible = [(company, account) for company, accounts in companies.items() for account in accounts
-                            if name == account or name.startswith(account + "（") or name.startswith(account + " (")]
-                if not possible:
-                    continue
-                company, account = max(possible, key=lambda row: len(row[1]))
-                links = item.get("links") if isinstance(item.get("links"), dict) else {}
-                try:
-                    url = canonical_url(links.get("original"))
-                except ValueError:
-                    continue
-                key = (company, account, url)
-                if key in seen:
-                    continue
-                seen.add(key)
-                counts[account] = counts.get(account, 0) + 1
-                candidates.append({"company_id": company, "account_name": account, "url": url})
+            add_aihot_leads(data["items"], companies, candidates, seen, counts)
             page = data["page"]
             more = bool(page.get("hasMore"))
             next_cursor = page.get("nextCursor")
@@ -259,6 +338,10 @@ def main():
                 break
             api_results.append(aihot_candidates(now, companies={'qwen': targets()['qwen']}, max_pages=3, query=q))
         supplemental = api_results[0]
+        errors = {result.get("error") for result in api_results}
+        if any(errors) and not errors.intersection(AIHOT_STOP):
+            web, supplemental["web"] = aihot_web(requests.get, now)
+            add_aihot_leads(web, targets(), supplemental["candidates"], set(), {})
         local = local_leads(os.environ.get('WECHAT_LOCAL_IDS'))
         supplemental['local_count'] = len(local)
         supplemental['candidates'] = local + [row for result in api_results[1:] for row in result['candidates']] + supplemental['candidates']
