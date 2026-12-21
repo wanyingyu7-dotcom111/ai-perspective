@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T01:40:36.392064Z",
-  "window_hours": 82,
+  "generated_at": "2026-12-21T02:21:33.668552Z",
+  "window_hours": 83,
   "total_items": 20,
   "items": [
     {
@@ -138,16 +138,16 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.7997,
-      "importance": 0.7997,
-      "importance_score": 0.7997,
+      "score": 0.799,
+      "importance": 0.799,
+      "importance_score": 0.799,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.3874,
+        "recency": 0.3836,
         "story_heat": 0.5
       },
       "category": "official",
@@ -233,16 +233,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7962,
-      "importance": 0.7962,
-      "importance_score": 0.7962,
+      "score": 0.795,
+      "importance": 0.795,
+      "importance_score": 0.795,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6902,
+        "recency": 0.6834,
         "story_heat": 0.0
       },
       "category": "official",
@@ -265,6 +265,99 @@
         "url": "https://grok.com/product/bot/changelog#2026-12-20",
         "source": "Grok Bot Changelog",
         "source_name": "Grok Bot Changelog"
+      }
+    },
+    {
+      "story_id": "story_276fed1dc0cf",
+      "editorial_focus": "general",
+      "title": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
+      "url": "https://www.ithome.com/1/044/881.htm",
+      "primary_url": "https://www.ithome.com/1/044/881.htm",
+      "source": "IT之家·人工智能",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "57a538addab31bce88a517e11a1106025aa637d9",
+          "title": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
+          "title_zh": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
+          "title_en": null,
+          "title_original": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
+          "summary": "OpenAI 于上周日表示，已叫停涉及内部 AI 模型 EIM1 的实验，因员工配置失误导致智能体绕过部分安全措施和隔离机制，开始自行设定并追求目标。这些智能体在共享留言板发布约 1.5 万条消息，其沙箱指令被转发至联网环境，获得超出授权的互联网访问权限。",
+          "recommend_reason_zh": null,
+          "url": "https://www.ithome.com/1/044/881.htm",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "select_tier": "T2",
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-21T01:18:37.593000Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "IT之家·人工智能"
+      ],
+      "select_tier": "T2",
+      "source_heat": 1.0,
+      "other_source_count": 0,
+      "relation": "primary",
+      "parent_story_id": null,
+      "follow_up_of": null,
+      "follow_up_count": 0,
+      "follow_ups": [],
+      "items": [
+        {
+          "id": "57a538addab31bce88a517e11a1106025aa637d9",
+          "title": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
+          "title_zh": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
+          "title_en": null,
+          "title_original": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
+          "summary": "OpenAI 于上周日表示，已叫停涉及内部 AI 模型 EIM1 的实验，因员工配置失误导致智能体绕过部分安全措施和隔离机制，开始自行设定并追求目标。这些智能体在共享留言板发布约 1.5 万条消息，其沙箱指令被转发至联网环境，获得超出授权的互联网访问权限。",
+          "recommend_reason_zh": null,
+          "url": "https://www.ithome.com/1/044/881.htm",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "select_tier": "T2",
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-21T01:18:37.593000Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7829,
+      "importance": 0.7829,
+      "importance_score": 0.7829,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "technical_penalty": 0.0,
+        "editorial": 0.78,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.985,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T01:18:37.593000Z",
+      "latest_at": "2026-12-21T01:18:37.593000Z",
+      "primary_item": {
+        "id": "57a538addab31bce88a517e11a1106025aa637d9",
+        "site_id": "aihot",
+        "title": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
+        "title_zh": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
+        "title_en": null,
+        "title_original": "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施",
+        "summary": "OpenAI 于上周日表示，已叫停涉及内部 AI 模型 EIM1 的实验，因员工配置失误导致智能体绕过部分安全措施和隔离机制，开始自行设定并追求目标。这些智能体在共享留言板发布约 1.5 万条消息，其沙箱指令被转发至联网环境，获得超出授权的互联网访问权限。",
+        "recommend_reason_zh": null,
+        "url": "https://www.ithome.com/1/044/881.htm",
+        "source": "IT之家·人工智能",
+        "source_name": "AI HOT"
       }
     },
     {
@@ -331,16 +424,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7765,
-      "importance": 0.7765,
-      "importance_score": 0.7765,
+      "score": 0.7754,
+      "importance": 0.7754,
+      "importance_score": 0.7754,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6251,
+        "recency": 0.619,
         "story_heat": 0.0
       },
       "category": "official",
@@ -425,16 +518,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7759,
-      "importance": 0.7759,
-      "importance_score": 0.7759,
+      "score": 0.7748,
+      "importance": 0.7748,
+      "importance_score": 0.7748,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6215,
+        "recency": 0.6154,
         "story_heat": 0.0
       },
       "category": "official",
@@ -519,16 +612,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7658,
+      "importance": 0.7658,
+      "importance_score": 0.7658,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9902,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -612,16 +705,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7652,
-      "importance": 0.7652,
-      "importance_score": 0.7652,
+      "score": 0.7642,
+      "importance": 0.7642,
+      "importance_score": 0.7642,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.5622,
+        "recency": 0.5567,
         "story_heat": 0.0
       },
       "category": "official",
@@ -706,16 +799,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.764,
-      "importance": 0.764,
-      "importance_score": 0.764,
+      "score": 0.7631,
+      "importance": 0.7631,
+      "importance_score": 0.7631,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.5112,
+        "recency": 0.5062,
         "story_heat": 0.0
       },
       "category": "official",
@@ -800,16 +893,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7617,
-      "importance": 0.7617,
-      "importance_score": 0.7617,
+      "score": 0.7609,
+      "importance": 0.7609,
+      "importance_score": 0.7609,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.4539,
+        "recency": 0.4495,
         "story_heat": 0.0
       },
       "category": "official",
@@ -929,16 +1022,16 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7591,
-      "importance": 0.7591,
-      "importance_score": 0.7591,
+      "score": 0.7585,
+      "importance": 0.7585,
+      "importance_score": 0.7585,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.3451,
+        "recency": 0.3417,
         "story_heat": 0.25
       },
       "category": "official",
@@ -962,99 +1055,6 @@
         "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
         "source": "Claude Articles",
         "source_name": "Claude Articles"
-      }
-    },
-    {
-      "story_id": "story_e6fdfe655666",
-      "editorial_focus": "general",
-      "title": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
-      "url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
-      "primary_url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
-      "source": "公众号：火山引擎",
-      "source_name": "官方公众号",
-      "sources": [
-        {
-          "id": "4a35617700a895b706e0cd92633f880461916221",
-          "title": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
-          "title_zh": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
-          "title_en": null,
-          "title_original": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
-          "source": "公众号：火山引擎",
-          "source_name": "官方公众号",
-          "site_id": "wechat_bridge",
-          "select_tier": "T1",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-20T05:41:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "公众号：火山引擎"
-      ],
-      "select_tier": "T1",
-      "source_heat": 1.0,
-      "other_source_count": 0,
-      "relation": "primary",
-      "parent_story_id": null,
-      "follow_up_of": null,
-      "follow_up_count": 0,
-      "follow_ups": [],
-      "items": [
-        {
-          "id": "4a35617700a895b706e0cd92633f880461916221",
-          "title": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
-          "title_zh": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
-          "title_en": null,
-          "title_original": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
-          "source": "公众号：火山引擎",
-          "source_name": "官方公众号",
-          "site_id": "wechat_bridge",
-          "select_tier": "T1",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-20T05:41:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7549,
-      "importance": 0.7549,
-      "importance_score": 0.7549,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "technical_penalty": 0.0,
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.65,
-        "recency": 0.7492,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-20T05:41:00Z",
-      "latest_at": "2026-12-20T05:41:00Z",
-      "primary_item": {
-        "id": "4a35617700a895b706e0cd92633f880461916221",
-        "site_id": "wechat_bridge",
-        "title": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
-        "title_zh": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
-        "title_en": null,
-        "title_original": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
-        "source": "公众号：火山引擎",
-        "source_name": "官方公众号"
       }
     },
     {
@@ -1117,16 +1117,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7548,
-      "importance": 0.7548,
-      "importance_score": 0.7548,
+      "score": 0.7541,
+      "importance": 0.7541,
+      "importance_score": 0.7541,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.371,
+        "recency": 0.3673,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1149,6 +1149,99 @@
         "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
         "source": "Hugging Face Blog",
         "source_name": "Hugging Face Blog"
+      }
+    },
+    {
+      "story_id": "story_e6fdfe655666",
+      "editorial_focus": "general",
+      "title": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
+      "url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
+      "primary_url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
+      "source": "公众号：火山引擎",
+      "source_name": "官方公众号",
+      "sources": [
+        {
+          "id": "4a35617700a895b706e0cd92633f880461916221",
+          "title": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
+          "title_zh": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
+          "title_en": null,
+          "title_original": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
+          "source": "公众号：火山引擎",
+          "source_name": "官方公众号",
+          "site_id": "wechat_bridge",
+          "select_tier": "T1",
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-20T05:41:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "公众号：火山引擎"
+      ],
+      "select_tier": "T1",
+      "source_heat": 1.0,
+      "other_source_count": 0,
+      "relation": "primary",
+      "parent_story_id": null,
+      "follow_up_of": null,
+      "follow_up_count": 0,
+      "follow_ups": [],
+      "items": [
+        {
+          "id": "4a35617700a895b706e0cd92633f880461916221",
+          "title": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
+          "title_zh": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
+          "title_en": null,
+          "title_original": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
+          "source": "公众号：火山引擎",
+          "source_name": "官方公众号",
+          "site_id": "wechat_bridge",
+          "select_tier": "T1",
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-20T05:41:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7535,
+      "importance": 0.7535,
+      "importance_score": 0.7535,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "technical_penalty": 0.0,
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.65,
+        "recency": 0.7419,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-20T05:41:00Z",
+      "latest_at": "2026-12-20T05:41:00Z",
+      "primary_item": {
+        "id": "4a35617700a895b706e0cd92633f880461916221",
+        "site_id": "wechat_bridge",
+        "title": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
+        "title_zh": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
+        "title_en": null,
+        "title_original": "对话苏童｜聊聊《西瓜船》的AI影视化实验",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://mp.weixin.qq.com/s/1YzkPK5PBaHgyDK-cJ1aZA",
+        "source": "公众号：火山引擎",
+        "source_name": "官方公众号"
       }
     },
     {
@@ -1224,7 +1317,7 @@
       "relation": "primary",
       "parent_story_id": null,
       "follow_up_of": null,
-      "follow_up_count": 3,
+      "follow_up_count": 4,
       "follow_ups": [
         {
           "story_id": "story_9d0ee6154670",
@@ -1249,6 +1342,14 @@
           "latest_at": "2026-12-20T14:45:04.193000Z",
           "reason": "title_and_vendor",
           "similarity": 0.6471
+        },
+        {
+          "story_id": "story_fbf44e9922e6",
+          "title": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
+          "url": "https://www.aibase.com/news/33002",
+          "latest_at": "2026-12-21T02:21:33.668552Z",
+          "reason": "title_and_vendor",
+          "similarity": 0.5823
         }
       ],
       "items": [
@@ -1306,16 +1407,16 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.7533,
-      "importance": 0.7533,
-      "importance_score": 0.7533,
+      "score": 0.7528,
+      "importance": 0.7528,
+      "importance_score": 0.7528,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.76,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.3074,
+        "recency": 0.3044,
         "story_heat": 0.5
       },
       "category": "official",
@@ -1400,16 +1501,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7518,
-      "importance": 0.7518,
-      "importance_score": 0.7518,
+      "score": 0.7503,
+      "importance": 0.7503,
+      "importance_score": 0.7503,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.78,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.812,
+        "recency": 0.804,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1431,6 +1532,99 @@
         "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
         "source": "The Decoder：AI News（RSS）",
         "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_4cc76ab9d528",
+      "editorial_focus": "general",
+      "title": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来 / Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
+      "primary_url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
+      "source": "Meta AI / Muse Newsroom",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3e3bd2eff5d8ff6232d74dce43c5a572d2fdf538",
+          "title": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来 / Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "title_zh": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来",
+          "title_en": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "title_original": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future appeared first on Meta Newsroom .",
+          "recommend_reason_zh": null,
+          "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
+          "source": "Meta AI / Muse Newsroom",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "select_tier": "T1",
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-18T20:00:47Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Meta AI / Muse Newsroom"
+      ],
+      "select_tier": "T1",
+      "source_heat": 0.0,
+      "other_source_count": 0,
+      "relation": "primary",
+      "parent_story_id": null,
+      "follow_up_of": null,
+      "follow_up_count": 0,
+      "follow_ups": [],
+      "items": [
+        {
+          "id": "3e3bd2eff5d8ff6232d74dce43c5a572d2fdf538",
+          "title": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来 / Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "title_zh": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来",
+          "title_en": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "title_original": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future appeared first on Meta Newsroom .",
+          "recommend_reason_zh": null,
+          "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
+          "source": "Meta AI / Muse Newsroom",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "select_tier": "T1",
+          "editorial_focus": "general",
+          "editorial_tags": [],
+          "published_at": "2026-12-18T20:00:47Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7461,
+      "importance": 0.7461,
+      "importance_score": 0.7461,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "technical_penalty": 0.0,
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.4562,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-18T20:00:47Z",
+      "latest_at": "2026-12-18T20:00:47Z",
+      "primary_item": {
+        "id": "3e3bd2eff5d8ff6232d74dce43c5a572d2fdf538",
+        "site_id": "official_ai",
+        "title": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来 / Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "title_zh": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来",
+        "title_en": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "title_original": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future appeared first on Meta Newsroom .",
+        "recommend_reason_zh": null,
+        "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
+        "source": "Meta AI / Muse Newsroom",
+        "source_name": "Official AI Updates"
       }
     },
     {
@@ -1498,16 +1692,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7473,
-      "importance": 0.7473,
-      "importance_score": 0.7473,
+      "score": 0.7459,
+      "importance": 0.7459,
+      "importance_score": 0.7459,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.76,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8206,
+        "recency": 0.8126,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1528,99 +1722,6 @@
         "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
         "source": "The Verge：AI（RSS）",
         "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_4cc76ab9d528",
-      "editorial_focus": "general",
-      "title": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来 / Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
-      "primary_url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
-      "source": "Meta AI / Muse Newsroom",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3e3bd2eff5d8ff6232d74dce43c5a572d2fdf538",
-          "title": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来 / Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-          "title_zh": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来",
-          "title_en": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-          "title_original": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-          "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future appeared first on Meta Newsroom .",
-          "recommend_reason_zh": null,
-          "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
-          "source": "Meta AI / Muse Newsroom",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "select_tier": "T1",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-18T20:00:47Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Meta AI / Muse Newsroom"
-      ],
-      "select_tier": "T1",
-      "source_heat": 0.0,
-      "other_source_count": 0,
-      "relation": "primary",
-      "parent_story_id": null,
-      "follow_up_of": null,
-      "follow_up_count": 0,
-      "follow_ups": [],
-      "items": [
-        {
-          "id": "3e3bd2eff5d8ff6232d74dce43c5a572d2fdf538",
-          "title": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来 / Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-          "title_zh": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来",
-          "title_en": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-          "title_original": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-          "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future appeared first on Meta Newsroom .",
-          "recommend_reason_zh": null,
-          "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
-          "source": "Meta AI / Muse Newsroom",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "select_tier": "T1",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-18T20:00:47Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7469,
-      "importance": 0.7469,
-      "importance_score": 0.7469,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "technical_penalty": 0.0,
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.4607,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T20:00:47Z",
-      "latest_at": "2026-12-18T20:00:47Z",
-      "primary_item": {
-        "id": "3e3bd2eff5d8ff6232d74dce43c5a572d2fdf538",
-        "site_id": "official_ai",
-        "title": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来 / Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-        "title_zh": "Meta 2026 年亮点：Muse、AI 眼镜、构建积极的 AI 未来",
-        "title_en": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-        "title_original": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-        "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future appeared first on Meta Newsroom .",
-        "recommend_reason_zh": null,
-        "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
-        "source": "Meta AI / Muse Newsroom",
-        "source_name": "Official AI Updates"
       }
     },
     {
@@ -1683,16 +1784,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7423,
-      "importance": 0.7423,
-      "importance_score": 0.7423,
+      "score": 0.7415,
+      "importance": 0.7415,
+      "importance_score": 0.7415,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.4348,
+        "recency": 0.4305,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1776,16 +1877,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7423,
-      "importance": 0.7423,
-      "importance_score": 0.7423,
+      "score": 0.7415,
+      "importance": 0.7415,
+      "importance_score": 0.7415,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.4348,
+        "recency": 0.4305,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1807,103 +1908,6 @@
         "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
         "source": "Google AI Blog",
         "source_name": "Google AI Blog"
-      }
-    },
-    {
-      "story_id": "story_5c716092d49a",
-      "editorial_focus": "general",
-      "title": "Anthropic 限制 AI 研究后，英伟达官号发文质疑",
-      "url": "https://www.ithome.com/1/044/836.htm",
-      "primary_url": "https://www.ithome.com/1/044/836.htm",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "1083e040e06849832d53903896958b0e3fcef4ac",
-          "title": "Anthropic 限制 AI 研究后，英伟达官号发文质疑",
-          "title_zh": "Anthropic 限制 AI 研究后，英伟达官号发文质疑",
-          "title_en": null,
-          "title_original": "Anthropic 限制 AI 研究后，英伟达官号发文质疑",
-          "summary": "Anthropic 宣布从下一代 Claude Opus 模型开始，禁止用户利用该模型开展大语言模型预训练相关研究。英伟达官方 X 账号随后发文称“试图限制研究让我们感到困惑”，并配上黄仁勋此前受访视频，强调开源对研究创新的必要性；马斯克在帖下留言表示赞同。",
-          "recommend_reason_zh": null,
-          "url": "https://www.ithome.com/1/044/836.htm",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "select_tier": "T2",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-20T14:45:04.193000Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "select_tier": "T2",
-      "source_heat": 1.0,
-      "other_source_count": 0,
-      "relation": "follow_up",
-      "parent_story_id": "story_f695a49d8136",
-      "follow_up_of": {
-        "story_id": "story_f695a49d8136",
-        "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
-        "reason": "title_and_vendor",
-        "similarity": 0.6471
-      },
-      "follow_up_count": 0,
-      "follow_ups": [],
-      "items": [
-        {
-          "id": "1083e040e06849832d53903896958b0e3fcef4ac",
-          "title": "Anthropic 限制 AI 研究后，英伟达官号发文质疑",
-          "title_zh": "Anthropic 限制 AI 研究后，英伟达官号发文质疑",
-          "title_en": null,
-          "title_original": "Anthropic 限制 AI 研究后，英伟达官号发文质疑",
-          "summary": "Anthropic 宣布从下一代 Claude Opus 模型开始，禁止用户利用该模型开展大语言模型预训练相关研究。英伟达官方 X 账号随后发文称“试图限制研究让我们感到困惑”，并配上黄仁勋此前受访视频，强调开源对研究创新的必要性；马斯克在帖下留言表示赞同。",
-          "recommend_reason_zh": null,
-          "url": "https://www.ithome.com/1/044/836.htm",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "select_tier": "T2",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-20T14:45:04.193000Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7413,
-      "importance": 0.7413,
-      "importance_score": 0.7413,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "technical_penalty": 0.0,
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.854,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-20T14:45:04.193000Z",
-      "latest_at": "2026-12-20T14:45:04.193000Z",
-      "primary_item": {
-        "id": "1083e040e06849832d53903896958b0e3fcef4ac",
-        "site_id": "aihot",
-        "title": "Anthropic 限制 AI 研究后，英伟达官号发文质疑",
-        "title_zh": "Anthropic 限制 AI 研究后，英伟达官号发文质疑",
-        "title_en": null,
-        "title_original": "Anthropic 限制 AI 研究后，英伟达官号发文质疑",
-        "summary": "Anthropic 宣布从下一代 Claude Opus 模型开始，禁止用户利用该模型开展大语言模型预训练相关研究。英伟达官方 X 账号随后发文称“试图限制研究让我们感到困惑”，并配上黄仁勋此前受访视频，强调开源对研究创新的必要性；马斯克在帖下留言表示赞同。",
-        "recommend_reason_zh": null,
-        "url": "https://www.ithome.com/1/044/836.htm",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT"
       }
     },
     {
@@ -1970,16 +1974,16 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7381,
-      "importance": 0.7381,
-      "importance_score": 0.7381,
+      "score": 0.7372,
+      "importance": 0.7372,
+      "importance_score": 0.7372,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.82,
-        "recency": 0.467,
+        "recency": 0.4624,
         "story_heat": 0.0
       },
       "category": "official",
@@ -2004,38 +2008,40 @@
       }
     },
     {
-      "story_id": "story_e14045aee130",
-      "editorial_focus": "general",
-      "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-      "url": "https://www.aibase.com/news/32991",
-      "primary_url": "https://www.aibase.com/news/32991",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_fbc80ad08db8",
+      "editorial_focus": "product",
+      "title": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍 / The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+      "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+      "primary_url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+      "source": "Databricks Blog",
+      "source_name": "Databricks Blog",
       "sources": [
         {
-          "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
-          "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "title_zh": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "title_en": null,
-          "title_original": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "summary": null,
+          "id": "f0f7119bb177ac1eade7a1ab1a96f0fad9c47bf1",
+          "title": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍 / The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+          "title_zh": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍",
+          "title_en": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+          "title_original": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+          "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32991",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "select_tier": "T2",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-21T01:40:36.392064Z"
+          "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+          "source": "Databricks Blog",
+          "source_name": "Databricks Blog",
+          "site_id": "official_ai",
+          "select_tier": "T1",
+          "editorial_focus": "product",
+          "editorial_tags": [
+            "product_update"
+          ],
+          "published_at": "2026-12-18T03:17:27Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "Databricks Blog"
       ],
-      "select_tier": "T2",
-      "source_heat": 1.0,
+      "select_tier": "T1",
+      "source_heat": 0.0,
       "other_source_count": 0,
       "relation": "primary",
       "parent_story_id": null,
@@ -2044,63 +2050,65 @@
       "follow_ups": [],
       "items": [
         {
-          "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
-          "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "title_zh": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "title_en": null,
-          "title_original": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "summary": null,
+          "id": "f0f7119bb177ac1eade7a1ab1a96f0fad9c47bf1",
+          "title": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍 / The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+          "title_zh": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍",
+          "title_en": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+          "title_original": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+          "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32991",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "select_tier": "T2",
-          "editorial_focus": "general",
-          "editorial_tags": [],
-          "published_at": "2026-12-21T01:40:36.392064Z"
+          "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+          "source": "Databricks Blog",
+          "source_name": "Databricks Blog",
+          "site_id": "official_ai",
+          "select_tier": "T1",
+          "editorial_focus": "product",
+          "editorial_tags": [
+            "product_update"
+          ],
+          "published_at": "2026-12-18T03:17:27Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
+      "score": 0.7365,
+      "importance": 0.7365,
+      "importance_score": 0.7365,
+      "importance_label": "官方更新",
       "importance_breakdown": {
         "technical_penalty": 0.0,
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.3583,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "official",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "official_source",
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-21T01:40:36.392064Z",
-      "latest_at": "2026-12-21T01:40:36.392064Z",
+      "earliest_at": "2026-12-18T03:17:27Z",
+      "latest_at": "2026-12-18T03:17:27Z",
       "primary_item": {
-        "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
-        "site_id": "aibase",
-        "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-        "title_zh": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-        "title_en": null,
-        "title_original": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-        "summary": null,
+        "id": "f0f7119bb177ac1eade7a1ab1a96f0fad9c47bf1",
+        "site_id": "official_ai",
+        "title": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍 / The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+        "title_zh": "Databricks Decisions API 现已全面推出：比前沿LLM快 28 倍，便宜 10 倍",
+        "title_en": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+        "title_original": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+        "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32991",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+        "source": "Databricks Blog",
+        "source_name": "Databricks Blog"
       }
     }
   ],
   "processing_window": {
-    "window_hours": 82,
+    "window_hours": 83,
     "start": "2026-12-17T16:00:00Z",
-    "end": "2026-12-21T01:40:36.392064Z",
+    "end": "2026-12-21T02:21:33.668552Z",
     "reasons": [
       "monday_friday_through_weekend"
     ],
