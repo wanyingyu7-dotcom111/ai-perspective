@@ -1461,7 +1461,8 @@ def create_session() -> requests.Session:
     )
     adapter = HTTPAdapter(max_retries=retry)
     # Avoid repeating long origin failures on a sequential collection pass.
-    session.mount("https://iris.findtruman.io/", HTTPAdapter(max_retries=0))
+    for prefix in ("https://iris.findtruman.io/", *IRIS_DIRECT.values(), AIBREAKFAST_JINA_URL):
+        session.mount(prefix, HTTPAdapter(max_retries=0))
     session.mount("https://aihot.news/", HTTPAdapter(max_retries=0))
     session.mount("http://", adapter)
     session.mount("https://", adapter)
@@ -1629,7 +1630,62 @@ def fetch_buzzing(session: requests.Session, now: datetime) -> list[RawItem]:
     return out
 
 
+def _feed_failure(exc):
+    status = getattr(getattr(exc, "response", None), "status_code", None)
+    return f"http_{status}" if status else type(exc).__name__
+
+
+# Only communities observed in this repository's Iris archive.
+IRIS_DIRECT = {
+    "Hacker News (黑客新闻)": "https://news.ycombinator.com/rss",
+    "V2EX (创意工作者社区)": "https://www.v2ex.com/index.xml",
+    "Reddit (热门)": "https://www.reddit.com/r/popular/hot.rss",
+}
+
+
 def fetch_iris(session: requests.Session, now: datetime) -> list[RawItem]:
+    coverage = fetch_iris.last_coverage = {"route": "iris"}
+    try:
+        return _fetch_iris_index(session, now)
+    except (requests.RequestException, ValueError) as exc:
+        coverage.update(route="direct_rss", index_error=_feed_failure(exc), feeds={}, failed={})
+        original = exc
+    from itertools import zip_longest
+    groups = []
+    for name, url in IRIS_DIRECT.items():
+        try:
+            response = session.get(url, timeout=(4, 9))
+            response.raise_for_status()
+            rows = []
+            for entry in parse_feed_entries_via_xml(response.content):
+                stamp = parse_date_any(entry["published"], now)
+                if not stamp or not now - timedelta(days=7) <= stamp <= now:
+                    continue
+                if not entry["link"].startswith(("https://", "http://")):
+                    continue
+                rows.append(RawItem("iris", "Info Flow", name, entry["title"], entry["link"],
+                                    stamp, {"feed_url": url}))
+            if not rows:
+                raise ValueError("no_recent_entries")
+            groups.append(rows)
+            coverage["feeds"][name] = len(rows)
+        except (requests.RequestException, ValueError) as exc:
+            coverage["failed"][name] = _feed_failure(exc)
+    if not groups:
+        raise original
+    # Interleave so one prolific feed cannot exhaust the discussion budget.
+    unique = {}
+    for batch in zip_longest(*groups):
+        for row in batch:
+            if row:
+                unique.setdefault(normalize_url(row.url), row)
+    coverage["partial"] = bool(coverage["failed"])
+    if coverage["partial"]:
+        coverage["error"] = "iris_direct_feeds_incomplete"
+    return list(unique.values())[:DISCUSSION_FETCH_CAP]
+
+
+def _fetch_iris_index(session: requests.Session, now: datetime) -> list[RawItem]:
     site_id = "iris"
     site_name = "Info Flow"
 
@@ -2855,10 +2911,75 @@ def parse_ai_breakfast_items(markdown_text: str, now: datetime) -> list[RawItem]
     return out
 
 
-def fetch_ai_breakfast(session: requests.Session, now: datetime) -> list[RawItem]:
+def fetch_ai_breakfast(session: requests.Session, now: datetime, archive=None) -> list[RawItem]:
+    coverage = fetch_ai_breakfast.last_coverage = {"route": "jina"}
+    try:
+        rows = _breakfast_jina(session, now)
+        if not any(now - timedelta(days=7) <= r.published_at <= now for r in rows):
+            raise ValueError("stale_listing")
+        return [r for r in rows if r.published_at <= now]
+    except (ValueError, requests.RequestException) as exc:
+        coverage.update(route="sitemap_and_index", listing_error=_feed_failure(exc))
+    try:
+        from scripts.wechat_cloud import RECENT_SEARCH_URL, rpc_result
+    except ModuleNotFoundError:
+        from wechat_cloud import RECENT_SEARCH_URL, rpc_result
+    home = "https://aibreakfast.beehiiv.com/"
+    response = session.get(home + "sitemap.xml", timeout=(4, 12))
+    response.raise_for_status()
+    # lastmod is a discovery hint only. It is never a publication date.
+    urls = {}
+    for node in ET.fromstring(response.content).findall("{*}url"):
+        url = (node.findtext("{*}loc") or "").strip()
+        modified = parse_iso(node.findtext("{*}lastmod"))
+        if re.fullmatch(re.escape(home) + r"p/[\w-]+", url) and modified and now - timedelta(days=30) <= modified <= now:
+            urls[url] = modified
+    if not urls:
+        raise ValueError("breakfast_no_recent_sitemap_posts")
+    existing = {r["url"]: r for r in (archive or {}).values() if r.get("site_id") == "aibreakfast"}
+    rows = []
+    seen = set()
+    try:
+        args = {"query": "AI Breakfast", "numResults": 20, "includeDomains": ["aibreakfast.beehiiv.com"],
+                "startPublishedDate": (now - timedelta(days=31)).date().isoformat(), "textMaxCharacters": 500}
+        resp = session.post(RECENT_SEARCH_URL, headers={"Accept": "application/json, text/event-stream"},
+                            json={"jsonrpc": "2.0", "id": 1, "method": "tools/call",
+                                  "params": {"name": "web_search_advanced_exa", "arguments": args}},
+                            timeout=(5, 18))
+        resp.raise_for_status()
+        resp.encoding = "utf-8"
+        for result in json.loads(rpc_result(resp.text))["results"]:
+            url = result.get("url")
+            if url not in urls or url in seen:
+                continue
+            title = str(result.get("title") or "").strip()
+            stamp = parse_iso(result.get("publishedDate"))
+            # Prefer the date printed by the newsletter to the index timestamp.
+            date = re.search(r"(?m)^([A-Z][a-z]{2} \d{1,2}, \d{4})\s*$", result.get("text") or "")
+            if date:
+                stamp = parse_date_any(date[1], now)
+            if not title or not stamp or not now - timedelta(days=OFFICIAL_AI_MAX_AGE_DAYS) <= stamp <= now:
+                continue
+            seen.add(url)
+            # Item IDs include the title. Preserve prior titles across headline edits.
+            title = existing.get(url, {}).get("title") or title
+            rows.append(RawItem("aibreakfast", "AI Breakfast", "AI Breakfast", title, url, stamp, {"feed_home": home}))
+    except (requests.RequestException, ValueError, KeyError, TypeError, AttributeError, RuntimeError) as exc:
+        coverage["index_error"] = _feed_failure(exc)
+    pending = sorted(urls.keys() - seen - existing.keys(), key=urls.get, reverse=True)
+    coverage.update(listed=len(urls), matched=len(rows), previously_known=len((urls.keys() - seen) & existing.keys()),
+                    pending=len(pending), pending_urls=pending[:5])
+    if not rows:
+        raise ValueError("breakfast_index_unavailable_or_no_matches")
+    if pending:
+        coverage["error"] = "breakfast_unverified_links"
+    return rows
+
+
+def _breakfast_jina(session: requests.Session, now: datetime) -> list[RawItem]:
     resp = session.get(
         AIBREAKFAST_JINA_URL,
-        timeout=25,
+        timeout=(4, 12),
         headers={
             "User-Agent": BROWSER_UA,
             "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
@@ -3506,7 +3627,7 @@ def fetch_official_app_source(session: requests.Session, spec: dict, now: dateti
     ) for row in fetch_official_app_rows(session, spec, now)]
 
 
-def collect_all(session: requests.Session, now: datetime) -> tuple[list[RawItem], list[dict[str, Any]]]:
+def collect_all(session: requests.Session, now: datetime, archive=None) -> tuple[list[RawItem], list[dict[str, Any]]]:
     tasks = [
         ("official_ai", "Official AI Updates", fetch_official_ai_updates),
         ("curated_media", "Curated Media", fetch_curated_ai_media),
@@ -3549,7 +3670,7 @@ def collect_all(session: requests.Session, now: datetime) -> tuple[list[RawItem]
         error = None
         count = 0
         try:
-            items = fn(session, now)
+            items = fn(session, now, archive) if fn is fetch_ai_breakfast and archive is not None else fn(session, now)
             count = len(items)
             raw_items.extend(items)
         except Exception as exc:
@@ -3565,7 +3686,7 @@ def collect_all(session: requests.Session, now: datetime) -> tuple[list[RawItem]
                 "error": error,
             }
         )
-        if fn in (fetch_aihot, fetch_aihot_focus) and hasattr(fn, "last_coverage"):
+        if fn in (fetch_aihot, fetch_aihot_focus, fetch_iris, fetch_ai_breakfast) and hasattr(fn, "last_coverage"):
             if fn.last_coverage.get("error"):
                 statuses[-1].update(ok=False, error="partial: " + fn.last_coverage["error"])
             statuses[-1]["coverage"] = dict(fn.last_coverage)
@@ -7961,7 +8082,7 @@ def main() -> int:
 
     session = create_session()
     service_status_payload = fetch_service_status(session, now)
-    raw_items, statuses = collect_all(session, now)
+    raw_items, statuses = collect_all(session, now, archive)
     rss_feed_statuses: list[dict[str, Any]] = []
     email_digest_payload, agentmail_status = maybe_fetch_agentmail_digest(
         session,
