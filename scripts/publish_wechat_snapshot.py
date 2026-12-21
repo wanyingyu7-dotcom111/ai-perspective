@@ -22,6 +22,9 @@ STATS = ("at", "ok", "searched_accounts", "candidates", "verified", "added", "co
 PUBLIC_DISCOVERY_ERRORS = frozenset({
     "wechat_verification_required", "blocked_or_missing_article_metadata",
     *(f"aihot_http_{code}" for code in (429, 500, 502, 503, 504, 522, 524, 566, 567)),
+    *(f"http_{code}" for code in (400, 401, 403, 404, 410, 429, 500, 502, 503, 504)),
+    "Timeout", "ReadTimeout", "ConnectTimeout", "ConnectionError", "SSLError", "HTTPError",
+    "redirect_outside_public_source", "too_many_redirects",
     "discovery_failed", "wemprss_stopped_after_auth_or_quota_error", "wemprss_worker_failed",
     *(f"wemprss_api_{code}" for code in (-2010, -2012, -2013, -2014, -2041, 401, 403, 429, 499)),
     *(f"search_http_{code}" for code in (401, 403, 429, 500, 502, 503, 504)),
@@ -75,6 +78,24 @@ def public_snapshot(payload, now):
                         and isinstance(error.get("error"), str)
                         and error["error"] in PUBLIC_DISCOVERY_ERRORS else "discovery_failed"}
                        for error in errors]
+    names = {n for group in targets().values() for n in group}
+    for source, public in zip(errors, stats["errors"]):
+        if not isinstance(source, dict):
+            continue
+        if isinstance(source.get("account_name"), str) and source["account_name"] in names:
+            public["account_name"] = source["account_name"]
+        if type(source.get("previously_verified")) is bool:
+            public["previously_verified"] = source["previously_verified"]
+        code = source.get("archive_error")
+        if isinstance(code, str) and code in PUBLIC_DISCOVERY_ERRORS:
+            public["archive_error"] = code
+    breakdown = run.get("checks_by_account")
+    if isinstance(breakdown, dict):
+        keys = ("candidates", "verified", "failed", "rejected", "previously_verified")
+        stats["checks_by_account"] = {
+            name: {key: values[key] for key in keys
+                   if type(values.get(key)) is int and 0 <= values[key] <= 10000}
+            for name, values in breakdown.items() if name in names and isinstance(values, dict)}
     if isinstance(run.get("collector"), str) and run["collector"] in {"wemprss", "public_search"}:
         stats["collector"] = run["collector"]
     for key in ('recent_24h', 'rejected'):
