@@ -119,7 +119,7 @@ def js_value(source, name):
     return html.unescape(value.replace("\\'", "'").replace('\\"', '"').replace("\\/", "/"))
 
 
-def parse_article(source, requested_account, url, now):
+def parse_article(source, requested_account, url, now, *, publisher=None):
     soup = BeautifulSoup(source, "html.parser")
     if "当前环境异常" in soup.get_text(strip=True) and not soup.select_one("#activity-name"):
         raise ValueError("wechat_verification_required")
@@ -131,8 +131,15 @@ def parse_article(source, requested_account, url, now):
     title = title or (og.get("content") if og else None) or js_value(source, "msg_title")
     if not account or not title:
         raise ValueError("blocked_or_missing_article_metadata")
-    if normalized_name(account) != normalized_name(requested_account):
-        raise ValueError("account_mismatch")
+    # A link parameter or an embedded reprint cannot authenticate a different byline.
+    match = re.search(r"""(?m)^\s*(?:window\.biz|var\s+biz)\s*=\s*(?:['"]{2}\s*\|\|\s*)?['"]([A-Za-z0-9+/]+={0,2})['"]""", source)
+    page_id = match[1] if match else None
+    renamed = normalized_name(account) != normalized_name(requested_account)
+    if renamed:
+        if not publisher or account not in publisher.get('publisher_names', []):
+            raise ValueError("account_mismatch")
+        if not page_id or page_id != publisher['account_id']:
+            raise ValueError("account_id_mismatch")
     date_node = soup.select_one("#publish_time, #post-date")
     published = published_datetime(date_node.get_text(strip=True) if date_node else None)
     if not published:
@@ -150,7 +157,9 @@ def parse_article(source, requested_account, url, now):
     row = {"url": canonical_url(url), "title": title, "account_name": account,
             "published": iso(published) if published else None,
             "verified_at": iso(now), "account_verified": True}
-    account_id = js_value(source, 'biz') or parse_qs(urlparse(url).query).get('__biz', [None])[0]
+    if renamed:
+        row.update(account_name=publisher['account_name'], published_as=account)
+    account_id = page_id or js_value(source, 'biz') or parse_qs(urlparse(url).query).get('__biz', [None])[0]
     if account_id and re.fullmatch(r'[A-Za-z0-9+/]+={0,2}', account_id):
         row['account_id'] = account_id
     return row
@@ -186,7 +195,7 @@ def verify_candidate(candidate, now):
     url = canonical_url(candidate.get("url"))
     def parse(source):
         try:
-            return parse_article(source, account, url, now)
+            return parse_article(source, account, url, now, publisher=identity(company, account))
         except ValueError as exc:
             if str(exc) != 'account_mismatch':
                 raise
@@ -201,7 +210,7 @@ def verify_candidate(candidate, now):
         row = parse(read_page(url))
         evidence = url
     except (ValueError, requests.RequestException) as primary:
-        if str(primary) in {"account_mismatch", "future_publication_date", "wechat_verification_required"}:
+        if str(primary) in {"account_mismatch", "account_id_mismatch", "future_publication_date", "wechat_verification_required"}:
             raise
         evidence = f"https://web.archive.org/web/{now.year}id_/{url}"
         try:
@@ -245,9 +254,13 @@ def eligible_rows(payload, now):
             if not isinstance(row.get("title"), str) or not row["title"].strip() or not verified_at or verified_at > now:
                 continue
             # Allowlist fields; no arbitrary candidate/page metadata enters Radar.
-            yield company, {k: row.get(k) for k in (
+            byline = row.get("published_as")
+            if byline is not None and (not known or byline not in known.get("publisher_names", [])
+                                       or row.get("account_id") != known["account_id"]):
+                continue
+            yield company, {"url": url, **({"published_as": byline} if byline else {})} | {k: row.get(k) for k in (
                 "title", "account_name", "published", "verified_at", "account_verified", "evidence_url"
-            )} | {"url": url} | ({'account_id': row['account_id']} if row.get('account_id') else {})
+            )} | ({'account_id': row['account_id']} if row.get('account_id') else {})
 
 
 def sync(payload, existing, now, verifier=verify_candidate, expected_accounts=None, max_candidates_per_account=10):
