@@ -97,3 +97,31 @@ def test_verified_publisher_name(monkeypatch, field):
             wx.verify_candidate(candidate, NOW)
     with pytest.raises(ValueError, match='account_mismatch'):
         wx.verify_candidate(dict(candidate, company_id='ant', account_name='蚂蚁百灵'), NOW)
+
+def test_iris_fallback_balances_and_deduplicates(monkeypatch):
+    monkeypatch.setattr(news, 'DISCUSSION_FETCH_CAP', 2)
+    def feed(*names):
+        data = ''.join(f'<item><title>{n}</title><link>https://example.org/{n}</link><pubDate>2026-12-20</pubDate></item>' for n in names)
+        return Mock(content=f'<rss>{data}</rss>'.encode())
+    client = Mock()
+    client.get.side_effect = [requests.Timeout(), feed('a','b'), feed('c','a'), requests.Timeout()]
+    assert [r.title for r in news.fetch_iris(client, NOW)] == ['a','c']
+    assert news.fetch_iris.last_coverage['partial']
+
+def test_breakfast_sitemap_crosscheck():
+    import json
+    link = 'https://aibreakfast.beehiiv.com/p/issue'
+    sitemap = f'<urlset><url><loc>{link}</loc><lastmod>2026-12-20</lastmod></url></urlset>'
+    client = Mock()
+    client.get.side_effect = [requests.Timeout(), Mock(content=sitemap.encode())]
+    row = dict(url=link, title='New issue', publishedDate='2026-12-19', text='Dec 18, 2026')
+    payload = json.dumps(dict(results=[row, row, dict(row, url=link+'-unlisted')]))
+    client.post.return_value.text = json.dumps(dict(result=dict(content=[dict(type='text', text=payload)])))
+    rows = news.fetch_ai_breakfast(client, NOW)
+    assert len(rows) == 1 and rows[0].published_at.day == 18
+    assert news.fetch_ai_breakfast.last_coverage['pending'] == 0
+    client.get.side_effect = [requests.Timeout(), Mock(content=sitemap.encode())]
+    client.post.side_effect = requests.Timeout()
+    with pytest.raises(ValueError, match='no_matches'):
+        news.fetch_ai_breakfast(client, NOW)
+    assert news.fetch_ai_breakfast.last_coverage['pending_urls'] == [link]
