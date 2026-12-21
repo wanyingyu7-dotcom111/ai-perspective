@@ -4,52 +4,66 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-21T15:12:27.149156Z",
+  "generated_at": "2026-12-21T17:00:18.763830Z",
   "daily_dates": [
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
-  "story_count": 989,
-  "unique_story_count": 989,
+  "story_count": 1330,
+  "unique_story_count": 1023,
   "counts": {
     "by_company_topic": {
-      "anthropic": 193,
-      "apple": 6,
-      "cursor": 5,
-      "deepseek": 22,
-      "doubao": 7,
-      "google-gemini": 97,
-      "huggingface": 9,
+      "anthropic": 262,
+      "apple": 10,
+      "cursor": 9,
+      "deepseek": 31,
+      "doubao": 8,
+      "google-gemini": 119,
+      "huggingface": 10,
       "hunyuan": 2,
-      "kimi": 5,
-      "meta-llama": 5,
-      "microsoft": 17,
-      "minimax": 4,
-      "nvidia": 27,
-      "openai": 190,
-      "openrouter": 8,
-      "perplexity": 12,
-      "qwen": 6,
-      "xai": 19
+      "kimi": 7,
+      "meta-llama": 6,
+      "microsoft": 22,
+      "minimax": 5,
+      "nvidia": 37,
+      "openai": 273,
+      "openrouter": 14,
+      "perplexity": 13,
+      "qwen": 7,
+      "xai": 25
     },
     "by_lens_topic": {
-      "agent-ecosystem": 202,
-      "monetization": 25,
-      "product-entry": 18,
-      "workplace": 21
+      "agent-ecosystem": 268,
+      "monetization": 36,
+      "product-entry": 27,
+      "workplace": 23
     },
     "by_importance_label": {
-      "值得关注": 811,
-      "多源热议": 23,
-      "官方更新": 104,
-      "行业动态": 51
+      "值得关注": 1082,
+      "多源热议": 32,
+      "官方更新": 116,
+      "行业动态": 100
     },
     "by_source_count_bucket": {
-      "1": 924,
-      "2": 39,
-      "3+": 26
+      "1": 1243,
+      "2": 50,
+      "3+": 37
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_c582a68e3337",
+      "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型 / Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "importance_score": 0.9194,
+      "importance_label": "官方更新",
+      "source_count": 4,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
     {
       "story_id": "story_0dca5c96398c",
       "title": "OpenAI Voyager 已发布 / Introducing OpenAI Voyager",
@@ -65,12 +79,12 @@
     },
     {
       "story_id": "story_10d70c2df4c1",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
       "url": "https://openai.com/index/gpt-ada-physics",
-      "importance_score": 0.8626,
+      "importance_score": 0.8836,
       "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-21",
+      "source_count": 3,
+      "archive_date": "2026-12-22",
       "company_topics": [
         "openai"
       ],
@@ -86,6 +100,21 @@
       "archive_date": "2026-12-21",
       "company_topics": [
         "openai",
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_30b3eeb7645e",
+      "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "importance_score": 0.8494,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
         "microsoft"
       ],
       "lens_topics": [
@@ -160,6 +189,56 @@
       ]
     },
     {
+      "story_id": "story_97c6b7d9d52e",
+      "title": "Nilay Patel 回应读者关于 Bill Gates、Elon Musk 与 AI 的提问",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "importance_score": 0.8055,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e75569c0cc62",
+      "title": "Introducing Verified ZDR",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr",
+      "importance_score": 0.8048,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3d9e5ee0202b",
+      "title": "Provider security transparency on OpenRouter",
+      "url": "https://openrouter.ai/blog/announcements/provider-security-transparency",
+      "importance_score": 0.8048,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3b187e2ce7fb",
+      "title": "Provider canary testing",
+      "url": "https://openrouter.ai/blog/announcements/provider-canary-testing",
+      "importance_score": 0.8048,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_95da44b6d290",
       "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频 / Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -170,17 +249,6 @@
       "company_topics": [
         "openai"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_97c6b7d9d52e",
-      "title": "Nilay Patel 回应读者关于 Bill Gates、Elon Musk 与 AI 的提问",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "importance_score": 0.7851,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -521,78 +589,6 @@
       "archive_date": "2026-12-21",
       "company_topics": [
         "anthropic"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_4b7461524c47",
-      "title": "Seven security projects for defenders to start now",
-      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
-      "importance_score": 0.7481,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_b57b3e311592",
-      "title": "稳定扩散与中途：创意团队应该使用哪个？ / Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
-      "url": "https://lumalabs.ai/news/stable-diffusion-vs-midjourney",
-      "importance_score": 0.7477,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c252f9c6bfb0",
-      "title": "元宝 2.98.0 官方版本更新",
-      "url": "https://apps.apple.com/cn/app/id6480446430#:~:text=2.98.0",
-      "importance_score": 0.7472,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "hunyuan"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_46361161c9bc",
-      "title": "Gemini Helium in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "importance_score": 0.7472,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "google-gemini",
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_9863b919ea0f",
-      "title": "Gemini Helium 现已在 Perplexity Agent API 和 Orchestrator API 上提供 / Gemini Helium is now available on the Perplexity Agent API and Orchestrator API",
-      "url": "https://community.perplexity.ai/t/gemini-helium-is-now-available-on-the-perplexity-agent-api-and-orchestrator-api/7109",
-      "importance_score": 0.7465,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "google-gemini",
-        "perplexity"
       ],
       "lens_topics": [
         "agent-ecosystem"

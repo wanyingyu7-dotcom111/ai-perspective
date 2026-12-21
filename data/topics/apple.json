@@ -5,11 +5,11 @@
   "group": "company",
   "item_count": 154,
   "listed_count": 154,
-  "recent_item_count": 102,
+  "recent_item_count": 101,
   "latest_title": "苹果请求驳回 OpenAI 反诉，称其指控站不住脚",
   "latest_published_at": "2026-12-21T14:13:48Z",
   "items_url": "data/topics/apple.json",
-  "generated_at": "2026-12-21T15:12:27.149156Z",
+  "generated_at": "2026-12-21T17:00:18.763830Z",
   "items": [
     {
       "id": "story_792fa8998b86",
@@ -76,8 +76,8 @@
       "curated": false
     },
     {
-      "id": "story_3c63401abd48",
-      "story_id": "story_3c63401abd48",
+      "id": "167174252ba00762bf98368edadf5365afc20612",
+      "story_id": null,
       "title": "苹果推迟人工智能始终聆听功能",
       "title_zh": "苹果推迟人工智能始终聆听功能",
       "title_en": "Apple Delays AI Always Listening Features",
@@ -85,7 +85,7 @@
       "summary": "",
       "recommend_reason_zh": null,
       "source": "Slashdot",
-      "source_name": "TechURLs",
+      "source_name": "Slashdot",
       "site_id": "techurls",
       "published_at": "2026-12-18T23:00:00Z",
       "source_count": 1,
@@ -124,11 +124,11 @@
       "curated": false
     },
     {
-      "id": "story_434b8b74fde3",
-      "story_id": "story_434b8b74fde3",
+      "id": "d43a53be816df2d047506eb6bd971ea5fc26f88d",
+      "story_id": null,
       "title": "Scaling Laws for Speech-Only Language Models",
       "title_zh": null,
-      "title_en": "Scaling Laws for Speech-Only Language Models",
+      "title_en": null,
       "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
       "summary": "最近的统一语音标记器旨在捕获副语言和声学线索以及语言内容，允许纯语音语言模型（口语 LM）不仅可以对所说内容进行建模，还可以在没有文本监督的情况下对说话方式进行建模。然而，当一个下一个令牌目标必须联合建模多个抽象尺度（从局部声学到全局语言结构）时，目前尚不清楚口语 LM 如何通过计算进行扩展或与文本 LM 进行比较。采用 IsoFLOP 方法",
       "recommend_reason_zh": null,
