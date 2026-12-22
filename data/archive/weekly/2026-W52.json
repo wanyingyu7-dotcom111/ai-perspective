@@ -4,50 +4,50 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-22T18:02:51.216274Z",
+  "generated_at": "2026-12-22T20:56:40.467789Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23"
   ],
-  "story_count": 1849,
-  "unique_story_count": 1468,
+  "story_count": 1836,
+  "unique_story_count": 1518,
   "counts": {
     "by_company_topic": {
-      "anthropic": 440,
-      "apple": 6,
+      "anthropic": 426,
+      "apple": 7,
       "cursor": 9,
       "deepseek": 37,
-      "doubao": 18,
-      "google-gemini": 134,
-      "huggingface": 14,
+      "doubao": 17,
+      "google-gemini": 135,
+      "huggingface": 15,
       "hunyuan": 4,
       "kimi": 23,
-      "meta-llama": 9,
+      "meta-llama": 8,
       "microsoft": 24,
       "minimax": 12,
-      "nvidia": 41,
+      "nvidia": 42,
       "openai": 292,
       "openrouter": 13,
       "perplexity": 19,
       "qwen": 12,
-      "xai": 27
+      "xai": 26
     },
     "by_lens_topic": {
-      "agent-ecosystem": 322,
-      "monetization": 68,
-      "product-entry": 29,
-      "workplace": 39
+      "agent-ecosystem": 328,
+      "monetization": 63,
+      "product-entry": 28,
+      "workplace": 37
     },
     "by_importance_label": {
-      "值得关注": 1458,
+      "值得关注": 1449,
       "多源热议": 46,
-      "官方更新": 164,
-      "行业动态": 181
+      "官方更新": 162,
+      "行业动态": 179
     },
     "by_source_count_bucket": {
-      "1": 1726,
-      "2": 73,
+      "1": 1711,
+      "2": 75,
       "3+": 50
     }
   },
@@ -66,10 +66,10 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_3c8121246644",
-      "title": "Cloudflare 复盘 AI 智能体驱动的网络攻击与防御经验 / Lessons from the front lines: Defending against AI-powered cyber attacks",
-      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
-      "importance_score": 0.8727,
+      "story_id": "story_89d7cff8eb51",
+      "title": "Cloudflare 推出 Autonomous WAF：跨请求识别智能体攻击模式 / Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf",
+      "importance_score": 0.8808,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-23",
@@ -89,6 +89,19 @@
       "company_topics": [
         "google-gemini"
       ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_3c8121246644",
+      "title": "Cloudflare 复盘 AI 智能体驱动的网络攻击与防御经验 / Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "importance_score": 0.8655,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
       ]
@@ -123,10 +136,23 @@
       ]
     },
     {
+      "story_id": "story_b04e3d65ab19",
+      "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "importance_score": 0.855,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_1e5478972e05",
       "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "importance_score": 0.8388,
+      "importance_score": 0.8316,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -134,6 +160,30 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_64248c4c7ab7",
+      "title": "使用 Comfy Tatami 和 Comfy for Unreal Engine 5 构建高度详细的世界 / Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
+      "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
+      "importance_score": 0.831,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_26c053e0fe47",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "importance_score": 0.8302,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_71b0bffaf2a5",
@@ -146,6 +196,17 @@
       "company_topics": [
         "openai"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_097ab407a476",
+      "title": "Gabry Ponte 谈技术、混音的力量以及与 Suno 的合作 / Gabry Ponte on technology, the power of the remix, and collaborating with Suno",
+      "url": "https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix",
+      "importance_score": 0.8284,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -220,17 +281,6 @@
       ]
     },
     {
-      "story_id": "story_bae0668c3a12",
-      "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队 / Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery",
-      "importance_score": 0.818,
-      "importance_label": "官方更新",
-      "source_count": 3,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_a2556cc715c6",
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -279,12 +329,12 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_d1036dd7e574",
-      "title": "How I built my pottery studio's booking system and website with Lovable",
-      "url": "https://lovable.dev/blog/pottery-studio-booking-system",
-      "importance_score": 0.8097,
+      "story_id": "story_bae0668c3a12",
+      "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队 / Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "importance_score": 0.8112,
       "importance_label": "官方更新",
-      "source_count": 1,
+      "source_count": 3,
       "archive_date": "2026-12-23",
       "company_topics": [],
       "lens_topics": []
@@ -357,6 +407,32 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_56c6c7e33fb6",
+      "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
+      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help",
+      "importance_score": 0.8061,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-23",
+      "company_topics": [
+        "openai",
+        "anthropic",
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d1036dd7e574",
+      "title": "How I built my pottery studio's booking system and website with Lovable",
+      "url": "https://lovable.dev/blog/pottery-studio-booking-system",
+      "importance_score": 0.8033,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_c9e932311006",
       "title": "Luma Build 简介：创意应用商店 / Introducing Luma Build: the app store for creatives",
       "url": "https://lumalabs.ai/news/introducing-luma-build",
@@ -396,16 +472,37 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_7e9fade49257",
-      "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
-      "importance_score": 0.7969,
-      "importance_label": "行业动态",
-      "source_count": 2,
+      "story_id": "story_feac87478ec0",
+      "title": "The AI Enablement Gap: Why Enterprise Generative AI Stalls After the Pilot (and How to Close It)",
+      "url": "https://lumalabs.ai/news/ai-enablement-gap",
+      "importance_score": 0.797,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_58d634f1a795",
+      "title": "Can You Trust AI Creative at Scale? How to Avoid AI Slop and Keep Every Asset On Brand",
+      "url": "https://lumalabs.ai/news/ai-slop",
+      "importance_score": 0.797,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_19e0de3b2133",
+      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "importance_score": 0.797,
+      "importance_label": "官方更新",
+      "source_count": 1,
       "archive_date": "2026-12-23",
       "company_topics": [
-        "openai",
-        "anthropic"
+        "apple"
       ],
       "lens_topics": []
     },
@@ -467,112 +564,6 @@
       "archive_date": "2026-12-22",
       "company_topics": [
         "perplexity"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_95da44b6d290",
-      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频 / Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "importance_score": 0.7873,
-      "importance_label": "官方更新",
-      "source_count": 3,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_89e16f87fdb8",
-      "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
-      "url": "https://mp.weixin.qq.com/s/BeN6Oql2l9CWH57R5fsSFQ",
-      "importance_score": 0.787,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_d39d726028d7",
-      "title": "我们使用 Comfy 在五个直播中构建了一款多人 3D 游戏，而无需打开 Node Graph / We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
-      "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
-      "importance_score": 0.786,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_97c6b7d9d52e",
-      "title": "Nilay Patel 回应读者关于 Bill Gates、Elon Musk 与 AI 的提问",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "importance_score": 0.7851,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_8869cf7fda06",
-      "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
-      "url": "https://www.ithome.com/1/045/400.htm",
-      "importance_score": 0.7841,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai",
-        "anthropic",
-        "nvidia"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_792fa8998b86",
-      "title": "苹果请求驳回 OpenAI 反诉，称其指控站不住脚",
-      "url": "https://www.ithome.com/1/045/394.htm",
-      "importance_score": 0.7831,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai",
-        "apple"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_4da74921c5ca",
-      "title": "OpenAI 推出 Voyager 合作计划，首款模型 GPT-Ada 面向少数企业开放",
-      "url": "https://www.ithome.com/1/045/391.htm",
-      "importance_score": 0.7825,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_2d22ada23467",
-      "title": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型访问权限",
-      "url": "https://www.ithome.com/1/045/392.htm",
-      "importance_score": 0.7825,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai",
-        "anthropic"
       ],
       "lens_topics": []
     }
