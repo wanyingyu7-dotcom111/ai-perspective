@@ -4,50 +4,51 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-22T15:10:22.208195Z",
+  "generated_at": "2026-12-22T17:00:54.572696Z",
   "daily_dates": [
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
-  "story_count": 1432,
-  "unique_story_count": 1429,
+  "story_count": 1865,
+  "unique_story_count": 1454,
   "counts": {
     "by_company_topic": {
-      "anthropic": 319,
+      "anthropic": 443,
       "apple": 6,
-      "cursor": 7,
-      "deepseek": 29,
-      "doubao": 13,
-      "google-gemini": 115,
-      "huggingface": 12,
-      "hunyuan": 3,
-      "kimi": 14,
-      "meta-llama": 7,
-      "microsoft": 21,
-      "minimax": 8,
-      "nvidia": 34,
-      "openai": 244,
-      "openrouter": 10,
-      "perplexity": 16,
-      "qwen": 9,
-      "xai": 24
+      "cursor": 9,
+      "deepseek": 37,
+      "doubao": 18,
+      "google-gemini": 134,
+      "huggingface": 15,
+      "hunyuan": 4,
+      "kimi": 23,
+      "meta-llama": 9,
+      "microsoft": 24,
+      "minimax": 12,
+      "nvidia": 41,
+      "openai": 295,
+      "openrouter": 12,
+      "perplexity": 20,
+      "qwen": 12,
+      "xai": 27
     },
     "by_lens_topic": {
-      "agent-ecosystem": 264,
-      "monetization": 47,
-      "product-entry": 24,
-      "workplace": 30
+      "agent-ecosystem": 320,
+      "monetization": 67,
+      "product-entry": 29,
+      "workplace": 38
     },
     "by_importance_label": {
-      "值得关注": 1146,
-      "多源热议": 34,
-      "官方更新": 136,
-      "行业动态": 116
+      "值得关注": 1471,
+      "多源热议": 45,
+      "官方更新": 168,
+      "行业动态": 181
     },
     "by_source_count_bucket": {
-      "1": 1338,
-      "2": 57,
-      "3+": 37
+      "1": 1744,
+      "2": 73,
+      "3+": 48
     }
   },
   "top_stories": [
@@ -106,6 +107,19 @@
       ],
       "lens_topics": [
         "workplace"
+      ]
+    },
+    {
+      "story_id": "story_1e5478972e05",
+      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "importance_score": 0.8414,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
       ]
     },
     {
@@ -347,6 +361,20 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_7e9fade49257",
+      "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+      "importance_score": 0.7994,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-23",
+      "company_topics": [
+        "openai",
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_2a347e5e91a9",
       "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
@@ -380,6 +408,17 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_bae0668c3a12",
+      "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队 / Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "importance_score": 0.7955,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-23",
       "company_topics": [],
       "lens_topics": []
     },
@@ -514,6 +553,17 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_02a8cd766c42",
+      "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少 / Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "importance_score": 0.7796,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_79361ca46db3",
       "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
       "url": "https://www.ithome.com/1/045/939.htm",
@@ -523,58 +573,6 @@
       "archive_date": "2026-12-22",
       "company_topics": [
         "openai",
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d2a2d46ba28b",
-      "title": "可读性与准确性：深入探讨代理输出为何变得越来越“抽象”——原因、成本和修复 / Readability vs. Accuracy: A Deep Dive into Why Agent Outputs Keep Getting More 'Abstract' — the Causes, Costs, and Fixes",
-      "url": "https://www.alibabacloud.com/blog/readability-vs--accuracy-a-deep-dive-into-why-agent-outputs-keep-getting-more-abstract-%E2%80%94-the-causes-costs-and-fixes_603923",
-      "importance_score": 0.7786,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_57454a291054",
-      "title": "该工作流程应该是代理吗？构建之前的三个问题测试 / Should This Workflow Be an Agent? A Three-Question Test Before You Build",
-      "url": "https://www.alibabacloud.com/blog/should-this-workflow-be-an-agent-a-three-question-test-before-you-build_603921",
-      "importance_score": 0.7786,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_006294002493",
-      "title": "AgentTeams v1.3.0: A New Logo, Better Multi-Agent Collaboration, and Three Native Apps",
-      "url": "https://www.alibabacloud.com/blog/agentteams-v1-3-0-a-new-logo-better-multi-agent-collaboration-and-three-native-apps_603918",
-      "importance_score": 0.7785,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_7266e5638e3d",
-      "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
-      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
-      "importance_score": 0.7783,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
         "anthropic"
       ],
       "lens_topics": []
