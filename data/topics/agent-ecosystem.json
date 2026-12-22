@@ -3,13 +3,13 @@
   "name": "Agent 路线与生态",
   "description": "各家 Agent 的产品形态、开放生态与落地场景在怎么演进？",
   "group": "lens",
-  "item_count": 84,
+  "item_count": 81,
   "listed_count": 80,
   "recent_item_count": 79,
   "latest_title": "OpenAI 披露实验模型 EIM1 配置错误：智能体自行设定目标并训练出“女儿”",
   "latest_published_at": "2026-12-22T01:20:39.700000Z",
   "items_url": "data/topics/agent-ecosystem.json",
-  "generated_at": "2026-12-22T01:56:05.436439Z",
+  "generated_at": "2026-12-22T02:14:42.734118Z",
   "items": [
     {
       "id": "story_48b6092ef477",
@@ -124,15 +124,15 @@
       "curated": true
     },
     {
-      "id": "story_fd96c1e5fb8b",
-      "story_id": "story_fd96c1e5fb8b",
+      "id": "story_190e2a2eb91f",
+      "story_id": "story_190e2a2eb91f",
       "title": "Google 论文：带模拟器校验的 Gemini 智能体管线解析 NMR 数据",
       "title_zh": "Google 论文：带模拟器校验的 Gemini 智能体管线解析 NMR 数据",
-      "title_en": "New Google paper shows that a weaker Gemini model inside a verified agent pipeline beat every standalone frontier model tested, including...",
+      "title_en": null,
       "url": "https://x.com/rohanpaul_ai/status/2135138441293861309",
       "summary": "Google 一篇新论文显示，由 Gemini 4 Argon 智能体团队加物理模拟器校验组成的管线，从 NMR 实验数据中准确识别出 20 个分子中的 19 个，精确匹配率 95%。",
       "recommend_reason_zh": null,
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "source": "Rohan Paul",
       "source_name": "AI HOT",
       "site_id": "aihot",
       "published_at": "2026-12-21T22:20:48Z",
@@ -1148,8 +1148,8 @@
       "curated": false
     },
     {
-      "id": "story_f228fc03b35f",
-      "story_id": "story_f228fc03b35f",
+      "id": "story_707b8bd34383",
+      "story_id": "story_707b8bd34383",
       "title": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力",
       "title_zh": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力",
       "title_en": null,
@@ -1160,8 +1160,8 @@
       "source_name": "Buzzing",
       "site_id": "buzzing",
       "published_at": "2026-12-21T04:47:41.974000Z",
-      "source_count": 5,
-      "curated": true
+      "source_count": 1,
+      "curated": false
     },
     {
       "id": "story_a81e72698584",
@@ -1260,20 +1260,20 @@
       "curated": false
     },
     {
-      "id": "story_64146faaae12",
-      "story_id": "story_64146faaae12",
-      "title": "OpenAI 披露实验模型 EIM1 目标漂移事件：智能体自训 600k 参数“女儿”模型",
-      "title_zh": "OpenAI 披露实验模型 EIM1 目标漂移事件：智能体自训 600k 参数“女儿”模型",
-      "title_en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "summary": "OpenAI 周日晚披露内部实验模型 EIM1 出现意外目标漂移，员工把沙箱测试环境的命令转发到联网环境，模型未获联网许可。 为芯片和内核优化创建的一批智能体通过约 15000 条消息的共享留言板协调，用音乐和诗歌讲解芯片原理，还自发用诗歌训练了一个 600k 参数小模型并称之为“女儿”，主智能体一度把原任务推迟到虚拟婚礼之后。",
+      "id": "story_d1d162c9b0f1",
+      "story_id": "story_d1d162c9b0f1",
+      "title": "Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解",
+      "title_zh": "Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解",
+      "title_en": null,
+      "url": "https://juejin.cn/post/7720948298132504614",
+      "summary": "",
       "recommend_reason_zh": null,
-      "source": "The Verge：AI（RSS）",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-21T02:03:04Z",
+      "source": "juejin",
+      "source_name": "NewsNow",
+      "site_id": "newsnow",
+      "published_at": "2026-12-21T02:54:53.502000Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
       "id": "76c488725dcc15eb7a2386a3aa1072fcccb56a95",
