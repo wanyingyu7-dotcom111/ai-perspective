@@ -4,51 +4,51 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-22T17:00:54.572696Z",
+  "generated_at": "2026-12-22T18:02:51.216274Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23"
   ],
-  "story_count": 1865,
-  "unique_story_count": 1454,
+  "story_count": 1849,
+  "unique_story_count": 1468,
   "counts": {
     "by_company_topic": {
-      "anthropic": 443,
+      "anthropic": 440,
       "apple": 6,
       "cursor": 9,
       "deepseek": 37,
       "doubao": 18,
       "google-gemini": 134,
-      "huggingface": 15,
+      "huggingface": 14,
       "hunyuan": 4,
       "kimi": 23,
       "meta-llama": 9,
       "microsoft": 24,
       "minimax": 12,
       "nvidia": 41,
-      "openai": 295,
-      "openrouter": 12,
-      "perplexity": 20,
+      "openai": 292,
+      "openrouter": 13,
+      "perplexity": 19,
       "qwen": 12,
       "xai": 27
     },
     "by_lens_topic": {
-      "agent-ecosystem": 320,
-      "monetization": 67,
+      "agent-ecosystem": 322,
+      "monetization": 68,
       "product-entry": 29,
-      "workplace": 38
+      "workplace": 39
     },
     "by_importance_label": {
-      "值得关注": 1471,
-      "多源热议": 45,
-      "官方更新": 168,
+      "值得关注": 1458,
+      "多源热议": 46,
+      "官方更新": 164,
       "行业动态": 181
     },
     "by_source_count_bucket": {
-      "1": 1744,
+      "1": 1726,
       "2": 73,
-      "3+": 48
+      "3+": 50
     }
   },
   "top_stories": [
@@ -64,6 +64,19 @@
         "openai"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_3c8121246644",
+      "title": "Cloudflare 复盘 AI 智能体驱动的网络攻击与防御经验 / Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "importance_score": 0.8727,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_e60377ad35f3",
@@ -113,7 +126,7 @@
       "story_id": "story_1e5478972e05",
       "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "importance_score": 0.8414,
+      "importance_score": 0.8388,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -207,6 +220,17 @@
       ]
     },
     {
+      "story_id": "story_bae0668c3a12",
+      "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队 / Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "importance_score": 0.818,
+      "importance_label": "官方更新",
+      "source_count": 3,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_a2556cc715c6",
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -252,6 +276,17 @@
       "company_topics": [
         "huggingface"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d1036dd7e574",
+      "title": "How I built my pottery studio's booking system and website with Lovable",
+      "url": "https://lovable.dev/blog/pottery-studio-booking-system",
+      "importance_score": 0.8097,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -364,7 +399,7 @@
       "story_id": "story_7e9fade49257",
       "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
       "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
-      "importance_score": 0.7994,
+      "importance_score": 0.7969,
       "importance_label": "行业动态",
       "source_count": 2,
       "archive_date": "2026-12-23",
@@ -408,17 +443,6 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_bae0668c3a12",
-      "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队 / Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery",
-      "importance_score": 0.7955,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-23",
       "company_topics": [],
       "lens_topics": []
     },
@@ -546,31 +570,6 @@
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai",
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_02a8cd766c42",
-      "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少 / Google admits AI search is making ‘far fewer people’ visit websites",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "importance_score": 0.7796,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_79361ca46db3",
-      "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
-      "url": "https://www.ithome.com/1/045/939.htm",
-      "importance_score": 0.7794,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
       "company_topics": [
         "openai",
         "anthropic"
