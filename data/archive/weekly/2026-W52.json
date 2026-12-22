@@ -4,50 +4,50 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-22T04:06:55.797271Z",
+  "generated_at": "2026-12-22T04:58:21.361325Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22"
   ],
   "story_count": 1441,
-  "unique_story_count": 1247,
+  "unique_story_count": 1253,
   "counts": {
     "by_company_topic": {
-      "anthropic": 306,
+      "anthropic": 308,
       "apple": 9,
       "cursor": 9,
-      "deepseek": 34,
-      "doubao": 10,
+      "deepseek": 33,
+      "doubao": 11,
       "google-gemini": 115,
       "huggingface": 12,
       "hunyuan": 3,
-      "kimi": 9,
+      "kimi": 10,
       "meta-llama": 6,
       "microsoft": 23,
       "minimax": 6,
       "nvidia": 40,
-      "openai": 288,
+      "openai": 286,
       "openrouter": 12,
       "perplexity": 17,
-      "qwen": 7,
+      "qwen": 8,
       "xai": 22
     },
     "by_lens_topic": {
-      "agent-ecosystem": 282,
-      "monetization": 48,
+      "agent-ecosystem": 277,
+      "monetization": 47,
       "product-entry": 26,
-      "workplace": 26
+      "workplace": 27
     },
     "by_importance_label": {
-      "值得关注": 1160,
-      "多源热议": 30,
-      "官方更新": 132,
-      "行业动态": 119
+      "值得关注": 1159,
+      "多源热议": 31,
+      "官方更新": 133,
+      "行业动态": 118
     },
     "by_source_count_bucket": {
-      "1": 1352,
-      "2": 54,
-      "3+": 35
+      "1": 1350,
+      "2": 55,
+      "3+": 36
     }
   },
   "top_stories": [
@@ -68,7 +68,7 @@
       "story_id": "story_c582a68e3337",
       "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型 / Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
-      "importance_score": 0.8938,
+      "importance_score": 0.892,
       "importance_label": "官方更新",
       "source_count": 4,
       "archive_date": "2026-12-22",
@@ -110,7 +110,7 @@
       "story_id": "story_0714f785d91a",
       "title": "Meta 推出 Muse Network，让个人 Muse 智能体之间协作完成共享事务 / Muse Network: Connect Your Muses and Get More Done Together",
       "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together",
-      "importance_score": 0.8499,
+      "importance_score": 0.8479,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-22",
@@ -125,7 +125,7 @@
       "story_id": "story_4cfd93707643",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-      "importance_score": 0.8448,
+      "importance_score": 0.8428,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -141,7 +141,7 @@
       "story_id": "story_b3833c4f20af",
       "title": "NVIDIA 教程：用 Hermes 智能体在 Isaac Sim 中控制 Microduck / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "importance_score": 0.8416,
+      "importance_score": 0.8397,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -157,7 +157,7 @@
       "story_id": "story_45ed68f672be",
       "title": "AI 毛利率：如何在功能发布之前计算它 / AI Gross Margin: How to Calculate It Before Your Feature Ships",
       "url": "https://www.alibabacloud.com/blog/ai-gross-margin-how-to-calculate-it-before-your-feature-ships_603920",
-      "importance_score": 0.8396,
+      "importance_score": 0.8375,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -168,12 +168,25 @@
       "story_id": "story_4d0e90f71a43",
       "title": "Liquid AI 发布 LFM3-DFlash2 投机解码草稿模型，端侧解码最高提速 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "importance_score": 0.836,
+      "importance_score": 0.8341,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
       "company_topics": [
         "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3430654d814d",
+      "title": "豆包输入法iOS端更新，语音输入支持免跳转",
+      "url": "https://mp.weixin.qq.com/s/DyMFebYRzZz_cfG1DCJK3Q",
+      "importance_score": 0.831,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "doubao"
       ],
       "lens_topics": []
     },
@@ -194,7 +207,7 @@
       "story_id": "story_c9e932311006",
       "title": "Luma Build 简介：创意应用商店 / Introducing Luma Build: the app store for creatives",
       "url": "https://lumalabs.ai/news/introducing-luma-build",
-      "importance_score": 0.8259,
+      "importance_score": 0.8239,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -205,7 +218,7 @@
       "story_id": "story_30b3eeb7645e",
       "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-      "importance_score": 0.8231,
+      "importance_score": 0.8213,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -220,7 +233,7 @@
       "story_id": "story_1c292073e79c",
       "title": "2026 年 70 条最有用的提示和提示 / 70 of our most helpful tips and prompts of 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-      "importance_score": 0.8231,
+      "importance_score": 0.8213,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -233,7 +246,7 @@
       "story_id": "story_2a347e5e91a9",
       "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-      "importance_score": 0.8217,
+      "importance_score": 0.8196,
       "importance_label": "多源热议",
       "source_count": 3,
       "archive_date": "2026-12-22",
@@ -248,7 +261,7 @@
       "story_id": "story_a32b34024d62",
       "title": "基于您自己的数据的保险承保人工智能 / AI for insurance underwriting, built on your own data",
       "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
-      "importance_score": 0.8195,
+      "importance_score": 0.8176,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -259,7 +272,7 @@
       "story_id": "story_574ed171a578",
       "title": "Highlights from Git 2.98",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-      "importance_score": 0.8184,
+      "importance_score": 0.8165,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -270,7 +283,7 @@
       "story_id": "story_92b7b8eb3c26",
       "title": "今天，我们发布了对 Perplexity Search API 的改进，从而实现更快、更准确的搜索 / Today we’re releasing improvements to the Perplexity Search API, resulting in faster and more accurate search",
       "url": "https://community.perplexity.ai/t/today-we-re-releasing-improvements-to-the-perplexity-search-api-resulting-in-faster-and-more-accurate-search/7132",
-      "importance_score": 0.8182,
+      "importance_score": 0.8163,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -283,7 +296,7 @@
       "story_id": "story_5b9f63423ec4",
       "title": "Databricks 上的多重 AI：2026 年模型以及如何选择 / Multi-AI on Databricks: the 2026 models and how to choose",
       "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
-      "importance_score": 0.8182,
+      "importance_score": 0.8163,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -317,19 +330,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_d39d726028d7",
-      "title": "我们使用 Comfy 在五个直播中构建了一款多人 3D 游戏，而无需打开 Node Graph / We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
-      "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
-      "importance_score": 0.8088,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_7eccef8513a3",
       "title": "亚马逊首次向第三方个人 AI 助手开放购物服务，Instinct 率先接入",
       "url": "https://www.ithome.com/1/045/397.htm",
@@ -358,10 +358,36 @@
       ]
     },
     {
+      "story_id": "story_d39d726028d7",
+      "title": "我们使用 Comfy 在五个直播中构建了一款多人 3D 游戏，而无需打开 Node Graph / We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
+      "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
+      "importance_score": 0.8069,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_7266e5638e3d",
+      "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+      "importance_score": 0.8023,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_57454a291054",
       "title": "该工作流程应该是代理吗？构建之前的三个问题测试 / Should This Workflow Be an Agent? A Three-Question Test Before You Build",
       "url": "https://www.alibabacloud.com/blog/should-this-workflow-be-an-agent-a-three-question-test-before-you-build_603921",
-      "importance_score": 0.8036,
+      "importance_score": 0.8015,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -374,7 +400,7 @@
       "story_id": "story_9d731dc28092",
       "title": "昆仑万维音乐大模型 Mureka V9.6再度登顶AA榜全球第一",
       "url": "https://mp.weixin.qq.com/s/abXHDLyrfJltLL1P_lJVpw",
-      "importance_score": 0.7921,
+      "importance_score": 0.79,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -382,10 +408,23 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_95da44b6d290",
+      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频 / Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "importance_score": 0.7873,
+      "importance_label": "官方更新",
+      "source_count": 3,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_9a3d6debcfbc",
       "title": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，新增 3D Builds 建模能力",
       "url": "https://www.ithome.com/1/045/428.htm",
-      "importance_score": 0.789,
+      "importance_score": 0.787,
       "importance_label": "行业动态",
       "source_count": 2,
       "archive_date": "2026-12-22",
@@ -400,23 +439,10 @@
       "story_id": "story_43de5c24e2a2",
       "title": "OpenAI 发布 GPT-Ada：优化 GPU 内核、自研 64 位 RISC-V 核心并作为 Voyager 计划首发模型",
       "url": "https://www.ithome.com/1/045/470.htm",
-      "importance_score": 0.7883,
+      "importance_score": 0.7862,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-22",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_95da44b6d290",
-      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频 / Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "importance_score": 0.7873,
-      "importance_label": "官方更新",
-      "source_count": 3,
-      "archive_date": "2026-12-21",
       "company_topics": [
         "openai"
       ],
@@ -446,28 +472,6 @@
         "anthropic",
         "nvidia"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7af06f40ef7a",
-      "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用 / US Congress passed a new bill, the Export Controls Modernization Act, that would ban sales of the most powerful AI chips to China and req...",
-      "url": "https://x.com/rohanpaul_ai/status/2135141246738022910",
-      "importance_score": 0.7837,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_4b1433a1a7d7",
-      "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
-      "url": "https://x.com/rohanpaul_ai/status/2135141246738022910",
-      "importance_score": 0.7837,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -512,6 +516,28 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_7af06f40ef7a",
+      "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用 / US Congress passed a new bill, the Export Controls Modernization Act, that would ban sales of the most powerful AI chips to China and req...",
+      "url": "https://x.com/rohanpaul_ai/status/2135141246738022910",
+      "importance_score": 0.7816,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_4b1433a1a7d7",
+      "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
+      "url": "https://x.com/rohanpaul_ai/status/2135141246738022910",
+      "importance_score": 0.7816,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_006294002493",
       "title": "AgentTeams v1.3.0: A New Logo, Better Multi-Agent Collaboration, and Three Native Apps",
       "url": "https://www.alibabacloud.com/blog/agentteams-v1-3-0-a-new-logo-better-multi-agent-collaboration-and-three-native-apps_603918",
@@ -543,7 +569,7 @@
       "story_id": "story_d42930bb48f8",
       "title": "OpenAI 关停内部测试模型 E1M1，芯片优化智能体试图延续自身存在 / OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
-      "importance_score": 0.7763,
+      "importance_score": 0.7744,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -552,34 +578,6 @@
       ],
       "lens_topics": [
         "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_c9fd0990df4a",
-      "title": "Pluto Security 发现 Cursor 等多款 AI IDE 存在打开文件夹即可触发的零点击 RCE 风险 / Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "url": "https://pluto.security/blog/ai-ides-zero-click-rce",
-      "importance_score": 0.7747,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "cursor"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_824aae6bf87a",
-      "title": "Grok Bot 2026-12-20：指向和聊天、应用程序连接和机器人计算机 / Grok Bot 2026-12-20: Point and Chat, app connecting, and bot computer",
-      "url": "https://grok.com/product/bot/changelog#2026-12-20",
-      "importance_score": 0.7742,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "xai"
-      ],
-      "lens_topics": [
-        "product-entry"
       ]
     }
   ]
