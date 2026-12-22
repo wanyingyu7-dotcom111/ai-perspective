@@ -9,7 +9,7 @@
   "latest_title": "OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident (OpenAI)",
   "latest_published_at": "2026-12-22T20:40:01Z",
   "items_url": "data/topics/inference.json",
-  "generated_at": "2026-12-22T20:56:40.467789Z",
+  "generated_at": "2026-12-22T21:59:58.529603Z",
   "items": [
     {
       "id": "story_52e369b8220f",
@@ -76,20 +76,20 @@
       "curated": true
     },
     {
-      "id": "story_259f5a953eff",
-      "story_id": "story_259f5a953eff",
-      "title": "Show HN：我为 DeepSeek Flash 4.1 构建了一个自定义推理引擎以击败 vLLM",
-      "title_zh": "Show HN：我为 DeepSeek Flash 4.1 构建了一个自定义推理引擎以击败 vLLM",
-      "title_en": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
-      "url": "https://github.com/theogravity/white-whale",
-      "summary": "",
+      "id": "story_93d7e7ae7036",
+      "story_id": "story_93d7e7ae7036",
+      "title": "Exploiting Activation Sparsity in Amazon Ergo",
+      "title_zh": null,
+      "title_en": "Exploiting Activation Sparsity in Amazon Ergo",
+      "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+      "summary": "Ergo 的 ReLU² 激活让专门的 vLLM 内核跳过未使用的专家权重，从而在 Hopper 和 Blackwell GPU 上将内存限制解码速度提高高达 16%。",
       "recommend_reason_zh": null,
-      "source": "HN Algolia · AI 24h",
-      "source_name": "Hacker News",
-      "site_id": "hackernews",
-      "published_at": "2026-12-21T21:33:10Z",
+      "source": "vLLM Blog",
+      "source_name": "vLLM Blog",
+      "site_id": "official_ai",
+      "published_at": "2026-12-22T00:00:00Z",
       "source_count": 1,
-      "curated": false
+      "curated": true
     },
     {
       "id": "a285414248d17b0c6822dba4db3f48ceab02add7",
