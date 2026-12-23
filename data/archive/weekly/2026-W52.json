@@ -4,53 +4,53 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-23T17:01:10.300623Z",
+  "generated_at": "2026-12-23T18:02:53.547981Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
   ],
-  "story_count": 2203,
-  "unique_story_count": 1847,
+  "story_count": 2209,
+  "unique_story_count": 1863,
   "counts": {
     "by_company_topic": {
-      "anthropic": 510,
-      "apple": 9,
+      "anthropic": 511,
+      "apple": 10,
       "cursor": 15,
       "deepseek": 35,
-      "doubao": 15,
+      "doubao": 16,
       "google-gemini": 162,
-      "huggingface": 27,
+      "huggingface": 28,
       "hunyuan": 3,
       "kimi": 27,
       "meta-llama": 7,
       "microsoft": 25,
       "minimax": 10,
-      "nvidia": 48,
-      "openai": 364,
-      "openrouter": 32,
+      "nvidia": 46,
+      "openai": 365,
+      "openrouter": 31,
       "perplexity": 16,
       "qwen": 19,
-      "xai": 37,
-      "zhipu": 5
+      "xai": 39,
+      "zhipu": 6
     },
     "by_lens_topic": {
-      "agent-ecosystem": 406,
-      "monetization": 82,
-      "product-entry": 45,
+      "agent-ecosystem": 408,
+      "monetization": 83,
+      "product-entry": 48,
       "workplace": 46
     },
     "by_importance_label": {
-      "值得关注": 1759,
-      "多源热议": 52,
-      "官方更新": 185,
-      "行业动态": 207
+      "值得关注": 1769,
+      "多源热议": 50,
+      "官方更新": 184,
+      "行业动态": 206
     },
     "by_source_count_bucket": {
-      "1": 2036,
-      "2": 111,
-      "3+": 56
+      "1": 2046,
+      "2": 110,
+      "3+": 53
     }
   },
   "top_stories": [
@@ -112,23 +112,10 @@
       ]
     },
     {
-      "story_id": "story_3c8121246644",
-      "title": "Cloudflare 前线复盘：如何防御 AI 驱动的网络攻击 / Lessons from the front lines: Defending against AI-powered cyber attacks",
-      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
-      "importance_score": 0.8476,
-      "importance_label": "官方更新",
-      "source_count": 3,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_53599da05796",
       "title": "事件驱动的工作流自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production",
       "url": "https://blog.n8n.io/event-driven-workflow-automation",
-      "importance_score": 0.8333,
+      "importance_score": 0.8306,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -172,6 +159,19 @@
       "company_topics": [
         "meta-llama"
       ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_3c8121246644",
+      "title": "Cloudflare 复盘 AI 智能体驱动的网络攻击与防御经验 / Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "importance_score": 0.8259,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
       ]
@@ -343,7 +343,7 @@
       "story_id": "story_314751281382",
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
-      "importance_score": 0.8128,
+      "importance_score": 0.8107,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",

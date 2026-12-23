@@ -9,7 +9,7 @@
   "latest_title": "DeepSeek 推理框架第一步：从提示词到引擎入口",
   "latest_published_at": "2026-12-23T17:01:10.300623Z",
   "items_url": "data/topics/open-source.json",
-  "generated_at": "2026-12-23T17:01:10.300623Z",
+  "generated_at": "2026-12-23T18:02:53.547981Z",
   "items": [
     {
       "id": "story_6df6f861ab71",
@@ -24,6 +24,22 @@
       "source_name": "WaytoAGI",
       "site_id": "waytoagi",
       "published_at": "2026-12-23T17:01:10.300623Z",
+      "source_count": 1,
+      "curated": false
+    },
+    {
+      "id": "story_633266efde7c",
+      "story_id": "story_633266efde7c",
+      "title": "OSS 扫描仪：早期结果和更新",
+      "title_zh": "OSS 扫描仪：早期结果和更新",
+      "title_en": "OSS Scanner: Early results and updates",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "summary": "OSS Scanner 是我们的免费、可选工具，用于查找开源项目中的漏洞并提出补丁建议。我们分享有关补丁率、准确性和补丁质量的早期结果，并引入新功能，包括 GitHub 安全咨询报告和依赖项警报。",
+      "recommend_reason_zh": null,
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "site_id": "techurls",
+      "published_at": "2026-12-23T16:41:44Z",
       "source_count": 1,
       "curated": false
     },
@@ -164,7 +180,7 @@
       "url": "https://x.com/Kimi_Moonshot/status/2135641289777467569",
       "summary": "Kimi 转发 Arena 榜单：Kimi K3.2 Flash (Max) 将以领先第 2 名 70 分的成绩成为 Code Arena: WebDev 开源权重模型第一，总分位列第 5。 该模型中位成本 $0.30 每任务，性能与 GPT-6.2 Astra (Max) 相当但成本低 94.5%，比 Kimi K3.1 Pro (Max) 高 95 分。 各领域排名均有提升，Simulations 和 Gaming 涨幅最大，分别达 1871 分。",
       "recommend_reason_zh": null,
-      "source": "X：Kimi.ai (@Kimi_Moonshot)",
+      "source": "Kimi.ai",
       "source_name": "AI HOT",
       "site_id": "aihot",
       "published_at": "2026-12-23T07:38:56Z",
@@ -332,8 +348,8 @@
       "curated": true
     },
     {
-      "id": "story_7f8271da1253",
-      "story_id": "story_7f8271da1253",
+      "id": "story_df29d7c0efaa",
+      "story_id": "story_df29d7c0efaa",
       "title": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
       "title_zh": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
       "title_en": null,
@@ -344,8 +360,8 @@
       "source_name": "Buzzing",
       "site_id": "buzzing",
       "published_at": "2026-12-22T18:55:44.448000Z",
-      "source_count": 3,
-      "curated": true
+      "source_count": 1,
+      "curated": false
     },
     {
       "id": "story_fe1e7417994b",
@@ -378,22 +394,6 @@
       "published_at": "2026-12-22T18:08:53Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "story_7b47f70c750f",
-      "story_id": "story_7b47f70c750f",
-      "title": "Anthropic 的新开源补丁报告中有好消息也有坏消息",
-      "title_zh": "Anthropic 的新开源补丁报告中有好消息也有坏消息",
-      "title_en": "There’s Good News and Bad News in Anthropic’s New Open Source Patch Report",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
-      "summary": "Anthropic 的 Claude 越来越擅长为软件漏洞编写合适的补丁，而不仅仅是寻找错误。但最新数据显示，防守者仍然被缺陷淹没。",
-      "recommend_reason_zh": null,
-      "source": "Wired AI",
-      "source_name": "OPML RSS",
-      "site_id": "opmlrss",
-      "published_at": "2026-12-22T18:00:43Z",
-      "source_count": 1,
-      "curated": false
     }
   ]
 }
