@@ -3,13 +3,13 @@
   "name": "模型发布",
   "description": "新模型的发布、开源与迭代：旗舰更新、权重放出、性能与价格变化。",
   "group": "tech",
-  "item_count": 10,
-  "listed_count": 10,
-  "recent_item_count": 10,
+  "item_count": 8,
+  "listed_count": 8,
+  "recent_item_count": 8,
   "latest_title": "Kimi K3.2 Flash (Max) 登顶 Code Arena: WebDev 开源权重榜，总榜第 5",
   "latest_published_at": "2026-12-23T07:38:56Z",
   "items_url": "data/topics/model-releases.json",
-  "generated_at": "2026-12-23T09:26:56.553086Z",
+  "generated_at": "2026-12-23T10:27:54.072423Z",
   "items": [
     {
       "id": "story_89239db212fc",
@@ -137,38 +137,6 @@
       "site_id": "aihot",
       "published_at": "2026-12-23T01:45:04Z",
       "source_count": 2,
-      "curated": true
-    },
-    {
-      "id": "story_c137dc49ccf4",
-      "story_id": "story_c137dc49ccf4",
-      "title": "inclusionAI 发布 UniMerge-Qwen3.5-2B-General-10in1 合并模型",
-      "title_zh": "inclusionAI 发布 UniMerge-Qwen3.5-2B-General-10in1 合并模型",
-      "title_en": "inclusionAI/Uni-Merge-Qwen3.5-2B-General-10in1",
-      "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-2B-General-10in1",
-      "summary": "inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-2B-General-10in1，用免训练的 CADS-Flow 将基于 Qwen3.5-2B 的 10 个开源专家模型（5 个 LLM + 5 个 MLLM）合并为单个 bfloat16 权重。",
-      "recommend_reason_zh": null,
-      "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-22T09:36:07Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_10d12c196167",
-      "story_id": "story_10d12c196167",
-      "title": "inclusionAI 发布 UniMerge-Qwen3.5-4B-General-10in1 合并模型",
-      "title_zh": "inclusionAI 发布 UniMerge-Qwen3.5-4B-General-10in1 合并模型",
-      "title_en": "inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1",
-      "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-General-10in1",
-      "summary": "inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-4B-General-10in1，以 Qwen3.5-4B 为基座，用免训练的 CADS-Flow 将 10 个开源专家模型（5 个 LLM + 5 个 MLLM）合并为单个 bfloat16 checkpoint。",
-      "recommend_reason_zh": null,
-      "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-22T09:36:05Z",
-      "source_count": 1,
       "curated": true
     }
   ]
