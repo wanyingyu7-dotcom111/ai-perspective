@@ -3,13 +3,13 @@
   "name": "模型发布",
   "description": "新模型的发布、开源与迭代：旗舰更新、权重放出、性能与价格变化。",
   "group": "tech",
-  "item_count": 10,
-  "listed_count": 10,
-  "recent_item_count": 10,
+  "item_count": 12,
+  "listed_count": 12,
+  "recent_item_count": 12,
   "latest_title": "[程序员] 暴论：以后的 AI 模型发布，可能和软件更新一样周更甚者日更",
   "latest_published_at": "2026-12-23T10:34:48Z",
   "items_url": "data/topics/model-releases.json",
-  "generated_at": "2026-12-23T13:04:58.675978Z",
+  "generated_at": "2026-12-23T14:23:52.590999Z",
   "items": [
     {
       "id": "story_74e524871157",
@@ -42,6 +42,22 @@
       "published_at": "2026-12-23T10:27:54.072423Z",
       "source_count": 1,
       "curated": false
+    },
+    {
+      "id": "story_15e3d090e8a4",
+      "story_id": "story_15e3d090e8a4",
+      "title": "Pydantic AI 如何为智能体选择合适的大语言模型",
+      "title_zh": "Pydantic AI 如何为智能体选择合适的大语言模型",
+      "title_en": "How to choose the right LLM for your AI agent",
+      "url": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents",
+      "summary": "Pydantic AI 发布模型注册表，收录 264 个模型，其中 57 个完成其六项 Agent 基准，含价格、供应商、示例代码和自己运行得到的得分。",
+      "recommend_reason_zh": null,
+      "source": "Pydantic AI 官方文章",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-23T09:00:00Z",
+      "source_count": 1,
+      "curated": true
     },
     {
       "id": "story_89239db212fc",
@@ -169,6 +185,22 @@
       "site_id": "aihot",
       "published_at": "2026-12-23T01:45:04Z",
       "source_count": 2,
+      "curated": true
+    },
+    {
+      "id": "story_7460b28150b4",
+      "story_id": "story_7460b28150b4",
+      "title": "vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解",
+      "title_zh": "vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解",
+      "title_en": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+      "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+      "summary": "vLLM 宣布 Day-0 支持 Z.ai 新发布的多模态 MoE 模型 GLM-5.4，总参数 754B、每 token 激活约 32B，上下文 1M token。",
+      "recommend_reason_zh": null,
+      "source": "vLLM Blog",
+      "source_name": "vLLM Blog",
+      "site_id": "official_ai",
+      "published_at": "2026-12-23T00:00:00Z",
+      "source_count": 1,
       "curated": true
     }
   ]
