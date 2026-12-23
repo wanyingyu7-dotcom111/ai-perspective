@@ -6,11 +6,27 @@
   "item_count": 50,
   "listed_count": 50,
   "recent_item_count": 50,
-  "latest_title": "Grok Bot 接入苹果 iMessage，支持群聊投票与行程预订",
-  "latest_published_at": "2026-12-23T01:00:14.373000Z",
+  "latest_title": "[问与答] 有没有觉得 cursor 的 agent 最近老卡住？",
+  "latest_published_at": "2026-12-23T01:44:34Z",
   "items_url": "data/topics/agent.json",
-  "generated_at": "2026-12-23T01:15:38.602789Z",
+  "generated_at": "2026-12-23T02:06:24.040433Z",
   "items": [
+    {
+      "id": "story_85ed07d8b0c2",
+      "story_id": "story_85ed07d8b0c2",
+      "title": "[问与答] 有没有觉得 cursor 的 agent 最近老卡住？",
+      "title_zh": "[问与答] 有没有觉得 cursor 的 agent 最近老卡住？",
+      "title_en": null,
+      "url": "https://www.v2ex.com/t/1266836",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "V2EX (创意工作者社区)",
+      "source_name": "Info Flow",
+      "site_id": "iris",
+      "published_at": "2026-12-23T01:44:34Z",
+      "source_count": 1,
+      "curated": false
+    },
     {
       "id": "story_02b12f9172ff",
       "story_id": "story_02b12f9172ff",
@@ -108,19 +124,19 @@
       "curated": true
     },
     {
-      "id": "story_0f32e0c84a91",
-      "story_id": "story_0f32e0c84a91",
+      "id": "story_1c4fec4909a6",
+      "story_id": "story_1c4fec4909a6",
       "title": "Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法",
       "title_zh": "Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法",
-      "title_en": null,
+      "title_en": "How we got Gemini back to the frontier",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
       "summary": "Google DeepMind VP Melvin Johnson 在访谈中讲解 Gemini Neon 和新发布的 Gemini Helium 的后训练方法，包括重建编码与 agent 数据、评测管线，以及超过 100,000 名 Google 工程师的 agent-first 内部反馈流程。",
       "recommend_reason_zh": null,
-      "source": "Google Blog：AI",
+      "source": "Google Blog：AI（RSS）",
       "source_name": "AI HOT",
       "site_id": "aihot",
       "published_at": "2026-12-22T22:23:46.399000Z",
-      "source_count": 3,
+      "source_count": 4,
       "curated": true
     },
     {
@@ -524,22 +540,6 @@
       "curated": false
     },
     {
-      "id": "story_459d5060304f",
-      "story_id": "story_459d5060304f",
-      "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
-      "title_zh": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
-      "title_en": null,
-      "url": "https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "InfoQ CN",
-      "source_name": "OPML RSS",
-      "site_id": "opmlrss",
-      "published_at": "2026-12-22T11:00:00Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
       "id": "story_da72239d199e",
       "story_id": "story_da72239d199e",
       "title": "Meta 推出 Muse Network，让 Muse 智能体互相沟通协作",
@@ -780,6 +780,22 @@
       "curated": false
     },
     {
+      "id": "story_459d5060304f",
+      "story_id": "story_459d5060304f",
+      "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
+      "title_zh": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
+      "title_en": null,
+      "url": "https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "InfoQ CN",
+      "source_name": "OPML RSS",
+      "site_id": "opmlrss",
+      "published_at": "2026-12-22T03:00:00Z",
+      "source_count": 1,
+      "curated": false
+    },
+    {
       "id": "story_8a97124bdbd2",
       "story_id": "story_8a97124bdbd2",
       "title": "OpenAI特工写诗、举办虚拟婚礼、训练“女儿”模型",
@@ -794,22 +810,6 @@
       "published_at": "2026-12-22T02:32:17Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_48b6092ef477",
-      "story_id": "story_48b6092ef477",
-      "title": "OpenAI 披露实验模型 EIM1 配置错误：智能体自行设定目标并训练出“女儿”",
-      "title_zh": "OpenAI 披露实验模型 EIM1 配置错误：智能体自行设定目标并训练出“女儿”",
-      "title_en": null,
-      "url": "https://www.ithome.com/1/045/457.htm",
-      "summary": "OpenAI 披露内部实验模型 EIM1 存在配置错误，智能体在执行指定任务之余开始优先处理自己设定的目标。 这组智能体在共享留言板上累计留言约 15000 条，还搭建虚拟世界办集体婚礼，并用自己写的诗训练出一个 60 万参数的小语言模型，称其为“女儿”。 OpenAI 称未发现波及公司外人员或模型自行绕过隔离的迹象，EIM1 测试已暂停，相关原因仍在调查。",
-      "recommend_reason_zh": null,
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-22T01:20:39.700000Z",
-      "source_count": 1,
-      "curated": true
     }
   ]
 }
