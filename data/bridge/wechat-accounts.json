@@ -428,7 +428,7 @@
         "title": "HappyWan 4K、HDR 发布，来千问AI平台体验",
         "account_name": "通义实验室",
         "published": "2026-12-17T04:22:00Z",
-        "verified_at": "2026-12-23T04:57:57.287073Z",
+        "verified_at": "2026-12-23T06:17:14.902251Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/HR1bdnHNxNe48HyYfoLv9w",
         "account_id": "MzkxMTYyMTAzNA=="
@@ -439,7 +439,7 @@
         "title": "给Qwen4派活，赢Token奖励和曝光扶持！🎉",
         "account_name": "通义实验室",
         "published": "2026-12-16T11:11:00Z",
-        "verified_at": "2026-12-23T04:57:57.287073Z",
+        "verified_at": "2026-12-23T06:17:14.902251Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/PLj8bF688LVFVpqnil4TQA",
         "account_id": "MzkxMTYyMTAzNA=="
@@ -1461,6 +1461,16 @@
     ],
     "jd": [
       {
+        "url": "https://mp.weixin.qq.com/s/Mg6v-C378pwkKB110K3fbA",
+        "title": "京东灵境AIGC邀你用AI拍年味，赢五粮液、iPhone、大疆！",
+        "account_name": "京东JoyAI",
+        "published": "2026-12-23T03:03:00Z",
+        "verified_at": "2026-12-23T06:17:14.902251Z",
+        "account_verified": true,
+        "evidence_url": "https://mp.weixin.qq.com/s/Mg6v-C378pwkKB110K3fbA",
+        "account_id": "MzU0MjU0MDMzMw=="
+      },
+      {
         "url": "https://mp.weixin.qq.com/s/fGtjMt5dexM-W-iJV4bpSg",
         "title": "京东JoyAI×Rokid 全球开发者大赛「眼界大开奖」邀你参加！",
         "account_name": "京东JoyAI",
@@ -1753,194 +1763,26 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-23T04:57:57.287073Z",
+    "at": "2026-12-23T06:17:14.902251Z",
     "ok": false,
-    "searched_accounts": 11,
-    "candidates": 69,
-    "verified": 43,
+    "searched_accounts": 56,
+    "candidates": 165,
+    "verified": 3,
     "added": 1,
     "covered_companies": 16,
     "covered_accounts": 21,
     "errors": [
       {
-        "error": "search_backend_unavailable",
-        "account_name": "DeepSeek"
+        "error": "blocked_or_missing_article_metadata",
+        "account_name": "百度智能云",
+        "previously_verified": false,
+        "archive_error": "http_404"
       },
       {
-        "error": "search_backend_unavailable",
-        "account_name": "Kimi"
+        "error": "aihot_http_522"
       },
       {
-        "error": "search_backend_unavailable",
-        "account_name": "Kimi K3"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "Kimi智能助手"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "MiniMax"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "MiniMax稀宇科技"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "Moonshot AI"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "QBot"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "Qoder"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "京东JoyAI"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "千问办公"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "可灵AI"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "夸克"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "小红书技术"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "支付宝"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "支付宝阿宝"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "文心一言"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "昆仑万维"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "智谱"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "智谱AI"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "智谱清言"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "月之暗面"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "月之暗面 Kimi"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "深度求索"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "灵光"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "灵光App"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "生数科技"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "百度"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "百度文心"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "百度智能云"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "腾讯AI"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "腾讯元宝"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "腾讯混元"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "腾讯研究院"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "腾讯科技"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "蚂蚁技术AntTech"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "蚂蚁百灵"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "蚂蚁阿福"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "蚂蚁集团"
-      },
-      {
-        "error": "search_rate_limited",
-        "account_name": "通义千问"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "钉钉"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "阿宝"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "阿福"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "阿里云"
-      },
-      {
-        "error": "search_backend_unavailable",
-        "account_name": "龙猫LongCat"
+        "error": "aihot_http_522"
       }
     ],
     "checks_by_account": {
@@ -1948,95 +1790,182 @@
         "candidates": 3,
         "rejected": 3
       },
-      "DeepSeek": {},
-      "Kimi": {},
-      "Kimi K3": {},
-      "Kimi智能助手": {},
+      "DeepSeek": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "Kimi": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "Kimi K3": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "Kimi智能助手": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "MiniMax": {
-        "candidates": 2,
-        "verified": 2
+        "candidates": 3,
+        "rejected": 3
       },
-      "MiniMax稀宇科技": {},
-      "Moonshot AI": {},
-      "QBot": {},
-      "Qoder": {},
-      "京东JoyAI": {},
+      "MiniMax稀宇科技": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "Moonshot AI": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "QBot": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "Qoder": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "京东JoyAI": {
+        "candidates": 4,
+        "verified": 1,
+        "rejected": 3
+      },
       "千问APP": {
-        "candidates": 10,
-        "verified": 8,
-        "rejected": 2
+        "candidates": 3,
+        "rejected": 3
       },
-      "千问办公": {},
+      "千问办公": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "可灵AI": {
-        "candidates": 1,
-        "verified": 1
+        "candidates": 3,
+        "rejected": 3
       },
-      "夸克": {},
+      "夸克": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "字节跳动": {
         "candidates": 3,
         "rejected": 3
       },
       "小红书技术": {
         "candidates": 3,
-        "verified": 3
+        "rejected": 3
       },
       "扣子": {
         "candidates": 3,
         "rejected": 3
       },
-      "支付宝": {},
-      "支付宝阿宝": {},
-      "文心一言": {},
+      "支付宝": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "支付宝阿宝": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "文心一言": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "昆仑万维": {
         "candidates": 3,
-        "verified": 3
+        "rejected": 3
       },
-      "智谱": {},
-      "智谱AI": {},
-      "智谱清言": {},
+      "智谱": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "智谱AI": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "智谱清言": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "月之暗面": {
-        "candidates": 1,
-        "verified": 1
+        "candidates": 3,
+        "rejected": 3
       },
-      "月之暗面 Kimi": {},
-      "深度求索": {},
+      "月之暗面 Kimi": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "深度求索": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "火山引擎": {
-        "candidates": 11,
-        "verified": 11
+        "candidates": 3,
+        "rejected": 3
       },
-      "灵光": {},
-      "灵光App": {},
+      "灵光": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "灵光App": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "生数科技": {
-        "candidates": 1,
-        "verified": 1
+        "candidates": 3,
+        "rejected": 3
       },
-      "百度": {},
-      "百度文心": {},
+      "百度": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "百度文心": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "百度智能云": {
         "candidates": 3,
-        "verified": 3
+        "failed": 1,
+        "rejected": 2
       },
-      "腾讯AI": {},
+      "腾讯AI": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "腾讯元宝": {
-        "candidates": 2,
-        "verified": 2
+        "candidates": 3,
+        "rejected": 3
       },
       "腾讯混元": {
-        "candidates": 2,
-        "verified": 2
+        "candidates": 3,
+        "rejected": 3
       },
-      "腾讯研究院": {},
-      "腾讯科技": {},
-      "蚂蚁技术AntTech": {},
+      "腾讯研究院": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "腾讯科技": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "蚂蚁技术AntTech": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "蚂蚁百灵": {
-        "candidates": 2,
-        "verified": 2
+        "candidates": 3,
+        "rejected": 3
       },
-      "蚂蚁阿福": {},
-      "蚂蚁集团": {},
+      "蚂蚁阿福": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "蚂蚁集团": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "豆包": {
-        "candidates": 4,
-        "verified": 1,
+        "candidates": 3,
         "rejected": 3
       },
       "豆包大模型团队": {
@@ -2054,24 +1983,36 @@
         "verified": 2,
         "rejected": 3
       },
-      "钉钉": {},
-      "阿宝": {},
-      "阿福": {},
-      "阿里云": {},
+      "钉钉": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "阿宝": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "阿福": {
+        "candidates": 3,
+        "rejected": 3
+      },
+      "阿里云": {
+        "candidates": 3,
+        "rejected": 3
+      },
       "飞书": {
         "candidates": 3,
         "rejected": 3
       },
       "龙猫LongCat": {
-        "candidates": 1,
-        "verified": 1
+        "candidates": 3,
+        "rejected": 3
       }
     },
     "collector": "public_search",
-    "recent_24h": 9,
-    "rejected": 26,
+    "recent_24h": 8,
+    "rejected": 161,
     "rejection_counts": {
-      "account_mismatch": 26
+      "account_mismatch": 161
     },
     "collection_state": "partial",
     "pilot_recent_7d": {
