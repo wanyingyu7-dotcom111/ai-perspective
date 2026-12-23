@@ -4,52 +4,52 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-23T14:23:52.590999Z",
+  "generated_at": "2026-12-23T15:13:25.693919Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23"
   ],
-  "story_count": 1807,
-  "unique_story_count": 1798,
+  "story_count": 1812,
+  "unique_story_count": 1809,
   "counts": {
     "by_company_topic": {
-      "anthropic": 414,
+      "anthropic": 415,
       "apple": 7,
       "cursor": 11,
       "deepseek": 32,
       "doubao": 14,
-      "google-gemini": 140,
+      "google-gemini": 139,
       "huggingface": 18,
       "hunyuan": 3,
       "kimi": 20,
       "meta-llama": 7,
       "microsoft": 23,
       "minimax": 9,
-      "nvidia": 41,
-      "openai": 306,
+      "nvidia": 42,
+      "openai": 305,
       "openrouter": 21,
       "perplexity": 16,
       "qwen": 14,
       "xai": 30,
-      "zhipu": 1
+      "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 333,
-      "monetization": 63,
+      "agent-ecosystem": 335,
+      "monetization": 64,
       "product-entry": 33,
       "workplace": 38
     },
     "by_importance_label": {
-      "值得关注": 1447,
-      "多源热议": 41,
+      "值得关注": 1450,
+      "多源热议": 42,
       "官方更新": 160,
-      "行业动态": 159
+      "行业动态": 160
     },
     "by_source_count_bucket": {
-      "1": 1679,
+      "1": 1683,
       "2": 84,
-      "3+": 44
+      "3+": 45
     }
   },
   "top_stories": [
@@ -114,7 +114,7 @@
       "story_id": "story_728e9c1540e3",
       "title": "Codex CLI 0.180.0",
       "url": "https://developers.openai.com/codex/changelog",
-      "importance_score": 0.8322,
+      "importance_score": 0.8305,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -137,19 +137,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_3c8121246644",
-      "title": "Cloudflare 复盘 AI 智能体驱动的网络攻击与防御经验 / Lessons from the front lines: Defending against AI-powered cyber attacks",
-      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
-      "importance_score": 0.8275,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_0714f785d91a",
       "title": "Meta 推出 Muse Network，让个人 Muse 智能体之间协作完成共享事务 / Muse Network: Connect Your Muses and Get More Done Together",
       "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together",
@@ -160,6 +147,19 @@
       "company_topics": [
         "meta-llama"
       ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_3c8121246644",
+      "title": "Cloudflare 复盘 AI 智能体驱动的网络攻击与防御经验 / Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "importance_score": 0.8259,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
       ]
@@ -234,65 +234,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_9c520b5c6a5f",
-      "title": "使用 HappyWan 编辑 Git 等 AI 视频：从挑选到合并 / HappyWan으로 AI 영상을 Git처럼 수정하기: cherry-pick부터 merge까지",
-      "url": "https://www.alibabacloud.com/blog/happywan%EC%9C%BC%EB%A1%9C-ai-%EC%98%81%EC%83%81%EC%9D%84-git%EC%B2%98%EB%9F%BC-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-cherry-pick%EB%B6%80%ED%84%B0-merge%EA%B9%8C%EC%A7%80_603925",
-      "importance_score": 0.8162,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_393b08e8c545",
-      "title": "用于 AI 视频的 Git：使用 HappyWan 进行挑选和合并编辑 / Git for AI Video: Cherry-Picking and Merging Edits with HappyWan",
-      "url": "https://www.alibabacloud.com/blog/git-for-ai-video-cherry-picking-and-merging-edits-with-happywan_603926",
-      "importance_score": 0.8162,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_31523f63cb25",
-      "title": "阿里云AI网关如何演进：从连接模型到治理企业AI调用 / How Alibaba Cloud AI Gateway Is Evolving: From Connecting Models to Governing Enterprise AI Calls",
-      "url": "https://www.alibabacloud.com/blog/how-alibaba-cloud-ai-gateway-is-evolving-from-connecting-models-to-governing-enterprise-ai-calls_603927",
-      "importance_score": 0.8162,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_b04e3d65ab19",
-      "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "importance_score": 0.816,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_89d7cff8eb51",
-      "title": "Cloudflare 推出 Autonomous WAF：跨请求识别智能体攻击模式 / Introducing Autonomous WAF: The attack is in the pattern",
-      "url": "https://blog.cloudflare.com/autonomous-waf",
-      "importance_score": 0.8157,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_45ed68f672be",
       "title": "AI 毛利率：如何在功能发布之前计算它 / AI Gross Margin: How to Calculate It Before Your Feature Ships",
       "url": "https://www.alibabacloud.com/blog/ai-gross-margin-how-to-calculate-it-before-your-feature-ships_603920",
@@ -300,6 +241,17 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_9c520b5c6a5f",
+      "title": "使用 HappyWan 编辑 Git 等 AI 视频：从挑选到合并 / HappyWan으로 AI 영상을 Git처럼 수정하기: cherry-pick부터 merge까지",
+      "url": "https://www.alibabacloud.com/blog/happywan%EC%9C%BC%EB%A1%9C-ai-%EC%98%81%EC%83%81%EC%9D%84-git%EC%B2%98%EB%9F%BC-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-cherry-pick%EB%B6%80%ED%84%B0-merge%EA%B9%8C%EC%A7%80_603925",
+      "importance_score": 0.8145,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
       "company_topics": [],
       "lens_topics": []
     },
@@ -315,6 +267,54 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_393b08e8c545",
+      "title": "用于 AI 视频的 Git：使用 HappyWan 进行挑选和合并编辑 / Git for AI Video: Cherry-Picking and Merging Edits with HappyWan",
+      "url": "https://www.alibabacloud.com/blog/git-for-ai-video-cherry-picking-and-merging-edits-with-happywan_603926",
+      "importance_score": 0.8145,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_31523f63cb25",
+      "title": "阿里云AI网关如何演进：从连接模型到治理企业AI调用 / How Alibaba Cloud AI Gateway Is Evolving: From Connecting Models to Governing Enterprise AI Calls",
+      "url": "https://www.alibabacloud.com/blog/how-alibaba-cloud-ai-gateway-is-evolving-from-connecting-models-to-governing-enterprise-ai-calls_603927",
+      "importance_score": 0.8145,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_b04e3d65ab19",
+      "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "importance_score": 0.8144,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_89d7cff8eb51",
+      "title": "Cloudflare 推出 Autonomous WAF：跨请求识别智能体攻击模式 / Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf",
+      "importance_score": 0.8141,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_4d0e90f71a43",
       "title": "Liquid AI 发布 LFM3-DFlash2 投机解码草稿模型，端侧解码最高提速 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -326,36 +326,6 @@
         "huggingface"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_a6ec51740ca9",
-      "title": "千问办公客户端更新：千问办公 2.9.0",
-      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月23日-2",
-      "importance_score": 0.8102,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_5aedbaa6ae66",
-      "title": "千问办公客户端更新：千问办公 2.9.1",
-      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月23日",
-      "importance_score": 0.8102,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
     },
     {
       "story_id": "story_c4a92aa32d76",
@@ -387,16 +357,33 @@
       ]
     },
     {
-      "story_id": "story_4c8fa774ae84",
-      "title": "如何与 LangSmith 一起建立公司编码代理 / How to Build a Company Coding Agent with LangSmith",
-      "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
-      "importance_score": 0.808,
+      "story_id": "story_a6ec51740ca9",
+      "title": "千问办公客户端更新：千问办公 2.9.0",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月23日-2",
+      "importance_score": 0.8085,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
-      "company_topics": [],
+      "company_topics": [
+        "qwen"
+      ],
       "lens_topics": [
-        "agent-ecosystem"
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_5aedbaa6ae66",
+      "title": "千问办公客户端更新：千问办公 2.9.1",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月23日",
+      "importance_score": 0.8085,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": [
+        "workplace"
       ]
     },
     {
@@ -425,6 +412,19 @@
         "doubao"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_4c8fa774ae84",
+      "title": "如何与 LangSmith 一起建立公司编码代理 / How to Build a Company Coding Agent with LangSmith",
+      "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+      "importance_score": 0.8063,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_51ad10d0e999",
@@ -477,19 +477,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_7b19ab20e3ef",
-      "title": "从“会用”到“离不开”：当智能体走进产业深水区",
-      "url": "https://mp.weixin.qq.com/s/jwe-fGABndXGRifAF4d2fg",
-      "importance_score": 0.7979,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_2a347e5e91a9",
       "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
@@ -514,6 +501,19 @@
       "archive_date": "2026-12-22",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_7b19ab20e3ef",
+      "title": "从“会用”到“离不开”：当智能体走进产业深水区",
+      "url": "https://mp.weixin.qq.com/s/jwe-fGABndXGRifAF4d2fg",
+      "importance_score": 0.7958,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_574ed171a578",
@@ -554,7 +554,7 @@
       "story_id": "story_1e5478972e05",
       "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "importance_score": 0.7943,
+      "importance_score": 0.7927,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -567,7 +567,7 @@
       "story_id": "story_8aa882cb0e4f",
       "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
       "url": "https://www.ithome.com/1/046/031.htm",
-      "importance_score": 0.7925,
+      "importance_score": 0.7908,
       "importance_label": "行业动态",
       "source_count": 2,
       "archive_date": "2026-12-23",
