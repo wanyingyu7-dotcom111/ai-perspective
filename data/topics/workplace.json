@@ -3,13 +3,13 @@
   "name": "办公生产力与组织重构",
   "description": "AI 办公产品的进展，以及各家为 AI 做的组织与人事调整？",
   "group": "lens",
-  "item_count": 465,
+  "item_count": 463,
   "listed_count": 80,
   "recent_item_count": 80,
   "latest_title": "ChatGPT Dots 智能体新增跟踪会议功能",
   "latest_published_at": "2026-12-23T07:18:02.613000Z",
   "items_url": "data/topics/workplace.json",
-  "generated_at": "2026-12-23T10:27:54.072423Z",
+  "generated_at": "2026-12-23T12:00:24.625481Z",
   "items": [
     {
       "id": "story_c92485537b39",
@@ -152,6 +152,22 @@
       "source_name": "GitHub Changelog",
       "site_id": "official_ai",
       "published_at": "2026-12-21T14:43:59Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
+      "id": "762788d4f71e80da25c1edb38564d27e843fb2cf",
+      "story_id": null,
+      "title": "OpenBMB 介绍法律 AI 助手 Alkaid 的本地 OCR 工作流",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://x.com/OpenBMB/status/2135011783509484028",
+      "summary": "OpenBMB 介绍了面向法律从业者的桌面 AI 助手 Alkaid，它把 PDF、扫描件和拍摄页面整理成可检索的本地知识库，答案可回溯到原文。在 macOS 上先用 Apple Vision OCR，表格合计不符时再调用 MiniCPM-OCR 1.0 GGUF Q8_0 增强识别；作者测试中 13 页有 3 页进入增强识别，共耗时 82 秒。",
+      "recommend_reason_zh": null,
+      "source": "X：面壁智能 OpenBMB (@OpenBMB)",
+      "source_name": "X：面壁智能 OpenBMB (@OpenBMB)",
+      "site_id": "aihot",
+      "published_at": "2026-12-21T13:57:30Z",
       "source_count": 1,
       "curated": true
     },
@@ -1272,22 +1288,6 @@
       "source_name": "X：Google (@Google)",
       "site_id": "aihot",
       "published_at": "2026-12-09T17:44:55Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-      "story_id": null,
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "summary": "IBM 介绍其开源智能体框架 CUGA 新增的 Events 与 Channels 能力，让智能体不再等待对话输入，而可由 CRON 定时、webhook 推送（42 个内置触发器）、POLL 轮询或用户提问唤醒，并把结果发回 Discord、Slack、Telegram、WhatsApp 等聊天应用。",
-      "recommend_reason_zh": null,
-      "source": "Hugging Face Blog",
-      "source_name": "Hugging Face Blog",
-      "site_id": "official_ai",
-      "published_at": "2026-12-09T17:04:49Z",
       "source_count": 1,
       "curated": true
     }
