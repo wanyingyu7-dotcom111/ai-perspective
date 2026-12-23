@@ -4,49 +4,49 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-23T06:30:46.044019Z",
+  "generated_at": "2026-12-23T07:46:22.402328Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23"
   ],
-  "story_count": 1836,
-  "unique_story_count": 1680,
+  "story_count": 1849,
+  "unique_story_count": 1715,
   "counts": {
     "by_company_topic": {
-      "anthropic": 422,
+      "anthropic": 424,
       "apple": 6,
       "cursor": 11,
-      "deepseek": 32,
+      "deepseek": 31,
       "doubao": 14,
       "google-gemini": 144,
-      "huggingface": 15,
+      "huggingface": 21,
       "hunyuan": 3,
-      "kimi": 19,
+      "kimi": 21,
       "meta-llama": 8,
       "microsoft": 21,
       "minimax": 9,
       "nvidia": 40,
-      "openai": 304,
-      "openrouter": 20,
+      "openai": 308,
+      "openrouter": 21,
       "perplexity": 17,
-      "qwen": 12,
-      "xai": 29
+      "qwen": 18,
+      "xai": 30
     },
     "by_lens_topic": {
-      "agent-ecosystem": 332,
-      "monetization": 67,
+      "agent-ecosystem": 334,
+      "monetization": 65,
       "product-entry": 33,
-      "workplace": 36
+      "workplace": 38
     },
     "by_importance_label": {
-      "值得关注": 1472,
+      "值得关注": 1483,
       "多源热议": 41,
-      "官方更新": 162,
-      "行业动态": 161
+      "官方更新": 163,
+      "行业动态": 162
     },
     "by_source_count_bucket": {
-      "1": 1711,
+      "1": 1724,
       "2": 80,
       "3+": 45
     }
@@ -113,7 +113,7 @@
       "story_id": "story_728e9c1540e3",
       "title": "Codex CLI 0.180.0",
       "url": "https://developers.openai.com/codex/changelog",
-      "importance_score": 0.8498,
+      "importance_score": 0.8469,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -126,7 +126,7 @@
       "story_id": "story_3c8121246644",
       "title": "Cloudflare 复盘 AI 智能体驱动的网络攻击与防御经验 / Lessons from the front lines: Defending against AI-powered cyber attacks",
       "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
-      "importance_score": 0.8435,
+      "importance_score": 0.8408,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-23",
@@ -139,7 +139,7 @@
       "story_id": "story_26c053e0fe47",
       "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
       "url": "https://openai.com/index/openai-safety-cases-update",
-      "importance_score": 0.8348,
+      "importance_score": 0.8323,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-23",
@@ -152,7 +152,7 @@
       "story_id": "story_9c520b5c6a5f",
       "title": "使用 HappyWan 编辑 Git 等 AI 视频：从挑选到合并 / HappyWan으로 AI 영상을 Git처럼 수정하기: cherry-pick부터 merge까지",
       "url": "https://www.alibabacloud.com/blog/happywan%EC%9C%BC%EB%A1%9C-ai-%EC%98%81%EC%83%81%EC%9D%84-git%EC%B2%98%EB%9F%BC-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-cherry-pick%EB%B6%80%ED%84%B0-merge%EA%B9%8C%EC%A7%80_603925",
-      "importance_score": 0.8338,
+      "importance_score": 0.8309,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -163,7 +163,7 @@
       "story_id": "story_393b08e8c545",
       "title": "用于 AI 视频的 Git：使用 HappyWan 进行挑选和合并编辑 / Git for AI Video: Cherry-Picking and Merging Edits with HappyWan",
       "url": "https://www.alibabacloud.com/blog/git-for-ai-video-cherry-picking-and-merging-edits-with-happywan_603926",
-      "importance_score": 0.8338,
+      "importance_score": 0.8309,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -174,7 +174,7 @@
       "story_id": "story_31523f63cb25",
       "title": "阿里云AI网关如何演进：从连接模型到治理企业AI调用 / How Alibaba Cloud AI Gateway Is Evolving: From Connecting Models to Governing Enterprise AI Calls",
       "url": "https://www.alibabacloud.com/blog/how-alibaba-cloud-ai-gateway-is-evolving-from-connecting-models-to-governing-enterprise-ai-calls_603927",
-      "importance_score": 0.8338,
+      "importance_score": 0.8309,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -182,23 +182,10 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_89d7cff8eb51",
-      "title": "Cloudflare 推出 Autonomous WAF：跨请求识别智能体攻击模式 / Introducing Autonomous WAF: The attack is in the pattern",
-      "url": "https://blog.cloudflare.com/autonomous-waf",
-      "importance_score": 0.8326,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_b04e3d65ab19",
       "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "importance_score": 0.8324,
+      "importance_score": 0.8297,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -206,6 +193,19 @@
         "openai"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_89d7cff8eb51",
+      "title": "Cloudflare 推出 Autonomous WAF：跨请求识别智能体攻击模式 / Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf",
+      "importance_score": 0.8297,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_71b0bffaf2a5",
@@ -219,36 +219,6 @@
         "openai"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_a6ec51740ca9",
-      "title": "千问办公客户端更新：千问办公 2.9.0",
-      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月23日-2",
-      "importance_score": 0.8278,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_5aedbaa6ae66",
-      "title": "千问办公客户端更新：千问办公 2.9.1",
-      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月23日",
-      "importance_score": 0.8278,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
     },
     {
       "story_id": "story_0714f785d91a",
@@ -277,16 +247,33 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_4c8fa774ae84",
-      "title": "如何与 LangSmith 一起建立公司编码代理 / How to Build a Company Coding Agent with LangSmith",
-      "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
-      "importance_score": 0.8254,
+      "story_id": "story_a6ec51740ca9",
+      "title": "千问办公客户端更新：千问办公 2.9.0",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月23日-2",
+      "importance_score": 0.8249,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
-      "company_topics": [],
+      "company_topics": [
+        "qwen"
+      ],
       "lens_topics": [
-        "agent-ecosystem"
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_5aedbaa6ae66",
+      "title": "千问办公客户端更新：千问办公 2.9.1",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月23日",
+      "importance_score": 0.8249,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": [
+        "workplace"
       ]
     },
     {
@@ -301,6 +288,19 @@
         "minimax"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_4c8fa774ae84",
+      "title": "如何与 LangSmith 一起建立公司编码代理 / How to Build a Company Coding Agent with LangSmith",
+      "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+      "importance_score": 0.8224,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_4cfd93707643",
@@ -383,32 +383,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_8aa882cb0e4f",
-      "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
-      "url": "https://www.ithome.com/1/046/031.htm",
-      "importance_score": 0.8103,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_1e5478972e05",
-      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "importance_score": 0.81,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_c4a92aa32d76",
       "title": "OpenAI 提议用 perplexity 给 AI 发展设限，研究者指出盲区",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
@@ -438,17 +412,6 @@
       ]
     },
     {
-      "story_id": "story_64248c4c7ab7",
-      "title": "使用 Comfy Tatami 和 Comfy for Unreal Engine 5 构建高度详细的世界 / Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
-      "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
-      "importance_score": 0.8081,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_d91f8f6530a3",
       "title": "Instinct 成为首个获准接入 Amazon 商品列表的 AI 智能体",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
@@ -459,6 +422,32 @@
       "company_topics": [],
       "lens_topics": [
         "product-entry",
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_8aa882cb0e4f",
+      "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
+      "url": "https://www.ithome.com/1/046/031.htm",
+      "importance_score": 0.8073,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_1e5478972e05",
+      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "importance_score": 0.8073,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
         "agent-ecosystem"
       ]
     },
@@ -487,10 +476,21 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_64248c4c7ab7",
+      "title": "使用 Comfy Tatami 和 Comfy for Unreal Engine 5 构建高度详细的世界 / Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
+      "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
+      "importance_score": 0.8054,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_097ab407a476",
       "title": "Gabry Ponte 谈技术、混音的力量以及与 Suno 的合作 / Gabry Ponte on technology, the power of the remix, and collaborating with Suno",
       "url": "https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix",
-      "importance_score": 0.8059,
+      "importance_score": 0.8031,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
