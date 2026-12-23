@@ -5,15 +5,31 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 18:02:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:51:52 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
-<title>事件驱动的工作流自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production</title>
-<link>https://blog.n8n.io/event-driven-workflow-automation</link>
-<guid isPermaLink="true">https://blog.n8n.io/event-driven-workflow-automation</guid>
-<description>Event-driven workflow automation reacts to events in the moment. Learn how it works, which patterns keep it reliable, and how to build it for production.（n8n Blog）</description>
+<title>超越预填充解码：通过 TEPD 分解扩展开放权重多模式LLM / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>
+<link>https://blog.cloudflare.com/tepd-disaggregation</link>
+<guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation</guid>
+<description>Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.（Cloudflare Blog）</description>
 <category>官方更新</category>
-<pubDate>Wed, 23 Dec 2026 16:44:01 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 20:11:04 +0000</pubDate>
+</item>
+<item>
+<title>将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production</title>
+<link>https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</link>
+<guid isPermaLink="true">https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production</guid>
+<description>A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.（LangChain Blog）</description>
+<category>官方更新</category>
+<pubDate>Wed, 23 Dec 2026 18:32:38 +0000</pubDate>
+</item>
+<item>
+<title>适用于每个数据堆栈的 12 个最佳数据转换工具 / 12 Best Data Transformation Tools for Every Data Stack</title>
+<link>https://blog.n8n.io/data-transformation-tools</link>
+<guid isPermaLink="true">https://blog.n8n.io/data-transformation-tools</guid>
+<description>Compare the best data transformation tools across warehouse-native ELT, data movement, enterprise ETL, big data, and workflow integrations to fit your stack.（n8n Blog）</description>
+<category>官方更新</category>
+<pubDate>Wed, 23 Dec 2026 19:05:04 +0000</pubDate>
 </item>
 <item>
 <title>Codex CLI 0.180.0</title>
@@ -22,6 +38,14 @@
 <description>OpenAI Codex Changelog</description>
 <category>官方更新</category>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>How current models misbehave</title>
+<link>https://www.langchain.com/blog/how-current-models-misbehave</link>
+<guid isPermaLink="true">https://www.langchain.com/blog/how-current-models-misbehave</guid>
+<description>We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.（LangChain Blog）</description>
+<category>官方更新</category>
+<pubDate>Wed, 23 Dec 2026 18:07:52 +0000</pubDate>
 </item>
 <item>
 <title>Animating worlds</title>
@@ -35,17 +59,17 @@
 <title>使用 HappyWan 编辑 Git 等 AI 视频：从挑选到合并 / HappyWan으로 AI 영상을 Git처럼 수정하기: cherry-pick부터 merge까지</title>
 <link>https://www.alibabacloud.com/blog/happywan%EC%9C%BC%EB%A1%9C-ai-%EC%98%81%EC%83%81%EC%9D%84-git%EC%B2%98%EB%9F%BC-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-cherry-pick%EB%B6%80%ED%84%B0-merge%EA%B9%8C%EC%A7%80_603925</link>
 <guid isPermaLink="true">https://www.alibabacloud.com/blog/happywan%EC%9C%BC%EB%A1%9C-ai-%EC%98%81%EC%83%81%EC%9D%84-git%EC%B2%98%EB%9F%BC-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-cherry-pick%EB%B6%80%ED%84%B0-merge%EA%B9%8C%EC%A7%80_603925</guid>
-<description>HappyWan으로 AI 영상을 Git처럼 수정하기: cherry-pick부터 merge까지 컵 하나를 바꾸려고 영상 10편을 다시 만들 필요는 없습니다. HappyWan으로 한 번 고친 장면을 cherry-pick으로 10개 언어에 옮기고, 충돌은 merge로 풀어 80개 버전을 만든 과정을 소개합니다. Hosung Kim December 23, 2026 266（Alibaba Cloud Blog）</description>
+<description>HappyWan으로 AI 영상을 Git처럼 수정하기: cherry-pick부터 merge까지 컵 하나를 바꾸려고 영상 10편을 다시 만들 필요는 없습니다. HappyWan으로 한 번 고친 장면을 cherry-pick으로 10개 언어에 옮기고, 충돌은 merge로 풀어 80개 버전을 만든 과정을 소개합니다. Hosung Kim December 23, 2026 294（Alibaba Cloud Blog）</description>
 <category>官方更新</category>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Cloudflare 推出 Autonomous WAF：跨请求识别智能体攻击模式 / Introducing Autonomous WAF: The attack is in the pattern</title>
-<link>https://blog.cloudflare.com/autonomous-waf</link>
-<guid isPermaLink="true">https://blog.cloudflare.com/autonomous-waf</guid>
-<description>AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.（Cloudflare Blog）</description>
+<title>Claude Code Projects 支持项目间互相发消息 / Claude Code Projects can now message each other.</title>
+<link>https://x.com/ClaudeDevs/status/2135828273934582250</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135828273934582250</guid>
+<description>Claude Code 宣布 Projects 现在可以互相发消息。每个项目有独立上下文，需要其他项目的信息时，只需让 Claude 向该项目发消息并把答案带回当前对话。该功能面向 Pro、Max 和 Ultra 用户开放。（X：Claude Devs (@ClaudeDevs)）</description>
 <category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 20:50:57 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 20:01:56 +0000</pubDate>
 </item>
 <item>
 <title>千问办公客户端更新：千问办公 2.9.0</title>
@@ -56,12 +80,20 @@
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>如何与 LangSmith 一起建立公司编码代理 / How to Build a Company Coding Agent with LangSmith</title>
-<link>https://www.langchain.com/blog/how-to-build-a-company-coding-agent</link>
-<guid isPermaLink="true">https://www.langchain.com/blog/how-to-build-a-company-coding-agent</guid>
-<description>A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.（LangChain Blog）</description>
+<title>SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响</title>
+<link>https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war</link>
+<guid isPermaLink="true">https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war</guid>
+<description>SemiAnalysis 深度分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过、众议院 12 月 21 日以 331-0 通过，内容涵盖 MATCH、BLADE、"Super RASA"、AI OVERWATCH、Chip Security Act 及 ECRA 罚则提高至 4 倍（约 1600 万美元）等条款。文章拆解了各条款对晶圆制造设备（WFE）厂商、光刻机存量维护许可、东南亚 GPU 云集群及 AI 模型蒸馏的限制，并给出历史贸易战对比与供应链影响评估。（SemiAnalysis）</description>
+<category>行业动态</category>
+<pubDate>Wed, 23 Dec 2026 14:03:11 +0000</pubDate>
+</item>
+<item>
+<title>事件驱动的工作流自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production</title>
+<link>https://blog.n8n.io/event-driven-workflow-automation</link>
+<guid isPermaLink="true">https://blog.n8n.io/event-driven-workflow-automation</guid>
+<description>Event-driven workflow automation reacts to events in the moment. Learn how it works, which patterns keep it reliable, and how to build it for production.（n8n Blog）</description>
 <category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 22:56:20 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 16:44:01 +0000</pubDate>
 </item>
 <item>
 <title>从“会用”到“离不开”：当智能体走进产业深水区</title>
@@ -80,30 +112,6 @@
 <pubDate>Wed, 23 Dec 2026 00:20:49 +0000</pubDate>
 </item>
 <item>
-<title>使用 Comfy Tatami 和 Comfy for Unreal Engine 5 构建高度详细的世界 / Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5</title>
-<link>https://blog.comfy.org/p/build-highly-detailed-worlds-with</link>
-<guid isPermaLink="true">https://blog.comfy.org/p/build-highly-detailed-worlds-with</guid>
-<description>Turn a prompt or a photo into an editable material in Unreal Engine 5.9, now on Windows and Apple Silicon Macs.（ComfyUI Official Blog）</description>
-<category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 19:46:30 +0000</pubDate>
-</item>
-<item>
-<title>Gabry Ponte 谈技术、混音的力量以及与 Suno 的合作 / Gabry Ponte on technology, the power of the remix, and collaborating with Suno</title>
-<link>https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix</link>
-<guid isPermaLink="true">https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix</guid>
-<description>Spotlights Gabry Ponte on technology, the power of the remix, and collaborating with Suno Gabry Ponte has spent three decades turning melodies into anthems. He believes the best tools can expand what artists can do, including AI. By Team Suno · Dec 22, 2026（Suno Blog）</description>
-<category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 18:45:00 +0000</pubDate>
-</item>
-<item>
-<title>SemiAnalysis 分析美国对华芯片出口管制升级与 S. 6088 法案影响</title>
-<link>https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war</link>
-<guid isPermaLink="true">https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war</guid>
-<description>SemiAnalysis 梳理美国对华芯片出口管制的密集升级：BIS 连续扩充实体清单并封堵远程访问漏洞，国会随后通过 S. 6088，打包 MATCH、BLADE、Super RASA 等多项限制条款，民事罚款上限从约 800 万美元升至约 1600 万美元。文章认为美国在芯片、晶圆厂、模型与数据四项 AI 要素上仍保持领先，现行管制已有效，新法案范围过宽且执行资源不足；同时评估中国可能以稀土、原材料及机器人出口管制等手段反制，并分析 MATCH 对 ASML 浸没式 DUV 设备销售与维护许可、中国现有 343 台 DUVi 设备、东南亚 GPU 云服务商及晶圆制造设备厂商营收的影响。（SemiAnalysis）</description>
-<category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 14:03:11 +0000</pubDate>
-</item>
-<item>
 <title>面向下一代基础模型架构，小红书 Dots 提出 SimpleHC！</title>
 <link>https://mp.weixin.qq.com/s/FroBSgkVEufYUUJaptAFEQ</link>
 <guid isPermaLink="true">https://mp.weixin.qq.com/s/FroBSgkVEufYUUJaptAFEQ</guid>
@@ -112,28 +120,20 @@
 <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
 </item>
 <item>
+<title>用于 AI 视频的 Git：使用 HappyWan 进行挑选和合并编辑 / Git for AI Video: Cherry-Picking and Merging Edits with HappyWan</title>
+<link>https://www.alibabacloud.com/blog/git-for-ai-video-cherry-picking-and-merging-edits-with-happywan_603926</link>
+<guid isPermaLink="true">https://www.alibabacloud.com/blog/git-for-ai-video-cherry-picking-and-merging-edits-with-happywan_603926</guid>
+<description>Git for AI Video: Cherry-Picking and Merging Edits with HappyWan Edit an AI video once with HappyWan, cherry-pick the change to 10 languages, and merge conflicts. 3 edits and 1 merge made 80 versions. Hosung Kim December 23, 2026 583（Alibaba Cloud Blog）</description>
+<category>官方更新</category>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型</title>
 <link>https://x.com/Zai_org/status/2135764857261838341</link>
 <guid isPermaLink="true">https://x.com/Zai_org/status/2135764857261838341</guid>
 <description>智谱 Z.ai 宣布 GLM-5.4 现已开放权重，这是其首个基于 Loop Transformer 架构的旗舰模型。模型支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署，权重发布在 https://huggingface.co/zai-org/GLM-5.4。（智谱 Z.ai）</description>
 <category>行业动态</category>
 <pubDate>Wed, 23 Dec 2026 15:49:57 +0000</pubDate>
-</item>
-<item>
-<title>借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
-<link>https://openai.com/index/chatgpt-financial-services-updates</link>
-<guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
-<description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.（OpenAI News）</description>
-<category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-</item>
-<item>
-<title>用于 AI 视频的 Git：使用 HappyWan 进行挑选和合并编辑 / Git for AI Video: Cherry-Picking and Merging Edits with HappyWan</title>
-<link>https://www.alibabacloud.com/blog/git-for-ai-video-cherry-picking-and-merging-edits-with-happywan_603926</link>
-<guid isPermaLink="true">https://www.alibabacloud.com/blog/git-for-ai-video-cherry-picking-and-merging-edits-with-happywan_603926</guid>
-<description>Git for AI Video: Cherry-Picking and Merging Edits with HappyWan Edit an AI video once with HappyWan, cherry-pick the change to 10 languages, and merge conflicts. 3 edits and 1 merge made 80 versions. Hosung Kim December 23, 2026 521（Alibaba Cloud Blog）</description>
-<category>官方更新</category>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic 员工转述公司内部由大规模多智能体系统承担主要工作</title>
@@ -160,12 +160,12 @@
 <pubDate>Wed, 23 Dec 2026 03:03:00 +0000</pubDate>
 </item>
 <item>
-<title>Kimi K3.2 Flash (Max) 登顶 Code Arena: WebDev 开源权重榜，总榜第 5</title>
-<link>https://x.com/Kimi_Moonshot/status/2135641289777467569</link>
-<guid isPermaLink="true">https://x.com/Kimi_Moonshot/status/2135641289777467569</guid>
-<description>Kimi 转发 Arena 榜单：Kimi K3.2 Flash (Max) 将以领先第 2 名 70 分的成绩成为 Code Arena: WebDev 开源权重模型第一，总分位列第 5。该模型中位成本 $0.30 每任务，性能与 GPT-6.2 Astra (Max) 相当但成本低 94.5%，比 Kimi K3.1 Pro (Max) 高 95 分。各领域排名均有提升，Simulations 和 Gaming 涨幅最大，分别达 1871 分。（Kimi.ai）</description>
+<title>Anthropic 为 Claude Opus 5.6 和 Sonnet 5.6 加装密码学安全限制，数学家称模型几乎无法用于研究 / Claude is refusing to do a ton of math now</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</link>
+<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</guid>
+<description>Anthropic 在发布 Claude Opus 5.6 和 Sonnet 5.6 后，对密码学、数论、复杂性理论、量子算法等方向的研究实施了“保守”的安全限制，并禁止模型协助预训练新模型。多位数学家反映，Opus 5.6 会拒绝大量与密码学无关的数学问题，在 MathArena 初步测试中有一半问题被直接拒答。Anthropic 称限制是有意从严，未来会减少误报并收窄范围，但未给出时间表。（The Verge：AI（RSS））</description>
 <category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 07:38:56 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 15:13:22 +0000</pubDate>
 </item>
 </channel>
 </rss>

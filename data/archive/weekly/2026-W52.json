@@ -4,51 +4,51 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-23T18:02:53.547981Z",
+  "generated_at": "2026-12-23T20:51:52.830663Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
   ],
-  "story_count": 2209,
-  "unique_story_count": 1863,
+  "story_count": 2184,
+  "unique_story_count": 1901,
   "counts": {
     "by_company_topic": {
-      "anthropic": 511,
+      "anthropic": 495,
       "apple": 10,
       "cursor": 15,
       "deepseek": 35,
       "doubao": 16,
-      "google-gemini": 162,
-      "huggingface": 28,
+      "google-gemini": 159,
+      "huggingface": 26,
       "hunyuan": 3,
       "kimi": 27,
       "meta-llama": 7,
       "microsoft": 25,
       "minimax": 10,
-      "nvidia": 46,
-      "openai": 365,
-      "openrouter": 31,
+      "nvidia": 47,
+      "openai": 349,
+      "openrouter": 29,
       "perplexity": 16,
       "qwen": 19,
-      "xai": 39,
+      "xai": 37,
       "zhipu": 6
     },
     "by_lens_topic": {
-      "agent-ecosystem": 408,
+      "agent-ecosystem": 399,
       "monetization": 83,
-      "product-entry": 48,
+      "product-entry": 45,
       "workplace": 46
     },
     "by_importance_label": {
-      "值得关注": 1769,
+      "值得关注": 1752,
       "多源热议": 50,
-      "官方更新": 184,
-      "行业动态": 206
+      "官方更新": 182,
+      "行业动态": 200
     },
     "by_source_count_bucket": {
-      "1": 2046,
+      "1": 2021,
       "2": 110,
       "3+": 53
     }
@@ -112,15 +112,41 @@
       ]
     },
     {
-      "story_id": "story_53599da05796",
-      "title": "事件驱动的工作流自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production",
-      "url": "https://blog.n8n.io/event-driven-workflow-automation",
-      "importance_score": 0.8306,
+      "story_id": "story_e195cbf9bd2a",
+      "title": "超越预填充解码：通过 TEPD 分解扩展开放权重多模式LLM / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation",
+      "importance_score": 0.8562,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_dc68b139fe98",
+      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
+      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+      "importance_score": 0.8381,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_8b591052c9a0",
+      "title": "How current models misbehave",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+      "importance_score": 0.837,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_728e9c1540e3",
@@ -133,6 +159,17 @@
       "company_topics": [
         "openai"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e5ade4c80fbd",
+      "title": "适用于每个数据堆栈的 12 个最佳数据转换工具 / 12 Best Data Transformation Tools for Every Data Stack",
+      "url": "https://blog.n8n.io/data-transformation-tools",
+      "importance_score": 0.8294,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -198,6 +235,17 @@
       "company_topics": [
         "minimax"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_53599da05796",
+      "title": "事件驱动的工作流自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production",
+      "url": "https://blog.n8n.io/event-driven-workflow-automation",
+      "importance_score": 0.8236,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -340,19 +388,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_314751281382",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "importance_score": 0.8107,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_c4a92aa32d76",
       "title": "OpenAI 提议用 perplexity 给 AI 发展设限，研究者指出盲区",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
@@ -463,6 +498,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_314751281382",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "importance_score": 0.8052,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_c9e932311006",
       "title": "Luma Build 简介：创意应用商店 / Introducing Luma Build: the app store for creatives",
       "url": "https://lumalabs.ai/news/introducing-luma-build",
@@ -502,6 +550,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_219ddcc021f5",
+      "title": "Claude Code Projects 支持项目间互相发消息 / Claude Code Projects can now message each other.",
+      "url": "https://x.com/ClaudeDevs/status/2135828273934582250",
+      "importance_score": 0.7988,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_2a347e5e91a9",
       "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
@@ -515,65 +576,6 @@
       "lens_topics": [
         "monetization"
       ]
-    },
-    {
-      "story_id": "story_a32b34024d62",
-      "title": "基于您自己的数据的保险承保人工智能 / AI for insurance underwriting, built on your own data",
-      "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
-      "importance_score": 0.7966,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7b19ab20e3ef",
-      "title": "从“会用”到“离不开”：当智能体走进产业深水区",
-      "url": "https://mp.weixin.qq.com/s/jwe-fGABndXGRifAF4d2fg",
-      "importance_score": 0.7958,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_574ed171a578",
-      "title": "Highlights from Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-      "importance_score": 0.7956,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_5b9f63423ec4",
-      "title": "Databricks 上的多重 AI：2026 年模型以及如何选择 / Multi-AI on Databricks: the 2026 models and how to choose",
-      "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
-      "importance_score": 0.7955,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_92b7b8eb3c26",
-      "title": "今天，我们发布了对 Perplexity Search API 的改进，从而实现更快、更准确的搜索 / Today we’re releasing improvements to the Perplexity Search API, resulting in faster and more accurate search",
-      "url": "https://community.perplexity.ai/t/today-we-re-releasing-improvements-to-the-perplexity-search-api-resulting-in-faster-and-more-accurate-search/7132",
-      "importance_score": 0.7954,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "perplexity"
-      ],
-      "lens_topics": []
     }
   ]
 }
