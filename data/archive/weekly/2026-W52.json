@@ -4,53 +4,53 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-23T20:51:52.830663Z",
+  "generated_at": "2026-12-23T22:00:12.261224Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
   ],
-  "story_count": 2184,
-  "unique_story_count": 1901,
+  "story_count": 2186,
+  "unique_story_count": 1919,
   "counts": {
     "by_company_topic": {
-      "anthropic": 495,
+      "anthropic": 494,
       "apple": 10,
       "cursor": 15,
-      "deepseek": 35,
+      "deepseek": 36,
       "doubao": 16,
       "google-gemini": 159,
-      "huggingface": 26,
+      "huggingface": 27,
       "hunyuan": 3,
       "kimi": 27,
       "meta-llama": 7,
       "microsoft": 25,
       "minimax": 10,
       "nvidia": 47,
-      "openai": 349,
+      "openai": 355,
       "openrouter": 29,
-      "perplexity": 16,
+      "perplexity": 17,
       "qwen": 19,
       "xai": 37,
-      "zhipu": 6
+      "zhipu": 7
     },
     "by_lens_topic": {
-      "agent-ecosystem": 399,
-      "monetization": 83,
-      "product-entry": 45,
-      "workplace": 46
+      "agent-ecosystem": 401,
+      "monetization": 82,
+      "product-entry": 44,
+      "workplace": 47
     },
     "by_importance_label": {
-      "值得关注": 1752,
-      "多源热议": 50,
-      "官方更新": 182,
-      "行业动态": 200
+      "值得关注": 1747,
+      "多源热议": 49,
+      "官方更新": 184,
+      "行业动态": 206
     },
     "by_source_count_bucket": {
-      "1": 2021,
-      "2": 110,
-      "3+": 53
+      "1": 2023,
+      "2": 111,
+      "3+": 52
     }
   },
   "top_stories": [
@@ -64,6 +64,19 @@
       "archive_date": "2026-12-21",
       "company_topics": [
         "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e195cbf9bd2a",
+      "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation",
+      "importance_score": 0.8783,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-24",
+      "company_topics": [
+        "deepseek"
       ],
       "lens_topics": []
     },
@@ -112,21 +125,10 @@
       ]
     },
     {
-      "story_id": "story_e195cbf9bd2a",
-      "title": "超越预填充解码：通过 TEPD 分解扩展开放权重多模式LLM / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-      "url": "https://blog.cloudflare.com/tepd-disaggregation",
-      "importance_score": 0.8562,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_dc68b139fe98",
       "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
       "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
-      "importance_score": 0.8381,
+      "importance_score": 0.8352,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -137,9 +139,9 @@
     },
     {
       "story_id": "story_8b591052c9a0",
-      "title": "How current models misbehave",
+      "title": "当前模型如何表现不佳 / How current models misbehave",
       "url": "https://www.langchain.com/blog/how-current-models-misbehave",
-      "importance_score": 0.837,
+      "importance_score": 0.8342,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -162,17 +164,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e5ade4c80fbd",
-      "title": "适用于每个数据堆栈的 12 个最佳数据转换工具 / 12 Best Data Transformation Tools for Every Data Stack",
-      "url": "https://blog.n8n.io/data-transformation-tools",
-      "importance_score": 0.8294,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_71b0bffaf2a5",
       "title": "The next generation of game development",
       "url": "https://openai.com/index/next-generation-game-development",
@@ -183,6 +174,17 @@
       "company_topics": [
         "openai"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e5ade4c80fbd",
+      "title": "适用于每个数据堆栈的 12 个最佳数据转换工具 / 12 Best Data Transformation Tools for Every Data Stack",
+      "url": "https://blog.n8n.io/data-transformation-tools",
+      "importance_score": 0.8266,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -241,7 +243,7 @@
       "story_id": "story_53599da05796",
       "title": "事件驱动的工作流自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production",
       "url": "https://blog.n8n.io/event-driven-workflow-automation",
-      "importance_score": 0.8236,
+      "importance_score": 0.8208,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -501,7 +503,7 @@
       "story_id": "story_314751281382",
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
-      "importance_score": 0.8052,
+      "importance_score": 0.803,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -550,19 +552,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_219ddcc021f5",
-      "title": "Claude Code Projects 支持项目间互相发消息 / Claude Code Projects can now message each other.",
-      "url": "https://x.com/ClaudeDevs/status/2135828273934582250",
-      "importance_score": 0.7988,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_2a347e5e91a9",
       "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
@@ -576,6 +565,17 @@
       "lens_topics": [
         "monetization"
       ]
+    },
+    {
+      "story_id": "story_a32b34024d62",
+      "title": "基于您自己的数据的保险承保人工智能 / AI for insurance underwriting, built on your own data",
+      "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+      "importance_score": 0.7966,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
     }
   ]
 }

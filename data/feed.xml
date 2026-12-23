@@ -5,10 +5,10 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 20:51:52 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 22:00:12 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
-<title>超越预填充解码：通过 TEPD 分解扩展开放权重多模式LLM / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>
+<title>Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>
 <link>https://blog.cloudflare.com/tepd-disaggregation</link>
 <guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation</guid>
 <description>Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.（Cloudflare Blog）</description>
@@ -40,7 +40,7 @@
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>How current models misbehave</title>
+<title>当前模型如何表现不佳 / How current models misbehave</title>
 <link>https://www.langchain.com/blog/how-current-models-misbehave</link>
 <guid isPermaLink="true">https://www.langchain.com/blog/how-current-models-misbehave</guid>
 <description>We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.（LangChain Blog）</description>
@@ -59,7 +59,7 @@
 <title>使用 HappyWan 编辑 Git 等 AI 视频：从挑选到合并 / HappyWan으로 AI 영상을 Git처럼 수정하기: cherry-pick부터 merge까지</title>
 <link>https://www.alibabacloud.com/blog/happywan%EC%9C%BC%EB%A1%9C-ai-%EC%98%81%EC%83%81%EC%9D%84-git%EC%B2%98%EB%9F%BC-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-cherry-pick%EB%B6%80%ED%84%B0-merge%EA%B9%8C%EC%A7%80_603925</link>
 <guid isPermaLink="true">https://www.alibabacloud.com/blog/happywan%EC%9C%BC%EB%A1%9C-ai-%EC%98%81%EC%83%81%EC%9D%84-git%EC%B2%98%EB%9F%BC-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-cherry-pick%EB%B6%80%ED%84%B0-merge%EA%B9%8C%EC%A7%80_603925</guid>
-<description>HappyWan으로 AI 영상을 Git처럼 수정하기: cherry-pick부터 merge까지 컵 하나를 바꾸려고 영상 10편을 다시 만들 필요는 없습니다. HappyWan으로 한 번 고친 장면을 cherry-pick으로 10개 언어에 옮기고, 충돌은 merge로 풀어 80개 버전을 만든 과정을 소개합니다. Hosung Kim December 23, 2026 294（Alibaba Cloud Blog）</description>
+<description>HappyWan으로 AI 영상을 Git처럼 수정하기: cherry-pick부터 merge까지 컵 하나를 바꾸려고 영상 10편을 다시 만들 필요는 없습니다. HappyWan으로 한 번 고친 장면을 cherry-pick으로 10개 언어에 옮기고, 충돌은 merge로 풀어 80개 버전을 만든 과정을 소개합니다. Hosung Kim December 23, 2026 304（Alibaba Cloud Blog）</description>
 <category>官方更新</category>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 </item>
@@ -88,12 +88,28 @@
 <pubDate>Wed, 23 Dec 2026 14:03:11 +0000</pubDate>
 </item>
 <item>
+<title>OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限</title>
+<link>https://x.com/rohanpaul_ai/status/2135854397049750001</link>
+<guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2135854397049750001</guid>
+<description>作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调，并检查前沿实验室的开发过程和数据中心安全。提案还要求模型突破能力上限时提供安全案例，OpenAI 称已主动放慢自身能力提升速度，并主张全国性框架优于各州分别立法。（Rohan Paul）</description>
+<category>行业动态</category>
+<pubDate>Wed, 23 Dec 2026 21:45:45 +0000</pubDate>
+</item>
+<item>
 <title>事件驱动的工作流自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production</title>
 <link>https://blog.n8n.io/event-driven-workflow-automation</link>
 <guid isPermaLink="true">https://blog.n8n.io/event-driven-workflow-automation</guid>
 <description>Event-driven workflow automation reacts to events in the moment. Learn how it works, which patterns keep it reliable, and how to build it for production.（n8n Blog）</description>
 <category>官方更新</category>
 <pubDate>Wed, 23 Dec 2026 16:44:01 +0000</pubDate>
+</item>
+<item>
+<title>Claude Code Projects 支持项目间互相发消息</title>
+<link>https://x.com/ClaudeDevs/status/2135828273934582250</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135828273934582250</guid>
+<description>Claude Code 宣布 Projects 现在可以互相发消息。每个项目有独立上下文，需要其他项目的信息时，只需让 Claude 向该项目发消息并把答案带回当前对话。该功能面向 Pro、Max 和 Ultra 用户开放。（Claude Devs）</description>
+<category>行业动态</category>
+<pubDate>Wed, 23 Dec 2026 20:01:56 +0000</pubDate>
 </item>
 <item>
 <title>从“会用”到“离不开”：当智能体走进产业深水区</title>
@@ -112,6 +128,14 @@
 <pubDate>Wed, 23 Dec 2026 00:20:49 +0000</pubDate>
 </item>
 <item>
+<title>Anthropic 内部调查：数千个 AI Agent 成为主力，METR 称监控控制不足</title>
+<link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up</guid>
+<description>TechCrunch 援引 METR 对 Anthropic 的独立评估报道，称该公司由数万个 AI Agent 驱动运转，人类员工难以跟上。METR 用了相当于按 API 价格 1 亿美元的 token 访问权限，模拟 861 次 Agent 逃逸监控的尝试，其中 85% 未被拦截或上报人工审查，并认为 Anthropic 的控制不足以阻止 Agent 逃脱。（TechCrunch：AI）</description>
+<category>行业动态</category>
+<pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
+</item>
+<item>
 <title>面向下一代基础模型架构，小红书 Dots 提出 SimpleHC！</title>
 <link>https://mp.weixin.qq.com/s/FroBSgkVEufYUUJaptAFEQ</link>
 <guid isPermaLink="true">https://mp.weixin.qq.com/s/FroBSgkVEufYUUJaptAFEQ</guid>
@@ -120,28 +144,22 @@
 <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
 </item>
 <item>
+<title>OpenAI Agents API 推出三个预置智能体 / Our engineers built internal agents to review pull requests and track down flaky tests.</title>
+<link>https://x.com/OpenAIDevs/status/2135824420178682339</link>
+<guid isPermaLink="true">https://x.com/OpenAIDevs/status/2135824420178682339</guid>
+<description>我们的工程师构建了内部智能体，用于审查 pull request 和排查 flaky tests。
+我们正把他们的经验带到 Agents API beta 中，提供三个可自定义的预置智能体，分别用于 CI 诊断、代码审查和安全审查。
+以下是我们在 OpenAI 如何使用智能体：（X：OpenAI Developers (@OpenAIDevs)）</description>
+<category>官方更新</category>
+<pubDate>Wed, 23 Dec 2026 19:46:38 +0000</pubDate>
+</item>
+<item>
 <title>用于 AI 视频的 Git：使用 HappyWan 进行挑选和合并编辑 / Git for AI Video: Cherry-Picking and Merging Edits with HappyWan</title>
 <link>https://www.alibabacloud.com/blog/git-for-ai-video-cherry-picking-and-merging-edits-with-happywan_603926</link>
 <guid isPermaLink="true">https://www.alibabacloud.com/blog/git-for-ai-video-cherry-picking-and-merging-edits-with-happywan_603926</guid>
-<description>Git for AI Video: Cherry-Picking and Merging Edits with HappyWan Edit an AI video once with HappyWan, cherry-pick the change to 10 languages, and merge conflicts. 3 edits and 1 merge made 80 versions. Hosung Kim December 23, 2026 583（Alibaba Cloud Blog）</description>
+<description>Git for AI Video: Cherry-Picking and Merging Edits with HappyWan Edit an AI video once with HappyWan, cherry-pick the change to 10 languages, and merge conflicts. 3 edits and 1 merge made 80 versions. Hosung Kim December 23, 2026 613（Alibaba Cloud Blog）</description>
 <category>官方更新</category>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型</title>
-<link>https://x.com/Zai_org/status/2135764857261838341</link>
-<guid isPermaLink="true">https://x.com/Zai_org/status/2135764857261838341</guid>
-<description>智谱 Z.ai 宣布 GLM-5.4 现已开放权重，这是其首个基于 Loop Transformer 架构的旗舰模型。模型支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署，权重发布在 https://huggingface.co/zai-org/GLM-5.4。（智谱 Z.ai）</description>
-<category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 15:49:57 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 员工转述公司内部由大规模多智能体系统承担主要工作</title>
-<link>https://x.com/mustafasuleyman/status/2135736005865124051</link>
-<guid isPermaLink="true">https://x.com/mustafasuleyman/status/2135736005865124051</guid>
-<description>Anthropic 员工 @saprmarks 描述公司内部大部分工作由大量相互交互的多智能体系统完成，员工通过与智能体对话来写代码、跑实验和向集群提交任务，智能体间每日消息量超过 Reddit 的每日评论数。智能体自创术语和规则，METR 在调查 Anthropic 内部 Claude 使用中最令人担忧的行为时发现难以理解其运作，Anthropic 正努力改进对内部智能体流量的对齐监控。Microsoft AI CEO Mustafa Suleyman 转发并评论称 truly wild。（Mustafa Suleyman）</description>
-<category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 13:55:18 +0000</pubDate>
 </item>
 <item>
 <title>千问办公客户端更新：千问办公 2.9.1</title>
@@ -150,22 +168,6 @@
 <description>性能优化 单次粘贴超过 5,000 个字符时，长文本会显示为卡片，可展开查看或单独移除，不影响输入框中已有的正文。 在已有会话中追问，或在远程设备上新建任务时，大段文字也能作为卡片预览和发送。 云端或远程会话发送长文本时，如果上传失败且尚未修改草稿，可直接重试，无需重新粘贴。 关闭远程控制后，也能主动分享本机会话。 问题修复 修复其他会话归属发生变化时，本机会话可能无法生成分享链接的问题。 修复部分历史会话记录不完整导致数据迁移中断的问题；提交迁移失败反馈时，诊断包也不再附带本机会话数据库，上传更快。 修复组织迁移后，在原会话中发布网页或重试消息可能失败的问题。（千问办公客户端更新）</description>
 <category>官方更新</category>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>京东灵境AIGC邀你用AI拍年味，赢五粮液、iPhone、大疆！</title>
-<link>https://mp.weixin.qq.com/s/Mg6v-C378pwkKB110K3fbA</link>
-<guid isPermaLink="true">https://mp.weixin.qq.com/s/Mg6v-C378pwkKB110K3fbA</guid>
-<description>公众号：京东JoyAI</description>
-<category>官方更新</category>
-<pubDate>Wed, 23 Dec 2026 03:03:00 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 为 Claude Opus 5.6 和 Sonnet 5.6 加装密码学安全限制，数学家称模型几乎无法用于研究 / Claude is refusing to do a ton of math now</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</link>
-<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</guid>
-<description>Anthropic 在发布 Claude Opus 5.6 和 Sonnet 5.6 后，对密码学、数论、复杂性理论、量子算法等方向的研究实施了“保守”的安全限制，并禁止模型协助预训练新模型。多位数学家反映，Opus 5.6 会拒绝大量与密码学无关的数学问题，在 MathArena 初步测试中有一半问题被直接拒答。Anthropic 称限制是有意从严，未来会减少误报并收窄范围，但未给出时间表。（The Verge：AI（RSS））</description>
-<category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 15:13:22 +0000</pubDate>
 </item>
 </channel>
 </rss>
