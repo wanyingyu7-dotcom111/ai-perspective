@@ -4,51 +4,51 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-23T03:05:03.871250Z",
+  "generated_at": "2026-12-23T04:09:40.402469Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23"
   ],
-  "story_count": 1826,
-  "unique_story_count": 1626,
+  "story_count": 1824,
+  "unique_story_count": 1646,
   "counts": {
     "by_company_topic": {
-      "anthropic": 418,
+      "anthropic": 420,
       "apple": 6,
       "cursor": 11,
-      "deepseek": 34,
-      "doubao": 16,
-      "google-gemini": 142,
-      "huggingface": 16,
+      "deepseek": 32,
+      "doubao": 15,
+      "google-gemini": 144,
+      "huggingface": 15,
       "hunyuan": 3,
-      "kimi": 21,
+      "kimi": 19,
       "meta-llama": 8,
       "microsoft": 21,
       "minimax": 11,
       "nvidia": 39,
-      "openai": 299,
+      "openai": 300,
       "openrouter": 20,
       "perplexity": 17,
-      "qwen": 12,
+      "qwen": 10,
       "xai": 28
     },
     "by_lens_topic": {
-      "agent-ecosystem": 329,
+      "agent-ecosystem": 333,
       "monetization": 67,
-      "product-entry": 31,
-      "workplace": 35
+      "product-entry": 32,
+      "workplace": 34
     },
     "by_importance_label": {
-      "值得关注": 1458,
-      "多源热议": 44,
-      "官方更新": 159,
-      "行业动态": 165
+      "值得关注": 1459,
+      "多源热议": 42,
+      "官方更新": 160,
+      "行业动态": 163
     },
     "by_source_count_bucket": {
-      "1": 1699,
-      "2": 79,
-      "3+": 48
+      "1": 1700,
+      "2": 78,
+      "3+": 46
     }
   },
   "top_stories": [
@@ -113,7 +113,7 @@
       "story_id": "story_728e9c1540e3",
       "title": "Codex CLI 0.180.0",
       "url": "https://developers.openai.com/codex/changelog",
-      "importance_score": 0.8582,
+      "importance_score": 0.8555,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -126,7 +126,7 @@
       "story_id": "story_3c8121246644",
       "title": "Cloudflare 复盘 AI 智能体驱动的网络攻击与防御经验 / Lessons from the front lines: Defending against AI-powered cyber attacks",
       "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
-      "importance_score": 0.851,
+      "importance_score": 0.8486,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-23",
@@ -139,7 +139,7 @@
       "story_id": "story_26c053e0fe47",
       "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
       "url": "https://openai.com/index/openai-safety-cases-update",
-      "importance_score": 0.8418,
+      "importance_score": 0.8395,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-23",
@@ -149,10 +149,32 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_9c520b5c6a5f",
+      "title": "使用 HappyWan 编辑 Git 等 AI 视频：从挑选到合并 / HappyWan으로 AI 영상을 Git처럼 수정하기: cherry-pick부터 merge까지",
+      "url": "https://www.alibabacloud.com/blog/happywan%EC%9C%BC%EB%A1%9C-ai-%EC%98%81%EC%83%81%EC%9D%84-git%EC%B2%98%EB%9F%BC-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-cherry-pick%EB%B6%80%ED%84%B0-merge%EA%B9%8C%EC%A7%80_603925",
+      "importance_score": 0.8395,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_393b08e8c545",
+      "title": "用于 AI 视频的 Git：使用 HappyWan 进行挑选和合并编辑 / Git for AI Video: Cherry-Picking and Merging Edits with HappyWan",
+      "url": "https://www.alibabacloud.com/blog/git-for-ai-video-cherry-picking-and-merging-edits-with-happywan_603926",
+      "importance_score": 0.8395,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_89d7cff8eb51",
       "title": "Cloudflare 推出 Autonomous WAF：跨请求识别智能体攻击模式 / Introducing Autonomous WAF: The attack is in the pattern",
       "url": "https://blog.cloudflare.com/autonomous-waf",
-      "importance_score": 0.8405,
+      "importance_score": 0.838,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -165,7 +187,7 @@
       "story_id": "story_b04e3d65ab19",
       "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "importance_score": 0.8402,
+      "importance_score": 0.8377,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -178,7 +200,7 @@
       "story_id": "story_4c8fa774ae84",
       "title": "如何与 LangSmith 一起建立公司编码代理 / How to Build a Company Coding Agent with LangSmith",
       "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
-      "importance_score": 0.8335,
+      "importance_score": 0.8309,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -272,32 +294,6 @@
       ]
     },
     {
-      "story_id": "story_8aa882cb0e4f",
-      "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
-      "url": "https://www.ithome.com/1/046/031.htm",
-      "importance_score": 0.8186,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_1e5478972e05",
-      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "importance_score": 0.8174,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_a2556cc715c6",
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -311,15 +307,30 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_64248c4c7ab7",
-      "title": "使用 Comfy Tatami 和 Comfy for Unreal Engine 5 构建高度详细的世界 / Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
-      "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
+      "story_id": "story_8aa882cb0e4f",
+      "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
+      "url": "https://www.ithome.com/1/046/031.htm",
       "importance_score": 0.816,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_1e5478972e05",
+      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "importance_score": 0.815,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
       "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_45ed68f672be",
@@ -344,10 +355,10 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_097ab407a476",
-      "title": "Gabry Ponte 谈技术、混音的力量以及与 Suno 的合作 / Gabry Ponte on technology, the power of the remix, and collaborating with Suno",
-      "url": "https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix",
-      "importance_score": 0.8136,
+      "story_id": "story_64248c4c7ab7",
+      "title": "使用 Comfy Tatami 和 Comfy for Unreal Engine 5 构建高度详细的世界 / Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
+      "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
+      "importance_score": 0.8135,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -365,6 +376,17 @@
       "company_topics": [
         "huggingface"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_097ab407a476",
+      "title": "Gabry Ponte 谈技术、混音的力量以及与 Suno 的合作 / Gabry Ponte on technology, the power of the remix, and collaborating with Suno",
+      "url": "https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix",
+      "importance_score": 0.8111,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -474,15 +496,19 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_bae0668c3a12",
-      "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队 / Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery",
-      "importance_score": 0.7978,
-      "importance_label": "官方更新",
-      "source_count": 3,
+      "story_id": "story_1c4fec4909a6",
+      "title": "Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法 / How we got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "importance_score": 0.8001,
+      "importance_label": "多源热议",
+      "source_count": 4,
       "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": []
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_2a347e5e91a9",
@@ -511,6 +537,17 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_bae0668c3a12",
+      "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队 / Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "importance_score": 0.7956,
+      "importance_label": "官方更新",
+      "source_count": 3,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_574ed171a578",
       "title": "Highlights from Git 2.98",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
@@ -530,43 +567,6 @@
       "source_count": 1,
       "archive_date": "2026-12-22",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_92b7b8eb3c26",
-      "title": "今天，我们发布了对 Perplexity Search API 的改进，从而实现更快、更准确的搜索 / Today we’re releasing improvements to the Perplexity Search API, resulting in faster and more accurate search",
-      "url": "https://community.perplexity.ai/t/today-we-re-releasing-improvements-to-the-perplexity-search-api-resulting-in-faster-and-more-accurate-search/7132",
-      "importance_score": 0.7954,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "perplexity"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d1036dd7e574",
-      "title": "How I built my pottery studio's booking system and website with Lovable",
-      "url": "https://lovable.dev/blog/pottery-studio-booking-system",
-      "importance_score": 0.7906,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_95da44b6d290",
-      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频 / Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "importance_score": 0.7873,
-      "importance_label": "官方更新",
-      "source_count": 3,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
       "lens_topics": []
     }
   ]
