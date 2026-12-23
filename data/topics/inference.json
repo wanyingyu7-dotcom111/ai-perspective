@@ -3,13 +3,13 @@
   "name": "部署工程",
   "description": "把模型跑起来：推理优化、显存与成本、Serving 与基础设施。",
   "group": "tech",
-  "item_count": 6,
-  "listed_count": 6,
-  "recent_item_count": 6,
+  "item_count": 7,
+  "listed_count": 7,
+  "recent_item_count": 7,
   "latest_title": "OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident (OpenAI)",
   "latest_published_at": "2026-12-22T20:40:01Z",
   "items_url": "data/topics/inference.json",
-  "generated_at": "2026-12-22T21:59:58.529603Z",
+  "generated_at": "2026-12-22T23:55:50.356678Z",
   "items": [
     {
       "id": "story_52e369b8220f",
@@ -26,6 +26,22 @@
       "published_at": "2026-12-22T20:40:01Z",
       "source_count": 1,
       "curated": false
+    },
+    {
+      "id": "story_981ccc4c46dd",
+      "story_id": "story_981ccc4c46dd",
+      "title": "OpenAI 要求推理研究岗位须有安全案例",
+      "title_zh": "OpenAI 要求推理研究岗位须有安全案例",
+      "title_en": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we co...",
+      "url": "https://x.com/OpenAI/status/2135455971493441626",
+      "summary": "OpenAI 宣布，所有涉及推理的研究岗位现在都必须由已批准的安全案例覆盖，即用基于证据的论证说明如何控制新工作负载与能力的风险。 此次更新介绍了该流程的演变，并公开了最近一次前沿 RL 训练中一份经删减的安全案例，以邀请讨论、推动共享最佳实践与技术保障。",
+      "recommend_reason_zh": null,
+      "source": "X：OpenAI (@OpenAI)",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-22T19:22:33Z",
+      "source_count": 1,
+      "curated": true
     },
     {
       "id": "story_7830fab7638e",
