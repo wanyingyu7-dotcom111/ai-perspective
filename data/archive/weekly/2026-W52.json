@@ -4,51 +4,51 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-22T23:55:50.356678Z",
+  "generated_at": "2026-12-23T01:15:38.602789Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23"
   ],
-  "story_count": 1841,
-  "unique_story_count": 1576,
+  "story_count": 1834,
+  "unique_story_count": 1597,
   "counts": {
     "by_company_topic": {
-      "anthropic": 421,
-      "apple": 7,
-      "cursor": 8,
-      "deepseek": 36,
-      "doubao": 17,
-      "google-gemini": 137,
-      "huggingface": 15,
-      "hunyuan": 4,
+      "anthropic": 425,
+      "apple": 6,
+      "cursor": 9,
+      "deepseek": 34,
+      "doubao": 16,
+      "google-gemini": 139,
+      "huggingface": 16,
+      "hunyuan": 3,
       "kimi": 23,
       "meta-llama": 8,
       "microsoft": 21,
-      "minimax": 12,
-      "nvidia": 42,
-      "openai": 303,
-      "openrouter": 19,
+      "minimax": 11,
+      "nvidia": 40,
+      "openai": 306,
+      "openrouter": 20,
       "perplexity": 17,
       "qwen": 12,
       "xai": 28
     },
     "by_lens_topic": {
-      "agent-ecosystem": 330,
-      "monetization": 65,
-      "product-entry": 30,
+      "agent-ecosystem": 329,
+      "monetization": 67,
+      "product-entry": 31,
       "workplace": 36
     },
     "by_importance_label": {
-      "值得关注": 1469,
-      "多源热议": 46,
-      "官方更新": 164,
-      "行业动态": 162
+      "值得关注": 1467,
+      "多源热议": 45,
+      "官方更新": 156,
+      "行业动态": 166
     },
     "by_source_count_bucket": {
-      "1": 1714,
-      "2": 77,
-      "3+": 50
+      "1": 1706,
+      "2": 79,
+      "3+": 49
     }
   },
   "top_stories": [
@@ -113,7 +113,7 @@
       "story_id": "story_3c8121246644",
       "title": "Cloudflare 复盘 AI 智能体驱动的网络攻击与防御经验 / Lessons from the front lines: Defending against AI-powered cyber attacks",
       "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
-      "importance_score": 0.8583,
+      "importance_score": 0.8552,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-23",
@@ -126,7 +126,7 @@
       "story_id": "story_26c053e0fe47",
       "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
       "url": "https://openai.com/index/openai-safety-cases-update",
-      "importance_score": 0.8485,
+      "importance_score": 0.8456,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-23",
@@ -139,7 +139,7 @@
       "story_id": "story_89d7cff8eb51",
       "title": "Cloudflare 推出 Autonomous WAF：跨请求识别智能体攻击模式 / Introducing Autonomous WAF: The attack is in the pattern",
       "url": "https://blog.cloudflare.com/autonomous-waf",
-      "importance_score": 0.8482,
+      "importance_score": 0.8449,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -152,7 +152,7 @@
       "story_id": "story_b04e3d65ab19",
       "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "importance_score": 0.8476,
+      "importance_score": 0.8444,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -165,7 +165,7 @@
       "story_id": "story_4c8fa774ae84",
       "title": "如何与 LangSmith 一起建立公司编码代理 / How to Build a Company Coding Agent with LangSmith",
       "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
-      "importance_score": 0.8414,
+      "importance_score": 0.8381,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -214,19 +214,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_1e5478972e05",
-      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "importance_score": 0.8245,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_5eff08fcf67b",
       "title": "MiniMax 与四家领先的 EDA 公司建立战略合作伙伴关系，以推进人工智能驱动的芯片设计 / MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
       "url": "https://www.minimax.io/blog/eda-chip-design",
@@ -240,26 +227,30 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_64248c4c7ab7",
-      "title": "使用 Comfy Tatami 和 Comfy for Unreal Engine 5 构建高度详细的世界 / Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
-      "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
-      "importance_score": 0.8235,
-      "importance_label": "官方更新",
-      "source_count": 1,
+      "story_id": "story_8aa882cb0e4f",
+      "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
+      "url": "https://www.ithome.com/1/046/031.htm",
+      "importance_score": 0.8232,
+      "importance_label": "行业动态",
+      "source_count": 2,
       "archive_date": "2026-12-23",
       "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
-      "story_id": "story_097ab407a476",
-      "title": "Gabry Ponte 谈技术、混音的力量以及与 Suno 的合作 / Gabry Ponte on technology, the power of the remix, and collaborating with Suno",
-      "url": "https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix",
-      "importance_score": 0.821,
+      "story_id": "story_1e5478972e05",
+      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "importance_score": 0.8215,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
       "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_4cfd93707643",
@@ -278,6 +269,17 @@
       ]
     },
     {
+      "story_id": "story_64248c4c7ab7",
+      "title": "使用 Comfy Tatami 和 Comfy for Unreal Engine 5 构建高度详细的世界 / Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
+      "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
+      "importance_score": 0.8203,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_b3833c4f20af",
       "title": "NVIDIA 教程：用 Hermes 智能体在 Isaac Sim 中控制 Microduck / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -292,6 +294,17 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_097ab407a476",
+      "title": "Gabry Ponte 谈技术、混音的力量以及与 Suno 的合作 / Gabry Ponte on technology, the power of the remix, and collaborating with Suno",
+      "url": "https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix",
+      "importance_score": 0.8178,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_a2556cc715c6",
@@ -409,17 +422,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_bae0668c3a12",
-      "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队 / Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery",
-      "importance_score": 0.8045,
-      "importance_label": "官方更新",
-      "source_count": 3,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_c9e932311006",
       "title": "Luma Build 简介：创意应用商店 / Introducing Luma Build: the app store for creatives",
       "url": "https://lumalabs.ai/news/introducing-luma-build",
@@ -427,6 +429,17 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_bae0668c3a12",
+      "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队 / Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "importance_score": 0.8017,
+      "importance_label": "官方更新",
+      "source_count": 3,
+      "archive_date": "2026-12-23",
       "company_topics": [],
       "lens_topics": []
     },
@@ -456,32 +469,6 @@
       "company_topics": [
         "google-gemini"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_56c6c7e33fb6",
-      "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
-      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help",
-      "importance_score": 0.7987,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-23",
-      "company_topics": [
-        "openai",
-        "anthropic",
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d1036dd7e574",
-      "title": "How I built my pottery studio's booking system and website with Lovable",
-      "url": "https://lovable.dev/blog/pottery-studio-booking-system",
-      "importance_score": 0.797,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -546,10 +533,10 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_feac87478ec0",
-      "title": "The AI Enablement Gap: Why Enterprise Generative AI Stalls After the Pilot (and How to Close It)",
-      "url": "https://lumalabs.ai/news/ai-enablement-gap",
-      "importance_score": 0.7914,
+      "story_id": "story_d1036dd7e574",
+      "title": "How I built my pottery studio's booking system and website with Lovable",
+      "url": "https://lovable.dev/blog/pottery-studio-booking-system",
+      "importance_score": 0.7943,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -557,14 +544,29 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_58d634f1a795",
-      "title": "Can You Trust AI Creative at Scale? How to Avoid AI Slop and Keep Every Asset On Brand",
-      "url": "https://lumalabs.ai/news/ai-slop",
-      "importance_score": 0.7914,
+      "story_id": "story_4dc873b837c5",
+      "title": "Claude artifacts 支持调用摄像头和麦克风构建交互应用 / You can now use your camera and microphone in artifacts!",
+      "url": "https://x.com/ClaudeDevs/status/2135482569533657371",
+      "importance_score": 0.7876,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
-      "company_topics": [],
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_95da44b6d290",
+      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频 / Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "importance_score": 0.7873,
+      "importance_label": "官方更新",
+      "source_count": 3,
+      "archive_date": "2026-12-21",
+      "company_topics": [
+        "openai"
+      ],
       "lens_topics": []
     }
   ]
