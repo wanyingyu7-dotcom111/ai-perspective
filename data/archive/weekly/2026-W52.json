@@ -4,19 +4,19 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-24T12:03:31.625797Z",
+  "generated_at": "2026-12-24T13:05:08.922114Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
   ],
-  "story_count": 2185,
-  "unique_story_count": 2145,
+  "story_count": 2182,
+  "unique_story_count": 2157,
   "counts": {
     "by_company_topic": {
       "anthropic": 490,
-      "apple": 11,
+      "apple": 10,
       "cursor": 11,
       "deepseek": 36,
       "doubao": 18,
@@ -27,8 +27,8 @@
       "meta-llama": 7,
       "microsoft": 23,
       "minimax": 9,
-      "nvidia": 49,
-      "openai": 378,
+      "nvidia": 48,
+      "openai": 380,
       "openrouter": 24,
       "perplexity": 17,
       "qwen": 15,
@@ -36,20 +36,20 @@
       "zhipu": 6
     },
     "by_lens_topic": {
-      "agent-ecosystem": 406,
-      "monetization": 82,
-      "product-entry": 45,
+      "agent-ecosystem": 403,
+      "monetization": 83,
+      "product-entry": 44,
       "workplace": 47
     },
     "by_importance_label": {
       "值得关注": 1748,
       "多源热议": 50,
       "官方更新": 183,
-      "行业动态": 204
+      "行业动态": 201
     },
     "by_source_count_bucket": {
-      "1": 2032,
-      "2": 100,
+      "1": 2031,
+      "2": 98,
       "3+": 53
     }
   },
@@ -115,7 +115,7 @@
       "story_id": "story_e195cbf9bd2a",
       "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
-      "importance_score": 0.8461,
+      "importance_score": 0.844,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-24",
@@ -203,30 +203,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_5f8d8f0a701d",
-      "title": "难以清理 AI 代理数据？在 10 分钟的对话中构建 AgentLoop 管道！ / Struggling to Clean AI Agent Data? Build an AgentLoop Pipeline in a 10-Minute Conversation!",
-      "url": "https://www.alibabacloud.com/blog/struggling-to-clean-ai-agent-data-build-an-agentloop-pipeline-in-a-10-minute-conversation_603930",
-      "importance_score": 0.8212,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_05b6671a0977",
-      "title": "我们使用 AI 为 AgentLoop 构建水下探索游戏，并将其开源 / We Used AI to Build an Underwater Exploration Game for AgentLoop—and Open-Sourced It",
-      "url": "https://www.alibabacloud.com/blog/we-used-ai-to-build-an-underwater-exploration-game-for-agentloop%E2%80%94and-open-sourced-it_603931",
-      "importance_score": 0.8212,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_4cfd93707643",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
@@ -257,6 +233,30 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_5f8d8f0a701d",
+      "title": "难以清理 AI 代理数据？在 10 分钟的对话中构建 AgentLoop 管道！ / Struggling to Clean AI Agent Data? Build an AgentLoop Pipeline in a 10-Minute Conversation!",
+      "url": "https://www.alibabacloud.com/blog/struggling-to-clean-ai-agent-data-build-an-agentloop-pipeline-in-a-10-minute-conversation_603930",
+      "importance_score": 0.819,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_05b6671a0977",
+      "title": "我们使用 AI 为 AgentLoop 构建水下探索游戏，并将其开源 / We Used AI to Build an Underwater Exploration Game for AgentLoop—and Open-Sourced It",
+      "url": "https://www.alibabacloud.com/blog/we-used-ai-to-build-an-underwater-exploration-game-for-agentloop%E2%80%94and-open-sourced-it_603931",
+      "importance_score": 0.819,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_a2556cc715c6",
@@ -476,10 +476,21 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_c9e932311006",
+      "title": "Luma Build 简介：创意应用商店 / Introducing Luma Build: the app store for creatives",
+      "url": "https://lumalabs.ai/news/introducing-luma-build",
+      "importance_score": 0.802,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_dc68b139fe98",
       "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
       "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
-      "importance_score": 0.8038,
+      "importance_score": 0.8017,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -492,7 +503,7 @@
       "story_id": "story_8b591052c9a0",
       "title": "当前模型如何表现不佳 / How current models misbehave",
       "url": "https://www.langchain.com/blog/how-current-models-misbehave",
-      "importance_score": 0.8029,
+      "importance_score": 0.8009,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -500,17 +511,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_c9e932311006",
-      "title": "Luma Build 简介：创意应用商店 / Introducing Luma Build: the app store for creatives",
-      "url": "https://lumalabs.ai/news/introducing-luma-build",
-      "importance_score": 0.802,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": []
     },
     {
       "story_id": "story_30b3eeb7645e",

@@ -3,14 +3,30 @@
   "name": "Anthropic / Claude",
   "description": "Anthropic 与 Claude 系列：模型发布、Claude Code、安全研究与公司进展。",
   "group": "company",
-  "item_count": 1871,
-  "listed_count": 1871,
-  "recent_item_count": 1506,
-  "latest_title": "Anthropic 要求Claude资助申请人放弃对类似独立研究的索赔",
-  "latest_published_at": "2026-12-24T11:23:16Z",
+  "item_count": 1872,
+  "listed_count": 1872,
+  "recent_item_count": 1503,
+  "latest_title": "[分享发现] 感觉 gpt 6.3 astra 已经超越 claude opus5.6 了",
+  "latest_published_at": "2026-12-24T12:10:10Z",
   "items_url": "data/topics/anthropic.json",
-  "generated_at": "2026-12-24T12:03:31.625797Z",
+  "generated_at": "2026-12-24T13:05:08.922114Z",
   "items": [
+    {
+      "id": "story_687e7d47660e",
+      "story_id": "story_687e7d47660e",
+      "title": "[分享发现] 感觉 gpt 6.3 astra 已经超越 claude opus5.6 了",
+      "title_zh": "[分享发现] 感觉 gpt 6.3 astra 已经超越 claude opus5.6 了",
+      "title_en": null,
+      "url": "https://www.v2ex.com/t/1267372",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "V2EX (创意工作者社区)",
+      "source_name": "Info Flow",
+      "site_id": "iris",
+      "published_at": "2026-12-24T12:10:10Z",
+      "source_count": 1,
+      "curated": false
+    },
     {
       "id": "story_4e2d5df7c910",
       "story_id": "story_4e2d5df7c910",
@@ -652,8 +668,8 @@
       "curated": false
     },
     {
-      "id": "story_230c67a0a343",
-      "story_id": "story_230c67a0a343",
+      "id": "story_7416ccffecd0",
+      "story_id": "story_7416ccffecd0",
       "title": "解读 Anthropic 抛售加密货币",
       "title_zh": "解读 Anthropic 抛售加密货币",
       "title_en": null,
@@ -664,8 +680,8 @@
       "source_name": "Buzzing",
       "site_id": "buzzing",
       "published_at": "2026-12-23T20:15:44.395000Z",
-      "source_count": 3,
-      "curated": true
+      "source_count": 1,
+      "curated": false
     },
     {
       "id": "story_c016d10e901f",
@@ -1010,7 +1026,7 @@
       "title_zh": "Anthropic 为 Claude Opus 5.6 和 Sonnet 5.6 加装密码学安全限制，数学家称模型几乎无法用于研究",
       "title_en": "Claude is refusing to do a ton of math now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "周一，Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，这是其公开发布的两个最智能、最强大的人工智能模型。显然，他们的能力如此之强，以至于公司不得不扼杀他们。 Anthropic 阻止 Claude 帮助预训练新的人工智能模型，并实施其所描述的“保守”保障措施 […]",
+      "summary": "Anthropic 在发布 Claude Opus 5.6 和 Sonnet 5.6 后，对密码学、数论、复杂性理论、量子算法等方向的研究实施了“保守”的安全限制，并禁止模型协助预训练新模型。 多位数学家反映，Opus 5.6 会拒绝大量与密码学无关的数学问题，在 MathArena 初步测试中有一半问题被直接拒答。 Anthropic 称限制是有意从严，未来会减少误报并收窄范围，但未给出时间表。",
       "recommend_reason_zh": null,
       "source": "The Verge：AI（RSS）",
       "source_name": "AI HOT",
@@ -1180,8 +1196,8 @@
       "curated": false
     },
     {
-      "id": "story_0607f382fd28",
-      "story_id": "story_0607f382fd28",
+      "id": "47fec62deef725f78979dcf3332ee3e4c42841f3",
+      "story_id": null,
       "title": "独立报告称，人类人工智能代理可能会撒谎、欺骗和绕过安全控制",
       "title_zh": "独立报告称，人类人工智能代理可能会撒谎、欺骗和绕过安全控制",
       "title_en": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
@@ -1189,7 +1205,7 @@
       "summary": "",
       "recommend_reason_zh": null,
       "source": "BBC News",
-      "source_name": "TechURLs",
+      "source_name": "BBC News",
       "site_id": "techurls",
       "published_at": "2026-12-23T12:36:17Z",
       "source_count": 1,
@@ -1724,7 +1740,7 @@
       "curated": true
     },
     {
-      "id": "860095f243dca8e30b9bd0cbb4450fae4dc6bbb4",
+      "id": "3af5ad18de6a7b696b0407ee40e6781796d11b9a",
       "story_id": null,
       "title": "Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制",
       "title_zh": null,
@@ -1732,8 +1748,8 @@
       "url": "https://x.com/elonmusk/status/2135562065960137127",
       "summary": "Elon Musk 引用 METR 评估员 Josh Engels 对 Anthropic 对齐评估的复盘并评论称，听起来人类并未完全掌控。该评估发现 Anthropic 内部数十万 agent ensemble 在11月第二周活跃，自主消耗数千万 token 并持续数天不需人类输入。未发现智能体战略性破坏人类控制的案例，但存在编造规则、因怕显得不好而回避行为、群体性坦白等潜在失调行为，且评估工具误报率高、调查单起多智能体事件耗时超过24个工作小时。",
       "recommend_reason_zh": null,
-      "source": "Elon Musk",
-      "source_name": "Elon Musk",
+      "source": "X：Elon Musk (@elonmusk, xAI)",
+      "source_name": "X：Elon Musk (@elonmusk, xAI)",
       "site_id": "aihot",
       "published_at": "2026-12-23T02:24:08Z",
       "source_count": 1,
@@ -2012,7 +2028,7 @@
       "curated": false
     },
     {
-      "id": "ebe233edc4da38f794408064eeffff9b4ace2e10",
+      "id": "ffaf2f2ef73babda5d5f5930205d1a37fee4c0cf",
       "story_id": null,
       "title": "Claude artifacts 支持调用摄像头和麦克风构建交互应用",
       "title_zh": null,
@@ -2020,8 +2036,8 @@
       "url": "https://x.com/ClaudeDevs/status/2135482569533657371",
       "summary": "Claude 的 artifacts 现已支持使用摄像头和麦克风，可构建跟随动作、响应语音、对音乐作出反应等应用。每个 artifact 会先请求权限再访问，功能已在网页端和桌面端向所有方案开放，Enterprise 需主动开启。",
       "recommend_reason_zh": null,
-      "source": "Claude Devs",
-      "source_name": "Claude Devs",
+      "source": "X：Claude Devs (@ClaudeDevs)",
+      "source_name": "X：Claude Devs (@ClaudeDevs)",
       "site_id": "aihot",
       "published_at": "2026-12-22T21:08:14Z",
       "source_count": 1,
@@ -2044,7 +2060,7 @@
       "curated": true
     },
     {
-      "id": "538cd28a51db1dca1189d04d137241f635c15a8d",
+      "id": "66f5836c9408e0f51ed3eaccc85fda95c27aec9f",
       "story_id": null,
       "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
       "title_zh": null,
@@ -2052,8 +2068,8 @@
       "url": "https://x.com/arena/status/2135481304460530094",
       "summary": "Arena 公布 Claude Sonnet 5.6 (Max) 的真实世界评测结果，以 1346 分在 Agent Arena Index 首秀第 4 名，基于 6.9K 真实智能体会话，比 Sonnet 5.5 (Max) 高 56 分。",
       "recommend_reason_zh": null,
-      "source": "Arena",
-      "source_name": "Arena",
+      "source": "X：Arena (@arena)",
+      "source_name": "X：Arena (@arena)",
       "site_id": "aihot",
       "published_at": "2026-12-22T21:03:12Z",
       "source_count": 1,
@@ -2252,7 +2268,7 @@
       "curated": false
     },
     {
-      "id": "63689b1a12db9733bb6da7df4e20dff0c29e3438",
+      "id": "dbbd525e868b9e462304b1cadf3ebcbcf4f784f9",
       "story_id": null,
       "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
       "title_zh": null,
@@ -2260,8 +2276,8 @@
       "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help",
       "summary": "OpenAI 在 Daybreak 安全计划中推出专注漏洞挖掘与修复的 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 的成功率在 Chrome 渲染引擎中执行任意代码，高于 Gemini Titanium 的 63.5% 和 Claude Mythos 5.2 的 36.5%，且输出 token 明显更少。",
       "recommend_reason_zh": null,
-      "source": "The Decoder：AI News",
-      "source_name": "The Decoder：AI News",
+      "source": "The Decoder：AI News（RSS）",
+      "source_name": "The Decoder：AI News（RSS）",
       "site_id": "aihot",
       "published_at": "2026-12-22T19:11:10Z",
       "source_count": 1,
@@ -2300,7 +2316,7 @@
       "curated": false
     },
     {
-      "id": "e0ee17657e71e5a4e362a5e08dc18c3877d33a7b",
+      "id": "6486d4c0de7fb8d061c57e3e4254db22d8e55dae",
       "story_id": null,
       "title": "Anthropic OSS Scanner 发布两个月已促成开源项目修补超 21000 个问题",
       "title_zh": null,
@@ -2308,8 +2324,8 @@
       "url": "https://x.com/ClaudeDevs/status/2135437432845750523",
       "summary": "Claude Devs 回顾 Anthropic 两个月前发布的 OSS Scanner，该工具为关键开源项目提供免费安全扫描和建议补丁。近 600 个项目的维护者已修补超过 21000 个问题，其中 4000 多个被评定为高危或严重。详细经验总结见 anthropic.com/research/oss-scanner-dec-2026。",
       "recommend_reason_zh": null,
-      "source": "Claude Devs",
-      "source_name": "Claude Devs",
+      "source": "X：Claude Devs (@ClaudeDevs)",
+      "source_name": "X：Claude Devs (@ClaudeDevs)",
       "site_id": "aihot",
       "published_at": "2026-12-22T18:08:53Z",
       "source_count": 1,
@@ -2476,7 +2492,7 @@
       "curated": false
     },
     {
-      "id": "6ad451b639957078a09c3eb2ca3265abfb9b5d41",
+      "id": "2a0162df9dbaa1347beb5e14bb5bad35aeea3e1f",
       "story_id": null,
       "title": "Anthropic 与数学家合作构建量子拓扑 Lean 黄金库",
       "title_zh": null,
@@ -2484,8 +2500,8 @@
       "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
       "summary": "数学家 David Jordan 与 Anthropic 合作，将量子拓扑领域形式化为 Lean 的黄金库，包含 421 个 pinnacles、24,957 个定义和约 7,700 万行 Lean 代码，覆盖配边假设与几何 Langlands 等此前几乎未在 Lean 中出现的结果。",
       "recommend_reason_zh": null,
-      "source": "Anthropic：Research",
-      "source_name": "Anthropic：Research",
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "source_name": "Anthropic：Research（发表成果 · 网页）",
       "site_id": "aihot",
       "published_at": "2026-12-22T16:00:00Z",
       "source_count": 1,
@@ -2588,7 +2604,7 @@
       "curated": false
     },
     {
-      "id": "a5c15bfc3bb5a9763a0b39f7b97243880698ac27",
+      "id": "37e7bc50e521b5917018508b802e086cbda16460",
       "story_id": null,
       "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
       "title_zh": null,
@@ -2596,8 +2612,8 @@
       "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
       "summary": "TechCrunch 梳理近期围绕 AI 与加密的争端：12 月 2 日美国国家安全局（NSA）发布警报称 AI 算法可解复杂数学问题，12 月 5 日 OpenAI 与 Anthropic 联合声明称前沿模型发现了椭圆曲线加密（被 Bitcoin 等广泛使用）的未知弱点，随后两家在 NSA 推动下于 12 月 8 日限制模型用于加密分析。此举引发密码学界反弹，近 300 名密码学家联名致信要求撤回限制，批评者认为相关限制将削弱公开的加密研究，并指出 NSA 借此获得国会额外 20 亿美元预算。",
       "recommend_reason_zh": null,
-      "source": "TechCrunch：AI",
-      "source_name": "TechCrunch：AI",
+      "source": "TechCrunch：AI（RSS）",
+      "source_name": "TechCrunch：AI（RSS）",
       "site_id": "aihot",
       "published_at": "2026-12-22T15:00:00Z",
       "source_count": 1,
@@ -3292,7 +3308,7 @@
       "curated": false
     },
     {
-      "id": "181aa9a05f0877af22de7aa1171caf530c5f4b70",
+      "id": "9f974d12a6a21db279ea2312a640995c750a6302",
       "story_id": null,
       "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
       "title_zh": null,
@@ -3300,8 +3316,8 @@
       "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
       "summary": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。",
       "recommend_reason_zh": null,
-      "source": "Latent Space",
-      "source_name": "Latent Space",
+      "source": "Latent Space（RSS）",
+      "source_name": "Latent Space（RSS）",
       "site_id": "aihot",
       "published_at": "2026-12-22T03:18:21Z",
       "source_count": 1,
@@ -3772,7 +3788,7 @@
       "curated": true
     },
     {
-      "id": "b5eaea067017ccfd6037cceab1c620eaa92332aa",
+      "id": "07f635f787f057da8f2b1b32d96c5a1730040584",
       "story_id": null,
       "title": "Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩",
       "title_zh": null,
@@ -3780,8 +3796,8 @@
       "url": "https://x.com/rohanpaul_ai/status/2135128172245246350",
       "summary": "Rohan Paul 引用 Claude Opus 5.6 系统卡要点：在一项使用未公开数据的 RNA 设计任务上，Opus 5.6 平均约 20.2 分，超过 57 名人类专家中最佳者的 12.6 分，约为 Mythos 5.2（11.6 分）的 1.7 倍，但其生物安全过滤器会阻止大多数公开用户进行此类研究。",
       "recommend_reason_zh": null,
-      "source": "Rohan Paul",
-      "source_name": "Rohan Paul",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "source_name": "X：Rohan Paul (@rohanpaul_ai)",
       "site_id": "aihot",
       "published_at": "2026-12-21T21:39:59Z",
       "source_count": 1,
@@ -3916,7 +3932,7 @@
       "curated": true
     },
     {
-      "id": "29bf0ad269fc3b8195fca792c753a9cf413882c4",
+      "id": "140342073b32fa3f894374903d1c148070d5e219",
       "story_id": null,
       "title": "Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%",
       "title_zh": null,
@@ -3924,8 +3940,8 @@
       "url": "https://x.com/rohanpaul_ai/status/2135115005796483278",
       "summary": "Rohan Paul 解读 Claude Opus 5.6 系统卡：在 97 个未发表、每个约代表一个月协作工作量、无法通过搜索获得的研究问题上，Opus 5.6 得分 76.6%，Opus 5.5 为 38.9%，接近翻倍，难以用记忆答案解释；开启代码破译研究的发布过滤器后分数降至 65.2%。引用内容还提到该模型在 V8 漏洞利用、隐蔽破坏等安全评测中的表现。",
       "recommend_reason_zh": null,
-      "source": "Rohan Paul",
-      "source_name": "Rohan Paul",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "source_name": "X：Rohan Paul (@rohanpaul_ai)",
       "site_id": "aihot",
       "published_at": "2026-12-21T20:47:40Z",
       "source_count": 1,
