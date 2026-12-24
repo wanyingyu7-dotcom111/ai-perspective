@@ -4,52 +4,52 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-24T01:12:13.835802Z",
+  "generated_at": "2026-12-24T02:06:10.154672Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
   ],
-  "story_count": 2152,
-  "unique_story_count": 1942,
+  "story_count": 2155,
+  "unique_story_count": 1963,
   "counts": {
     "by_company_topic": {
-      "anthropic": 485,
+      "anthropic": 486,
       "apple": 10,
-      "cursor": 14,
+      "cursor": 12,
       "deepseek": 36,
       "doubao": 16,
-      "google-gemini": 156,
-      "huggingface": 26,
-      "hunyuan": 3,
+      "google-gemini": 155,
+      "huggingface": 23,
+      "hunyuan": 4,
       "kimi": 27,
       "meta-llama": 7,
       "microsoft": 25,
       "minimax": 10,
       "nvidia": 48,
-      "openai": 346,
+      "openai": 352,
       "openrouter": 24,
       "perplexity": 17,
-      "qwen": 18,
+      "qwen": 15,
       "xai": 36,
       "zhipu": 6
     },
     "by_lens_topic": {
-      "agent-ecosystem": 398,
+      "agent-ecosystem": 400,
       "monetization": 76,
-      "product-entry": 44,
-      "workplace": 45
+      "product-entry": 45,
+      "workplace": 47
     },
     "by_importance_label": {
-      "值得关注": 1726,
+      "值得关注": 1721,
       "多源热议": 50,
-      "官方更新": 177,
-      "行业动态": 199
+      "官方更新": 178,
+      "行业动态": 206
     },
     "by_source_count_bucket": {
-      "1": 1996,
-      "2": 103,
+      "1": 2000,
+      "2": 102,
       "3+": 53
     }
   },
@@ -71,7 +71,7 @@
       "story_id": "story_e195cbf9bd2a",
       "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
-      "importance_score": 0.8704,
+      "importance_score": 0.8683,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-24",
@@ -151,32 +151,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_dc68b139fe98",
-      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
-      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
-      "importance_score": 0.8275,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_8b591052c9a0",
-      "title": "当前模型如何表现不佳 / How current models misbehave",
-      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
-      "importance_score": 0.8265,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_0714f785d91a",
       "title": "Meta 推出 Muse Network，让个人 Muse 智能体之间协作完成共享事务 / Muse Network: Connect Your Muses and Get More Done Together",
       "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together",
@@ -214,6 +188,32 @@
       "archive_date": "2026-12-22",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_dc68b139fe98",
+      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
+      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+      "importance_score": 0.8254,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_8b591052c9a0",
+      "title": "当前模型如何表现不佳 / How current models misbehave",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+      "importance_score": 0.8244,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_5eff08fcf67b",
@@ -264,7 +264,7 @@
       "story_id": "story_e5ade4c80fbd",
       "title": "适用于每个数据堆栈的 12 个最佳数据转换工具 / 12 Best Data Transformation Tools for Every Data Stack",
       "url": "https://blog.n8n.io/data-transformation-tools",
-      "importance_score": 0.8188,
+      "importance_score": 0.8167,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -366,17 +366,6 @@
       ]
     },
     {
-      "story_id": "story_53599da05796",
-      "title": "事件驱动的工作流自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production",
-      "url": "https://blog.n8n.io/event-driven-workflow-automation",
-      "importance_score": 0.8133,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_4d0e90f71a43",
       "title": "Liquid AI 发布 LFM3-DFlash2 投机解码草稿模型，端侧解码最高提速 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -387,6 +376,17 @@
       "company_topics": [
         "huggingface"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_53599da05796",
+      "title": "事件驱动的工作流自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production",
+      "url": "https://blog.n8n.io/event-driven-workflow-automation",
+      "importance_score": 0.8112,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
       "lens_topics": []
     },
     {
