@@ -4,31 +4,31 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-24T09:28:18.589839Z",
+  "generated_at": "2026-12-24T10:11:47.014461Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
   ],
-  "story_count": 2174,
-  "unique_story_count": 2092,
+  "story_count": 2175,
+  "unique_story_count": 2105,
   "counts": {
     "by_company_topic": {
-      "anthropic": 486,
+      "anthropic": 491,
       "apple": 11,
       "cursor": 11,
       "deepseek": 36,
       "doubao": 17,
-      "google-gemini": 157,
+      "google-gemini": 155,
       "huggingface": 23,
       "hunyuan": 7,
-      "kimi": 22,
+      "kimi": 21,
       "meta-llama": 7,
       "microsoft": 23,
       "minimax": 9,
       "nvidia": 47,
-      "openai": 365,
+      "openai": 367,
       "openrouter": 24,
       "perplexity": 17,
       "qwen": 15,
@@ -37,18 +37,18 @@
     },
     "by_lens_topic": {
       "agent-ecosystem": 399,
-      "monetization": 80,
+      "monetization": 81,
       "product-entry": 46,
       "workplace": 46
     },
     "by_importance_label": {
-      "值得关注": 1739,
+      "值得关注": 1742,
       "多源热议": 50,
       "官方更新": 183,
-      "行业动态": 202
+      "行业动态": 200
     },
     "by_source_count_bucket": {
-      "1": 2021,
+      "1": 2022,
       "2": 100,
       "3+": 53
     }
@@ -115,7 +115,7 @@
       "story_id": "story_e195cbf9bd2a",
       "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
-      "importance_score": 0.8516,
+      "importance_score": 0.85,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-24",
@@ -148,30 +148,6 @@
       "company_topics": [
         "openai"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_5f8d8f0a701d",
-      "title": "难以清理 AI 代理数据？在 10 分钟的对话中构建 AgentLoop 管道！ / Struggling to Clean AI Agent Data? Build an AgentLoop Pipeline in a 10-Minute Conversation!",
-      "url": "https://www.alibabacloud.com/blog/struggling-to-clean-ai-agent-data-build-an-agentloop-pipeline-in-a-10-minute-conversation_603930",
-      "importance_score": 0.827,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_05b6671a0977",
-      "title": "我们使用 AI 为 AgentLoop 构建水下探索游戏，并将其开源 / We Used AI to Build an Underwater Exploration Game for AgentLoop—and Open-Sourced It",
-      "url": "https://www.alibabacloud.com/blog/we-used-ai-to-build-an-underwater-exploration-game-for-agentloop%E2%80%94and-open-sourced-it_603931",
-      "importance_score": 0.827,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -210,6 +186,30 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_5f8d8f0a701d",
+      "title": "难以清理 AI 代理数据？在 10 分钟的对话中构建 AgentLoop 管道！ / Struggling to Clean AI Agent Data? Build an AgentLoop Pipeline in a 10-Minute Conversation!",
+      "url": "https://www.alibabacloud.com/blog/struggling-to-clean-ai-agent-data-build-an-agentloop-pipeline-in-a-10-minute-conversation_603930",
+      "importance_score": 0.8254,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_05b6671a0977",
+      "title": "我们使用 AI 为 AgentLoop 构建水下探索游戏，并将其开源 / We Used AI to Build an Underwater Exploration Game for AgentLoop—and Open-Sourced It",
+      "url": "https://www.alibabacloud.com/blog/we-used-ai-to-build-an-underwater-exploration-game-for-agentloop%E2%80%94and-open-sourced-it_603931",
+      "importance_score": 0.8254,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
       "company_topics": [],
       "lens_topics": []
     },
@@ -366,19 +366,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_dc68b139fe98",
-      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
-      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
-      "importance_score": 0.8091,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_c4a92aa32d76",
       "title": "OpenAI 提议用 perplexity 给 AI 发展设限，研究者指出盲区",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
@@ -438,10 +425,10 @@
       ]
     },
     {
-      "story_id": "story_8b591052c9a0",
-      "title": "当前模型如何表现不佳 / How current models misbehave",
-      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
-      "importance_score": 0.8082,
+      "story_id": "story_dc68b139fe98",
+      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
+      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+      "importance_score": 0.8076,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -461,6 +448,19 @@
       "company_topics": [],
       "lens_topics": [
         "product-entry",
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_8b591052c9a0",
+      "title": "当前模型如何表现不佳 / How current models misbehave",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+      "importance_score": 0.8067,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
         "agent-ecosystem"
       ]
     },
@@ -544,7 +544,7 @@
       "story_id": "story_e5ade4c80fbd",
       "title": "适用于每个数据堆栈的 12 个最佳数据转换工具 / 12 Best Data Transformation Tools for Every Data Stack",
       "url": "https://blog.n8n.io/data-transformation-tools",
-      "importance_score": 0.8002,
+      "importance_score": 0.7987,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
