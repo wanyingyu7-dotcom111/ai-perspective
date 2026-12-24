@@ -4,23 +4,23 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-24T10:11:47.014461Z",
+  "generated_at": "2026-12-24T10:30:50.324292Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
   ],
-  "story_count": 2175,
-  "unique_story_count": 2105,
+  "story_count": 2170,
+  "unique_story_count": 2108,
   "counts": {
     "by_company_topic": {
-      "anthropic": 491,
+      "anthropic": 489,
       "apple": 11,
       "cursor": 11,
       "deepseek": 36,
       "doubao": 17,
-      "google-gemini": 155,
+      "google-gemini": 154,
       "huggingface": 23,
       "hunyuan": 7,
       "kimi": 21,
@@ -28,7 +28,7 @@
       "microsoft": 23,
       "minimax": 9,
       "nvidia": 47,
-      "openai": 367,
+      "openai": 368,
       "openrouter": 24,
       "perplexity": 17,
       "qwen": 15,
@@ -36,20 +36,20 @@
       "zhipu": 6
     },
     "by_lens_topic": {
-      "agent-ecosystem": 399,
+      "agent-ecosystem": 400,
       "monetization": 81,
-      "product-entry": 46,
+      "product-entry": 45,
       "workplace": 46
     },
     "by_importance_label": {
-      "值得关注": 1742,
+      "值得关注": 1736,
       "多源热议": 50,
       "官方更新": 183,
-      "行业动态": 200
+      "行业动态": 201
     },
     "by_source_count_bucket": {
-      "1": 2022,
-      "2": 100,
+      "1": 2018,
+      "2": 99,
       "3+": 53
     }
   },
@@ -115,7 +115,7 @@
       "story_id": "story_e195cbf9bd2a",
       "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
-      "importance_score": 0.85,
+      "importance_score": 0.8494,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-24",
@@ -193,7 +193,7 @@
       "story_id": "story_5f8d8f0a701d",
       "title": "难以清理 AI 代理数据？在 10 分钟的对话中构建 AgentLoop 管道！ / Struggling to Clean AI Agent Data? Build an AgentLoop Pipeline in a 10-Minute Conversation!",
       "url": "https://www.alibabacloud.com/blog/struggling-to-clean-ai-agent-data-build-an-agentloop-pipeline-in-a-10-minute-conversation_603930",
-      "importance_score": 0.8254,
+      "importance_score": 0.8246,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -206,7 +206,7 @@
       "story_id": "story_05b6671a0977",
       "title": "我们使用 AI 为 AgentLoop 构建水下探索游戏，并将其开源 / We Used AI to Build an Underwater Exploration Game for AgentLoop—and Open-Sourced It",
       "url": "https://www.alibabacloud.com/blog/we-used-ai-to-build-an-underwater-exploration-game-for-agentloop%E2%80%94and-open-sourced-it_603931",
-      "importance_score": 0.8254,
+      "importance_score": 0.8246,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -425,19 +425,6 @@
       ]
     },
     {
-      "story_id": "story_dc68b139fe98",
-      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
-      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
-      "importance_score": 0.8076,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_d91f8f6530a3",
       "title": "Instinct 成为首个获准接入 Amazon 商品列表的 AI 智能体",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
@@ -452,10 +439,10 @@
       ]
     },
     {
-      "story_id": "story_8b591052c9a0",
-      "title": "当前模型如何表现不佳 / How current models misbehave",
-      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
-      "importance_score": 0.8067,
+      "story_id": "story_dc68b139fe98",
+      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
+      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+      "importance_score": 0.8069,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -502,6 +489,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_8b591052c9a0",
+      "title": "当前模型如何表现不佳 / How current models misbehave",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+      "importance_score": 0.8061,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_c9e932311006",
       "title": "Luma Build 简介：创意应用商店 / Introducing Luma Build: the app store for creatives",
       "url": "https://lumalabs.ai/news/introducing-luma-build",
@@ -544,7 +544,7 @@
       "story_id": "story_e5ade4c80fbd",
       "title": "适用于每个数据堆栈的 12 个最佳数据转换工具 / 12 Best Data Transformation Tools for Every Data Stack",
       "url": "https://blog.n8n.io/data-transformation-tools",
-      "importance_score": 0.7987,
+      "importance_score": 0.798,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
