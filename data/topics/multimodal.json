@@ -3,13 +3,13 @@
   "name": "多模态",
   "description": "文本之外的能力：视觉理解、图文混合、音视频输入输出。",
   "group": "tech",
-  "item_count": 5,
-  "listed_count": 5,
-  "recent_item_count": 5,
+  "item_count": 4,
+  "listed_count": 4,
+  "recent_item_count": 4,
   "latest_title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理",
   "latest_published_at": "2026-12-23T20:11:04Z",
   "items_url": "data/topics/multimodal.json",
-  "generated_at": "2026-12-23T22:00:12.261224Z",
+  "generated_at": "2026-12-23T23:55:06.707870Z",
   "items": [
     {
       "id": "story_e195cbf9bd2a",
@@ -73,22 +73,6 @@
       "site_id": "official_ai",
       "published_at": "2026-12-23T00:00:00Z",
       "source_count": 2,
-      "curated": true
-    },
-    {
-      "id": "story_fe995eb03ee0",
-      "story_id": "story_fe995eb03ee0",
-      "title": "OpenRouter 公布 Batch API 自 beta 以来的多项更新",
-      "title_zh": "OpenRouter 公布 Batch API 自 beta 以来的多项更新",
-      "title_en": "Batch pipelines no longer need custom polling loops or provider-specific file formats.",
-      "url": "https://x.com/OpenRouter/status/2135506821100245350",
-      "summary": "OpenRouter 公布 Batch API 自 beta 以来的更新，批处理管线不再需要自定义轮询循环或适配各厂商的文件格式。 新增能力包括通过 callback_url 发送签名 webhook、游标分页的标准化结果接口、运行中取消与批量删除，以及文件、音频、公开图片和 YouTube URL 等多模态输入与批量图像生成、语音转文字输出。",
-      "recommend_reason_zh": null,
-      "source": "X：OpenRouter (@OpenRouter)",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-22T22:44:36Z",
-      "source_count": 1,
       "curated": true
     }
   ]
