@@ -3,13 +3,13 @@
   "name": "部署工程",
   "description": "把模型跑起来：推理优化、显存与成本、Serving 与基础设施。",
   "group": "tech",
-  "item_count": 9,
-  "listed_count": 9,
-  "recent_item_count": 8,
+  "item_count": 8,
+  "listed_count": 8,
+  "recent_item_count": 7,
   "latest_title": "[推广] Claude 独享环境到底部署了什么？拆开讲清",
   "latest_published_at": "2026-12-24T19:11:48Z",
   "items_url": "data/topics/inference.json",
-  "generated_at": "2026-12-24T20:52:58.396808Z",
+  "generated_at": "2026-12-24T21:59:10.267808Z",
   "items": [
     {
       "id": "story_cc8402b27ead",
@@ -122,22 +122,6 @@
       "published_at": "2026-12-23T23:30:21.762000Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_a91b10db710a",
-      "story_id": "story_a91b10db710a",
-      "title": "Halo 竞赛冠军微调 4B 模型做加密推理",
-      "title_zh": "Halo 竞赛冠军微调 4B 模型做加密推理",
-      "title_en": "Encrypted inference is becoming something you can train a model for.",
-      "url": "https://x.com/rohanpaul_ai/status/2135850765663306227",
-      "summary": "加密推理正在变成可以专门训练模型去做的事。 @whitecircle Halo 竞赛总冠军针对 CKKS（加密数据上的数学运算）微调了 Nemotron-3-Nano-4B。 CKKS 无法直接运行非线性函数，通常用多项式近似，多项式电路准确率从 38.9% 提升到 67.5%。",
-      "recommend_reason_zh": null,
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-23T21:31:19Z",
-      "source_count": 1,
-      "curated": true
     },
     {
       "id": "a285414248d17b0c6822dba4db3f48ceab02add7",

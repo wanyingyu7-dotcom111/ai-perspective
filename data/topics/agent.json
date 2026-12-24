@@ -3,14 +3,30 @@
   "name": "Agent 智能体",
   "description": "让模型规划、调用工具、完成多步任务：Agent 框架、评测与产品形态。",
   "group": "tech",
-  "item_count": 48,
-  "listed_count": 48,
-  "recent_item_count": 48,
-  "latest_title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
-  "latest_published_at": "2026-12-24T20:30:01Z",
+  "item_count": 47,
+  "listed_count": 47,
+  "recent_item_count": 47,
+  "latest_title": "微软等论文：LLM 难判研究想法成败，选更大胆者胜出",
+  "latest_published_at": "2026-12-24T20:46:26Z",
   "items_url": "data/topics/agent.json",
-  "generated_at": "2026-12-24T20:52:58.396808Z",
+  "generated_at": "2026-12-24T21:59:10.267808Z",
   "items": [
+    {
+      "id": "story_33794e49450a",
+      "story_id": "story_33794e49450a",
+      "title": "微软等论文：LLM 难判研究想法成败，选更大胆者胜出",
+      "title_zh": "微软等论文：LLM 难判研究想法成败，选更大胆者胜出",
+      "title_en": "New Microsoft+Scale AI other labs paper finds that AI models struggle to predict which AI research ideas will work, and that a 1-line rul...",
+      "url": "https://x.com/rohanpaul_ai/status/2136201858301755675",
+      "summary": "微软与 Scale AI 等实验室的论文发现，AI 模型难以预测哪些 AI 研究想法会奏效。 研究者用不同智能体在同一任务上的历史尝试构建 BoleBench，让 LLM 在隐藏结果的情况下比较两次尝试的得分。 当一个想法明显更大胆时，总是选它正确率达 77.9%，超过全部 16 个 LLM 评委；在 10 次尝试中选最佳时，最强评委正确率为 36%，随机为 10%。",
+      "recommend_reason_zh": null,
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-24T20:46:26Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_e1174d00cd99",
       "story_id": "story_e1174d00cd99",
@@ -62,8 +78,8 @@
     {
       "id": "story_6b1161a55863",
       "story_id": "story_6b1161a55863",
-      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-      "title_zh": null,
+      "title": "OpenAI 揭示其人工智能的成因代理人举办虚拟婚礼",
+      "title_zh": "OpenAI 揭示其人工智能的成因代理人举办虚拟婚礼",
       "title_en": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
       "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
       "summary": "",
@@ -78,8 +94,8 @@
     {
       "id": "story_7fde6e0e1485",
       "story_id": "story_7fde6e0e1485",
-      "title": "AI coding startup Factory acquires browser-agent maker Composite",
-      "title_zh": null,
+      "title": "AI 编码初创公司 Factory 收购浏览器代理制造商 Composite",
+      "title_zh": "AI 编码初创公司 Factory 收购浏览器代理制造商 Composite",
       "title_en": "AI coding startup Factory acquires browser-agent maker Composite",
       "url": "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
       "summary": "",
@@ -92,8 +108,8 @@
       "curated": false
     },
     {
-      "id": "story_0c6bc149f058",
-      "story_id": "story_0c6bc149f058",
+      "id": "story_8509c989eebd",
+      "story_id": "story_8509c989eebd",
       "title": "Anthropic 的 AI 智能体“影子公司”",
       "title_zh": "Anthropic 的 AI 智能体“影子公司”",
       "title_en": null,
@@ -104,8 +120,8 @@
       "source_name": "Buzzing",
       "site_id": "buzzing",
       "published_at": "2026-12-24T17:51:46.035000Z",
-      "source_count": 3,
-      "curated": true
+      "source_count": 1,
+      "curated": false
     },
     {
       "id": "story_6843e3ab782a",
@@ -690,7 +706,7 @@
       "title_zh": "让代理构建您的代理：使用 AgentCore 就这么简单",
       "title_en": "Let an Agent Build Your Agent: It's That Simple with AgentCore",
       "url": "https://www.alibabacloud.com/blog/let-an-agent-build-your-agent-its-that-simple-with-agentcore_603932",
-      "summary": "Let an Agent Build Your Agent: It's That Simple with AgentCore This article introduces how to use Alibaba Cloud AgentCore's AC Manage Skill to enable AI agents to automatically build and deploy other agents. Alibaba Cloud Native Community December 24, 2026 449",
+      "summary": "Let an Agent Build Your Agent: It's That Simple with AgentCore This article introduces how to use Alibaba Cloud AgentCore's AC Manage Skill to enable AI agents to automatically build and deploy other agents. Alibaba Cloud Native Community December 24, 2026 483",
       "recommend_reason_zh": null,
       "source": "Alibaba Cloud Blog",
       "source_name": "Alibaba Cloud Blog",
@@ -746,38 +762,6 @@
       "published_at": "2026-12-23T22:52:00Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "story_e46df9c1a3e3",
-      "story_id": "story_e46df9c1a3e3",
-      "title": "We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier. Agents will be involved in most financial decisions, running every major industrial system in the world,...",
-      "title_zh": null,
-      "title_en": "We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier. Agents will be involved in most financial decisions, running every major industrial system in the world,...",
-      "url": "https://x.com/levie/status/2135847534958682299",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "Follow Builders · X · Aaron Levie",
-      "source_name": "Follow Builders",
-      "site_id": "followbuilders",
-      "published_at": "2026-12-23T21:18:29Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
-      "id": "8c8f739f9f5b9498acf8a386d6eaaf91e23c2f84",
-      "story_id": null,
-      "title": "Anthropic 的 AI 代理“影子公司”",
-      "title_zh": "Anthropic 的 AI 代理“影子公司”",
-      "title_en": "Anthropic's \"shadow company\" of AI agents",
-      "url": "https://news.ycombinator.com/item?id=51028795",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "hackernews",
-      "source_name": "hackernews",
-      "site_id": "newsnow",
-      "published_at": "2026-12-23T20:58:30Z",
-      "source_count": 1,
-      "curated": false
     }
   ]
 }
