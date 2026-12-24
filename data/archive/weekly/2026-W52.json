@@ -4,52 +4,52 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-24T10:30:50.324292Z",
+  "generated_at": "2026-12-24T12:03:31.625797Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
   ],
-  "story_count": 2170,
-  "unique_story_count": 2108,
+  "story_count": 2185,
+  "unique_story_count": 2145,
   "counts": {
     "by_company_topic": {
-      "anthropic": 489,
+      "anthropic": 490,
       "apple": 11,
       "cursor": 11,
       "deepseek": 36,
-      "doubao": 17,
-      "google-gemini": 154,
-      "huggingface": 23,
+      "doubao": 18,
+      "google-gemini": 156,
+      "huggingface": 24,
       "hunyuan": 7,
       "kimi": 21,
       "meta-llama": 7,
       "microsoft": 23,
       "minimax": 9,
-      "nvidia": 47,
-      "openai": 368,
+      "nvidia": 49,
+      "openai": 378,
       "openrouter": 24,
       "perplexity": 17,
       "qwen": 15,
-      "xai": 35,
+      "xai": 34,
       "zhipu": 6
     },
     "by_lens_topic": {
-      "agent-ecosystem": 400,
-      "monetization": 81,
+      "agent-ecosystem": 406,
+      "monetization": 82,
       "product-entry": 45,
-      "workplace": 46
+      "workplace": 47
     },
     "by_importance_label": {
-      "值得关注": 1736,
+      "值得关注": 1748,
       "多源热议": 50,
       "官方更新": 183,
-      "行业动态": 201
+      "行业动态": 204
     },
     "by_source_count_bucket": {
-      "1": 2018,
-      "2": 99,
+      "1": 2032,
+      "2": 100,
       "3+": 53
     }
   },
@@ -115,7 +115,7 @@
       "story_id": "story_e195cbf9bd2a",
       "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
-      "importance_score": 0.8494,
+      "importance_score": 0.8461,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-24",
@@ -190,10 +190,23 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_5eff08fcf67b",
+      "title": "MiniMax 与四家领先的 EDA 公司建立战略合作伙伴关系，以推进人工智能驱动的芯片设计 / MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
+      "url": "https://www.minimax.io/blog/eda-chip-design",
+      "importance_score": 0.8236,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "minimax"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_5f8d8f0a701d",
       "title": "难以清理 AI 代理数据？在 10 分钟的对话中构建 AgentLoop 管道！ / Struggling to Clean AI Agent Data? Build an AgentLoop Pipeline in a 10-Minute Conversation!",
       "url": "https://www.alibabacloud.com/blog/struggling-to-clean-ai-agent-data-build-an-agentloop-pipeline-in-a-10-minute-conversation_603930",
-      "importance_score": 0.8246,
+      "importance_score": 0.8212,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -206,24 +219,11 @@
       "story_id": "story_05b6671a0977",
       "title": "我们使用 AI 为 AgentLoop 构建水下探索游戏，并将其开源 / We Used AI to Build an Underwater Exploration Game for AgentLoop—and Open-Sourced It",
       "url": "https://www.alibabacloud.com/blog/we-used-ai-to-build-an-underwater-exploration-game-for-agentloop%E2%80%94and-open-sourced-it_603931",
-      "importance_score": 0.8246,
+      "importance_score": 0.8212,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_5eff08fcf67b",
-      "title": "MiniMax 与四家领先的 EDA 公司建立战略合作伙伴关系，以推进人工智能驱动的芯片设计 / MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
-      "url": "https://www.minimax.io/blog/eda-chip-design",
-      "importance_score": 0.8236,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "minimax"
-      ],
       "lens_topics": []
     },
     {
@@ -439,19 +439,6 @@
       ]
     },
     {
-      "story_id": "story_dc68b139fe98",
-      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
-      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
-      "importance_score": 0.8069,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_3430654d814d",
       "title": "豆包输入法iOS端更新，语音输入支持免跳转",
       "url": "https://mp.weixin.qq.com/s/DyMFebYRzZz_cfG1DCJK3Q",
@@ -489,10 +476,23 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_dc68b139fe98",
+      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
+      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+      "importance_score": 0.8038,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_8b591052c9a0",
       "title": "当前模型如何表现不佳 / How current models misbehave",
       "url": "https://www.langchain.com/blog/how-current-models-misbehave",
-      "importance_score": 0.8061,
+      "importance_score": 0.8029,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -541,17 +541,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e5ade4c80fbd",
-      "title": "适用于每个数据堆栈的 12 个最佳数据转换工具 / 12 Best Data Transformation Tools for Every Data Stack",
-      "url": "https://blog.n8n.io/data-transformation-tools",
-      "importance_score": 0.798,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_2a347e5e91a9",
       "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
@@ -576,6 +565,19 @@
       "archive_date": "2026-12-22",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_7b19ab20e3ef",
+      "title": "从“会用”到“离不开”：当智能体走进产业深水区",
+      "url": "https://mp.weixin.qq.com/s/jwe-fGABndXGRifAF4d2fg",
+      "importance_score": 0.7958,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     }
   ]
 }
