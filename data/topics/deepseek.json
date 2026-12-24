@@ -3,13 +3,13 @@
   "name": "DeepSeek",
   "description": "DeepSeek（深度求索）的模型发布、开源权重、推理成本与技术报告。",
   "group": "company",
-  "item_count": 198,
-  "listed_count": 198,
-  "recent_item_count": 148,
+  "item_count": 197,
+  "listed_count": 197,
+  "recent_item_count": 147,
   "latest_title": "成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型",
   "latest_published_at": "2026-12-24T09:01:27.117896Z",
   "items_url": "data/topics/deepseek.json",
-  "generated_at": "2026-12-24T18:01:04.560465Z",
+  "generated_at": "2026-12-24T20:52:58.396808Z",
   "items": [
     {
       "id": "story_5d1147d481c6",
@@ -28,10 +28,10 @@
       "curated": false
     },
     {
-      "id": "story_e195cbf9bd2a",
-      "story_id": "story_e195cbf9bd2a",
-      "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理",
-      "title_zh": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理",
+      "id": "cc868d29b82e88e519aab16d2c950ec951dac477",
+      "story_id": null,
+      "title": "超越预填充解码：通过 TEPD 分解扩展开放权重多模式LLM",
+      "title_zh": "超越预填充解码：通过 TEPD 分解扩展开放权重多模式LLM",
       "title_en": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
       "summary": "Cloudflare 介绍其 tokenize-encode-prefill-decode（TEPD）拆分架构，将 tokenization 与视觉编码从 prefill 中独立出来，并已在 DeepSeek-V4.1-Flash-1214 部署上实现与验证。",
@@ -40,7 +40,7 @@
       "source_name": "Cloudflare Blog",
       "site_id": "official_ai",
       "published_at": "2026-12-23T20:11:04Z",
-      "source_count": 2,
+      "source_count": 1,
       "curated": true
     },
     {
@@ -2602,22 +2602,6 @@
       "published_at": "2026-11-19T17:47:00Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "c901543467e29535cb0e9eb0c48f8432970ece67",
-      "story_id": null,
-      "title": "[推广] DeepSeek 官方资源 6 折接口，注册账号送 1 美元体验额度，300 个送完为止",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://www.v2ex.com/t/1258383",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "V2EX (创意工作者社区)",
-      "source_name": "V2EX (创意工作者社区)",
-      "site_id": "iris",
-      "published_at": "2026-11-19T14:29:43Z",
-      "source_count": 1,
-      "curated": false
     },
     {
       "id": "fb43961960f28fa46085f8f0f98080e6ebc6e104",

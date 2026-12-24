@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-24T18:01:04.560465Z",
+  "generated_at": "2026-12-24T20:52:58.396808Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -12,46 +12,46 @@
     "2026-12-24",
     "2026-12-25"
   ],
-  "story_count": 2525,
-  "unique_story_count": 2210,
+  "story_count": 2493,
+  "unique_story_count": 2229,
   "counts": {
     "by_company_topic": {
-      "anthropic": 559,
+      "anthropic": 544,
       "apple": 11,
       "cursor": 11,
-      "deepseek": 38,
+      "deepseek": 37,
       "doubao": 23,
-      "google-gemini": 177,
+      "google-gemini": 176,
       "huggingface": 24,
       "hunyuan": 12,
       "kimi": 21,
       "meta-llama": 9,
-      "microsoft": 23,
+      "microsoft": 24,
       "minimax": 9,
-      "nvidia": 52,
-      "openai": 473,
-      "openrouter": 28,
-      "perplexity": 18,
+      "nvidia": 50,
+      "openai": 470,
+      "openrouter": 27,
+      "perplexity": 17,
       "qwen": 16,
       "xai": 36,
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 461,
+      "agent-ecosystem": 453,
       "monetization": 98,
       "product-entry": 50,
-      "workplace": 56
+      "workplace": 55
     },
     "by_importance_label": {
-      "值得关注": 2034,
-      "多源热议": 54,
-      "官方更新": 199,
-      "行业动态": 238
+      "值得关注": 2016,
+      "多源热议": 52,
+      "官方更新": 191,
+      "行业动态": 234
     },
     "by_source_count_bucket": {
-      "1": 2364,
-      "2": 104,
-      "3+": 57
+      "1": 2336,
+      "2": 102,
+      "3+": 55
     }
   },
   "top_stories": [
@@ -109,6 +109,22 @@
         "microsoft"
       ],
       "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_81424376de44",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "importance_score": 0.8487,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-25",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
         "workplace"
       ]
     },
@@ -566,19 +582,6 @@
       "archive_date": "2026-12-22",
       "company_topics": [],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_7b19ab20e3ef",
-      "title": "从“会用”到“离不开”：当智能体走进产业深水区",
-      "url": "https://mp.weixin.qq.com/s/jwe-fGABndXGRifAF4d2fg",
-      "importance_score": 0.7958,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     }
   ]
 }

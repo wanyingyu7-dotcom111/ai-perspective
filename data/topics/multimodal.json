@@ -3,13 +3,13 @@
   "name": "多模态",
   "description": "文本之外的能力：视觉理解、图文混合、音视频输入输出。",
   "group": "tech",
-  "item_count": 5,
-  "listed_count": 5,
-  "recent_item_count": 5,
+  "item_count": 4,
+  "listed_count": 4,
+  "recent_item_count": 4,
   "latest_title": "OpenRouter 上线 3D 生成模型",
   "latest_published_at": "2026-12-24T16:21:10Z",
   "items_url": "data/topics/multimodal.json",
-  "generated_at": "2026-12-24T18:01:04.560465Z",
+  "generated_at": "2026-12-24T20:52:58.396808Z",
   "items": [
     {
       "id": "story_12da6a04fa08",
@@ -74,22 +74,6 @@
       "published_at": "2026-12-24T02:06:10.154672Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_e195cbf9bd2a",
-      "story_id": "story_e195cbf9bd2a",
-      "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理",
-      "title_zh": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理",
-      "title_en": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-      "url": "https://blog.cloudflare.com/tepd-disaggregation",
-      "summary": "Cloudflare 介绍其 tokenize-encode-prefill-decode（TEPD）拆分架构，将 tokenization 与视觉编码从 prefill 中独立出来，并已在 DeepSeek-V4.1-Flash-1214 部署上实现与验证。",
-      "recommend_reason_zh": null,
-      "source": "Cloudflare Blog",
-      "source_name": "Cloudflare Blog",
-      "site_id": "official_ai",
-      "published_at": "2026-12-23T20:11:04Z",
-      "source_count": 2,
-      "curated": true
     }
   ]
 }
