@@ -4,53 +4,53 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-24T13:05:08.922114Z",
+  "generated_at": "2026-12-24T15:11:27.570333Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
   ],
-  "story_count": 2182,
-  "unique_story_count": 2157,
+  "story_count": 2177,
+  "unique_story_count": 2172,
   "counts": {
     "by_company_topic": {
       "anthropic": 490,
       "apple": 10,
       "cursor": 11,
       "deepseek": 36,
-      "doubao": 18,
-      "google-gemini": 156,
-      "huggingface": 24,
+      "doubao": 19,
+      "google-gemini": 158,
+      "huggingface": 23,
       "hunyuan": 7,
       "kimi": 21,
-      "meta-llama": 7,
+      "meta-llama": 8,
       "microsoft": 23,
       "minimax": 9,
-      "nvidia": 48,
-      "openai": 380,
-      "openrouter": 24,
+      "nvidia": 47,
+      "openai": 386,
+      "openrouter": 23,
       "perplexity": 17,
       "qwen": 15,
       "xai": 34,
-      "zhipu": 6
+      "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 403,
-      "monetization": 83,
+      "agent-ecosystem": 398,
+      "monetization": 82,
       "product-entry": 44,
       "workplace": 47
     },
     "by_importance_label": {
-      "值得关注": 1748,
-      "多源热议": 50,
-      "官方更新": 183,
-      "行业动态": 201
+      "值得关注": 1750,
+      "多源热议": 48,
+      "官方更新": 180,
+      "行业动态": 199
     },
     "by_source_count_bucket": {
       "1": 2031,
-      "2": 98,
-      "3+": 53
+      "2": 95,
+      "3+": 51
     }
   },
   "top_stories": [
@@ -115,7 +115,7 @@
       "story_id": "story_e195cbf9bd2a",
       "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
-      "importance_score": 0.844,
+      "importance_score": 0.8398,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-24",
@@ -235,30 +235,6 @@
       ]
     },
     {
-      "story_id": "story_5f8d8f0a701d",
-      "title": "难以清理 AI 代理数据？在 10 分钟的对话中构建 AgentLoop 管道！ / Struggling to Clean AI Agent Data? Build an AgentLoop Pipeline in a 10-Minute Conversation!",
-      "url": "https://www.alibabacloud.com/blog/struggling-to-clean-ai-agent-data-build-an-agentloop-pipeline-in-a-10-minute-conversation_603930",
-      "importance_score": 0.819,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_05b6671a0977",
-      "title": "我们使用 AI 为 AgentLoop 构建水下探索游戏，并将其开源 / We Used AI to Build an Underwater Exploration Game for AgentLoop—and Open-Sourced It",
-      "url": "https://www.alibabacloud.com/blog/we-used-ai-to-build-an-underwater-exploration-game-for-agentloop%E2%80%94and-open-sourced-it_603931",
-      "importance_score": 0.819,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_a2556cc715c6",
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -305,6 +281,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_5f8d8f0a701d",
+      "title": "难以清理 AI 代理数据？在 10 分钟的对话中构建 AgentLoop 管道！ / Struggling to Clean AI Agent Data? Build an AgentLoop Pipeline in a 10-Minute Conversation!",
+      "url": "https://www.alibabacloud.com/blog/struggling-to-clean-ai-agent-data-build-an-agentloop-pipeline-in-a-10-minute-conversation_603930",
+      "importance_score": 0.8145,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_393b08e8c545",
       "title": "用于 AI 视频的 Git：使用 HappyWan 进行挑选和合并编辑 / Git for AI Video: Cherry-Picking and Merging Edits with HappyWan",
       "url": "https://www.alibabacloud.com/blog/git-for-ai-video-cherry-picking-and-merging-edits-with-happywan_603926",
@@ -323,6 +312,17 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_05b6671a0977",
+      "title": "我们使用 AI 为 AgentLoop 构建水下探索游戏，并将其开源 / We Used AI to Build an Underwater Exploration Game for AgentLoop—and Open-Sourced It",
+      "url": "https://www.alibabacloud.com/blog/we-used-ai-to-build-an-underwater-exploration-game-for-agentloop%E2%80%94and-open-sourced-it_603931",
+      "importance_score": 0.8145,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
       "company_topics": [],
       "lens_topics": []
     },
@@ -487,32 +487,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_dc68b139fe98",
-      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
-      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
-      "importance_score": 0.8017,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_8b591052c9a0",
-      "title": "当前模型如何表现不佳 / How current models misbehave",
-      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
-      "importance_score": 0.8009,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_30b3eeb7645e",
       "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
@@ -541,6 +515,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_dc68b139fe98",
+      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
+      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+      "importance_score": 0.7976,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_2a347e5e91a9",
       "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
@@ -553,6 +540,19 @@
       ],
       "lens_topics": [
         "monetization"
+      ]
+    },
+    {
+      "story_id": "story_8b591052c9a0",
+      "title": "当前模型如何表现不佳 / How current models misbehave",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+      "importance_score": 0.7968,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
       ]
     },
     {
