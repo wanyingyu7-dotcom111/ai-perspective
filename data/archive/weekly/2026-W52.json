@@ -4,31 +4,31 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-24T03:06:52.186435Z",
+  "generated_at": "2026-12-24T04:10:12.271660Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
   ],
-  "story_count": 2151,
-  "unique_story_count": 1982,
+  "story_count": 2160,
+  "unique_story_count": 2007,
   "counts": {
     "by_company_topic": {
-      "anthropic": 481,
-      "apple": 10,
+      "anthropic": 480,
+      "apple": 11,
       "cursor": 12,
       "deepseek": 35,
       "doubao": 18,
-      "google-gemini": 156,
+      "google-gemini": 157,
       "huggingface": 23,
       "hunyuan": 4,
       "kimi": 27,
       "meta-llama": 7,
       "microsoft": 25,
       "minimax": 10,
-      "nvidia": 48,
-      "openai": 352,
+      "nvidia": 47,
+      "openai": 353,
       "openrouter": 24,
       "perplexity": 17,
       "qwen": 15,
@@ -36,20 +36,20 @@
       "zhipu": 6
     },
     "by_lens_topic": {
-      "agent-ecosystem": 394,
+      "agent-ecosystem": 396,
       "monetization": 75,
-      "product-entry": 44,
+      "product-entry": 45,
       "workplace": 47
     },
     "by_importance_label": {
-      "值得关注": 1717,
+      "值得关注": 1725,
       "多源热议": 50,
-      "官方更新": 178,
-      "行业动态": 206
+      "官方更新": 180,
+      "行业动态": 205
     },
     "by_source_count_bucket": {
-      "1": 1996,
-      "2": 102,
+      "1": 2004,
+      "2": 103,
       "3+": 53
     }
   },
@@ -86,7 +86,7 @@
       "story_id": "story_e195cbf9bd2a",
       "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
-      "importance_score": 0.8659,
+      "importance_score": 0.8634,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-24",
@@ -123,6 +123,30 @@
       "lens_topics": [
         "workplace"
       ]
+    },
+    {
+      "story_id": "story_5f8d8f0a701d",
+      "title": "Struggling to Clean AI Agent Data? Build an AgentLoop Pipeline in a 10-Minute Conversation!",
+      "url": "https://www.alibabacloud.com/blog/struggling-to-clean-ai-agent-data-build-an-agentloop-pipeline-in-a-10-minute-conversation_603930",
+      "importance_score": 0.8395,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_05b6671a0977",
+      "title": "We Used AI to Build an Underwater Exploration Game for AgentLoop—and Open-Sourced It",
+      "url": "https://www.alibabacloud.com/blog/we-used-ai-to-build-an-underwater-exploration-game-for-agentloop%E2%80%94and-open-sourced-it_603931",
+      "importance_score": 0.8395,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_728e9c1540e3",
@@ -206,20 +230,7 @@
       "story_id": "story_dc68b139fe98",
       "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
       "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
-      "importance_score": 0.823,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_8b591052c9a0",
-      "title": "当前模型如何表现不佳 / How current models misbehave",
-      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
-      "importance_score": 0.8221,
+      "importance_score": 0.8206,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-24",
@@ -242,6 +253,19 @@
       ],
       "lens_topics": [
         "workplace"
+      ]
+    },
+    {
+      "story_id": "story_8b591052c9a0",
+      "title": "当前模型如何表现不佳 / How current models misbehave",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+      "importance_score": 0.8197,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
       ]
     },
     {
@@ -342,17 +366,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e5ade4c80fbd",
-      "title": "适用于每个数据堆栈的 12 个最佳数据转换工具 / 12 Best Data Transformation Tools for Every Data Stack",
-      "url": "https://blog.n8n.io/data-transformation-tools",
-      "importance_score": 0.8143,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_89d7cff8eb51",
       "title": "Cloudflare 推出 Autonomous WAF：跨请求识别智能体攻击模式 / Introducing Autonomous WAF: The attack is in the pattern",
       "url": "https://blog.cloudflare.com/autonomous-waf",
@@ -379,6 +392,17 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_e5ade4c80fbd",
+      "title": "适用于每个数据堆栈的 12 个最佳数据转换工具 / 12 Best Data Transformation Tools for Every Data Stack",
+      "url": "https://blog.n8n.io/data-transformation-tools",
+      "importance_score": 0.8119,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_c4a92aa32d76",
       "title": "OpenAI 提议用 perplexity 给 AI 发展设限，研究者指出盲区",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
@@ -391,17 +415,6 @@
         "anthropic",
         "perplexity"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_53599da05796",
-      "title": "事件驱动的工作流自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production",
-      "url": "https://blog.n8n.io/event-driven-workflow-automation",
-      "importance_score": 0.8089,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -473,6 +486,17 @@
       "company_topics": [
         "doubao"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_53599da05796",
+      "title": "事件驱动的工作流自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production",
+      "url": "https://blog.n8n.io/event-driven-workflow-automation",
+      "importance_score": 0.8066,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -551,30 +575,6 @@
       ],
       "lens_topics": [
         "monetization"
-      ]
-    },
-    {
-      "story_id": "story_a32b34024d62",
-      "title": "基于您自己的数据的保险承保人工智能 / AI for insurance underwriting, built on your own data",
-      "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
-      "importance_score": 0.7966,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7b19ab20e3ef",
-      "title": "从“会用”到“离不开”：当智能体走进产业深水区",
-      "url": "https://mp.weixin.qq.com/s/jwe-fGABndXGRifAF4d2fg",
-      "importance_score": 0.7958,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
       ]
     }
   ]
