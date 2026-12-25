@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T09:23:14.992455Z",
+  "generated_at": "2026-12-25T09:57:27.187984Z",
   "processing_window": {
     "window_hours": 24,
-    "start": "2026-12-24T09:23:14.992455Z",
-    "end": "2026-12-25T09:23:14.992455Z",
+    "start": "2026-12-24T09:57:27.187984Z",
+    "end": "2026-12-25T09:57:27.187984Z",
     "reasons": [],
     "truncated_to_archive_retention": false
   },
@@ -13,7 +13,7 @@
       "site_name": "Official AI Updates",
       "ok": true,
       "item_count": 49,
-      "duration_ms": 25222,
+      "duration_ms": 12489,
       "error": null
     },
     {
@@ -21,18 +21,24 @@
       "site_name": "Curated Media",
       "ok": true,
       "item_count": 41,
-      "duration_ms": 12831,
+      "duration_ms": 7143,
       "error": null
     },
     {
       "site_id": "aibreakfast",
       "site_name": "AI Breakfast",
       "ok": true,
-      "item_count": 9,
-      "duration_ms": 548,
+      "item_count": 10,
+      "duration_ms": 1155,
       "error": null,
       "coverage": {
-        "route": "jina"
+        "route": "sitemap_and_index",
+        "listing_error": "http_401",
+        "listed": 12,
+        "matched": 10,
+        "previously_known": 2,
+        "pending": 0,
+        "pending_urls": []
       }
     },
     {
@@ -40,7 +46,7 @@
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 27,
-      "duration_ms": 2057,
+      "duration_ms": 179,
       "error": null
     },
     {
@@ -48,7 +54,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 302,
+      "duration_ms": 532,
       "error": null
     },
     {
@@ -56,7 +62,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 653,
+      "duration_ms": 436,
       "error": null
     },
     {
@@ -64,7 +70,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 50,
-      "duration_ms": 1421,
+      "duration_ms": 1850,
       "error": "partial: iris_direct_feeds_incomplete",
       "coverage": {
         "route": "direct_rss",
@@ -85,15 +91,15 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 507,
+      "duration_ms": 621,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 51,
-      "duration_ms": 733,
+      "item_count": 52,
+      "duration_ms": 478,
       "error": null
     },
     {
@@ -101,7 +107,7 @@
       "site_name": "Hacker News",
       "ok": true,
       "item_count": 3,
-      "duration_ms": 7273,
+      "duration_ms": 6096,
       "error": null
     },
     {
@@ -109,7 +115,7 @@
       "site_name": "AI HubToday",
       "ok": true,
       "item_count": 46,
-      "duration_ms": 326,
+      "duration_ms": 402,
       "error": null
     },
     {
@@ -117,7 +123,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1121,
+      "duration_ms": 1645,
       "error": null
     },
     {
@@ -125,7 +131,7 @@
       "site_name": "AI HOT",
       "ok": true,
       "item_count": 95,
-      "duration_ms": 7294,
+      "duration_ms": 819,
       "error": null,
       "coverage": {
         "pages": 1,
@@ -135,14 +141,32 @@
     {
       "site_id": "aihot_focus",
       "site_name": "AIHOT Focus Channels (indirect)",
-      "ok": true,
-      "item_count": 90,
-      "duration_ms": 62992,
-      "error": null,
+      "ok": false,
+      "item_count": 10,
+      "duration_ms": 28678,
+      "error": "partial: aihot_http_522",
       "coverage": {
-        "pages": 10,
+        "pages": 0,
         "truncated": true,
-        "source": "AIHOT all; indirect coverage"
+        "source": "AIHOT all; indirect coverage",
+        "error": "aihot_http_522",
+        "web": {
+          "selected": {
+            "cards": 20,
+            "rss": 50
+          },
+          "all": {
+            "cards": 40,
+            "rss": 50
+          },
+          "unique": 100,
+          "unmatched_cards": 2,
+          "pending_links": [
+            "https://aihot.news/items/cz1ut1r0sfevsgbk37qt7i2gi",
+            "https://aihot.news/items/djwctac1ib2d36j6grxc2w7jm"
+          ]
+        },
+        "web_added": 10
       }
     },
     {
@@ -150,7 +174,7 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 128,
-      "duration_ms": 638,
+      "duration_ms": 420,
       "error": null
     },
     {
@@ -158,7 +182,7 @@
       "site_name": "OpenAI News",
       "ok": true,
       "item_count": 115,
-      "duration_ms": 480,
+      "duration_ms": 573,
       "error": null
     },
     {
@@ -166,7 +190,7 @@
       "site_name": "Google DeepMind",
       "ok": true,
       "item_count": 23,
-      "duration_ms": 101,
+      "duration_ms": 188,
       "error": null
     },
     {
@@ -174,7 +198,7 @@
       "site_name": "Google AI Blog",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 162,
+      "duration_ms": 100,
       "error": null
     },
     {
@@ -182,7 +206,7 @@
       "site_name": "Hugging Face Blog",
       "ok": true,
       "item_count": 46,
-      "duration_ms": 115,
+      "duration_ms": 124,
       "error": null
     },
     {
@@ -190,7 +214,7 @@
       "site_name": "GitHub AI & ML",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 164,
+      "duration_ms": 162,
       "error": null
     },
     {
@@ -198,7 +222,7 @@
       "site_name": "GitHub Changelog",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 34,
+      "duration_ms": 38,
       "error": null
     },
     {
@@ -206,7 +230,7 @@
       "site_name": "OpenAI Skills",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 341,
+      "duration_ms": 215,
       "error": null
     },
     {
@@ -214,7 +238,7 @@
       "site_name": "OpenRouter Blog",
       "ok": true,
       "item_count": 43,
-      "duration_ms": 148,
+      "duration_ms": 99,
       "error": null
     },
     {
@@ -222,7 +246,7 @@
       "site_name": "Cloudflare Blog",
       "ok": true,
       "item_count": 13,
-      "duration_ms": 146,
+      "duration_ms": 120,
       "error": null
     },
     {
@@ -230,7 +254,7 @@
       "site_name": "Apple Machine Learning Research",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 122,
+      "duration_ms": 162,
       "error": null
     },
     {
@@ -238,7 +262,7 @@
       "site_name": "Meta Engineering Blog",
       "ok": true,
       "item_count": 5,
-      "duration_ms": 198,
+      "duration_ms": 140,
       "error": null
     },
     {
@@ -246,7 +270,7 @@
       "site_name": "LangChain Blog",
       "ok": true,
       "item_count": 8,
-      "duration_ms": 93,
+      "duration_ms": 104,
       "error": null
     },
     {
@@ -254,7 +278,7 @@
       "site_name": "Lovable Blog",
       "ok": true,
       "item_count": 8,
-      "duration_ms": 206,
+      "duration_ms": 131,
       "error": null
     },
     {
@@ -262,7 +286,7 @@
       "site_name": "n8n Blog",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 189,
+      "duration_ms": 110,
       "error": null
     },
     {
@@ -270,7 +294,7 @@
       "site_name": "ComfyUI Official Blog",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 206,
+      "duration_ms": 153,
       "error": null
     },
     {
@@ -278,7 +302,7 @@
       "site_name": "Perplexity API Announcements",
       "ok": true,
       "item_count": 4,
-      "duration_ms": 320,
+      "duration_ms": 196,
       "error": null
     },
     {
@@ -286,7 +310,7 @@
       "site_name": "Databricks Blog",
       "ok": true,
       "item_count": 5,
-      "duration_ms": 126,
+      "duration_ms": 92,
       "error": null
     },
     {
@@ -294,7 +318,7 @@
       "site_name": "vLLM Blog",
       "ok": true,
       "item_count": 4,
-      "duration_ms": 127,
+      "duration_ms": 117,
       "error": null
     },
     {
@@ -302,7 +326,7 @@
       "site_name": "Cursor Changelog",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 187,
+      "duration_ms": 112,
       "error": null
     },
     {
@@ -310,7 +334,7 @@
       "site_name": "Replit Blog",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 403,
+      "duration_ms": 444,
       "error": null
     },
     {
@@ -318,7 +342,7 @@
       "site_name": "Gemini Notebook Blog",
       "ok": true,
       "item_count": 5,
-      "duration_ms": 121,
+      "duration_ms": 106,
       "error": null
     },
     {
@@ -326,7 +350,7 @@
       "site_name": "Apple Developer News",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 657,
+      "duration_ms": 610,
       "error": null
     },
     {
@@ -334,7 +358,7 @@
       "site_name": "OpenBMB MiniCPM Releases",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 286,
+      "duration_ms": 296,
       "error": null
     },
     {
@@ -342,7 +366,7 @@
       "site_name": "Hugging Face open-r1 Commits",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 337,
+      "duration_ms": 168,
       "error": null
     },
     {
@@ -350,7 +374,7 @@
       "site_name": "Huawei AI Press Releases",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 706,
+      "duration_ms": 309,
       "error": null
     },
     {
@@ -358,7 +382,7 @@
       "site_name": "Meta AI / Muse Newsroom",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 129,
+      "duration_ms": 67,
       "error": null
     },
     {
@@ -366,7 +390,7 @@
       "site_name": "Gemini App Blog",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 83,
+      "duration_ms": 70,
       "error": null
     },
     {
@@ -374,7 +398,7 @@
       "site_name": "Gemini Product Blog",
       "ok": true,
       "item_count": 5,
-      "duration_ms": 85,
+      "duration_ms": 64,
       "error": null
     },
     {
@@ -382,7 +406,7 @@
       "site_name": "Gemini App Release Notes",
       "ok": true,
       "item_count": 4,
-      "duration_ms": 302,
+      "duration_ms": 321,
       "error": null
     },
     {
@@ -390,7 +414,7 @@
       "site_name": "ChatGPT Product Updates",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 277,
+      "duration_ms": 259,
       "error": null
     },
     {
@@ -398,7 +422,7 @@
       "site_name": "千问办公产品更新",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 805,
+      "duration_ms": 886,
       "error": null
     },
     {
@@ -406,7 +430,7 @@
       "site_name": "千问办公客户端更新",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 329,
+      "duration_ms": 502,
       "error": null
     },
     {
@@ -414,7 +438,7 @@
       "site_name": "元宝官方版本更新",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 151,
+      "duration_ms": 40,
       "error": null
     },
     {
@@ -422,7 +446,7 @@
       "site_name": "xAI News",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 284,
+      "duration_ms": 390,
       "error": null
     },
     {
@@ -430,7 +454,7 @@
       "site_name": "Grok Bot Changelog",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 329,
+      "duration_ms": 279,
       "error": null
     },
     {
@@ -438,7 +462,7 @@
       "site_name": "Claude Articles",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 561,
+      "duration_ms": 354,
       "error": null
     },
     {
@@ -446,7 +470,7 @@
       "site_name": "Suno Blog",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 176,
+      "duration_ms": 180,
       "error": null
     },
     {
@@ -454,7 +478,7 @@
       "site_name": "Krea Blog",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 217,
+      "duration_ms": 191,
       "error": null
     },
     {
@@ -462,7 +486,7 @@
       "site_name": "Luma News",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 865,
+      "duration_ms": 874,
       "error": null
     },
     {
@@ -470,7 +494,7 @@
       "site_name": "Runway News",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 236,
+      "duration_ms": 212,
       "error": null
     },
     {
@@ -478,7 +502,7 @@
       "site_name": "SiliconFlow Blog",
       "ok": true,
       "item_count": 3,
-      "duration_ms": 1233,
+      "duration_ms": 1182,
       "error": null
     },
     {
@@ -486,7 +510,7 @@
       "site_name": "Alibaba Cloud Blog",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 1860,
+      "duration_ms": 2034,
       "error": null
     },
     {
@@ -494,7 +518,7 @@
       "site_name": "Viggle Blog",
       "ok": true,
       "item_count": 3,
-      "duration_ms": 644,
+      "duration_ms": 922,
       "error": null
     },
     {
@@ -502,7 +526,7 @@
       "site_name": "MiniMax Blog",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 1314,
+      "duration_ms": 254,
       "error": null
     },
     {
@@ -513,24 +537,24 @@
       "duration_ms": 0,
       "error": "wechat_discovery_incomplete",
       "skipped": false,
-      "recent_window_item_count": 2,
-      "historical_item_count": 181,
+      "recent_window_item_count": 4,
+      "historical_item_count": 179,
       "undated_count": 0,
       "future_date_count": 0,
       "stale": false,
       "discovery": {
-        "at": "2026-12-25T08:59:40.026417Z",
+        "at": "2026-12-25T09:53:14.917698Z",
         "ok": false,
         "searched_accounts": 56,
-        "candidates": 187,
-        "verified": 25,
-        "added": 1,
+        "candidates": 178,
+        "verified": 16,
+        "added": 2,
         "covered_companies": 16,
         "covered_accounts": 21,
-        "recent_24h": 2,
-        "rejected": 160,
+        "recent_24h": 4,
+        "rejected": 161,
         "rejection_counts": {
-          "account_mismatch": 160
+          "account_mismatch": 161
         },
         "pilot_recent_7d": {
           "千问APP": 7,
@@ -541,14 +565,14 @@
         "coverage_complete": null,
         "account_coverage": null
       },
-      "failed_candidates": 2
+      "failed_candidates": 3
     },
     {
       "site_id": "waytoagi",
       "site_name": "WaytoAGI",
       "ok": true,
       "item_count": 8,
-      "duration_ms": 5380,
+      "duration_ms": 6057,
       "error": null
     },
     {
@@ -557,7 +581,7 @@
       "ok": true,
       "partial_failures": 0,
       "item_count": 2175,
-      "duration_ms": 4653,
+      "duration_ms": 4280,
       "error": null,
       "feed_count": 13,
       "effective_feed_count": 13,
@@ -567,9 +591,10 @@
       "replaced_feed_count": 0
     }
   ],
-  "successful_sites": 60,
+  "successful_sites": 59,
   "failed_sites": [
     "iris",
+    "aihot_focus",
     "wechat_bridge"
   ],
   "zero_item_sites": [
@@ -581,10 +606,10 @@
     "official_focus_xai"
   ],
   "empty_advanced_sources": [],
-  "fetched_raw_items": 3915,
-  "items_before_topic_filter": 1089,
-  "items_in_24h": 309,
-  "items_in_processing_window": 312,
+  "fetched_raw_items": 3837,
+  "items_before_topic_filter": 1105,
+  "items_in_24h": 317,
+  "items_in_processing_window": 318,
   "rss_opml": {
     "enabled": true,
     "path": "configured",
@@ -604,7 +629,7 @@
         "effective_feed_url": "https://machinelearning.apple.com/rss.xml",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 25,
+        "duration_ms": 126,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -619,7 +644,7 @@
         "effective_feed_url": "https://blog.cloudflare.com/tag/ai/rss/",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 236,
+        "duration_ms": 289,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -634,7 +659,7 @@
         "effective_feed_url": "https://blog.google/technology/ai/rss/",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 181,
+        "duration_ms": 222,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -649,7 +674,7 @@
         "effective_feed_url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 59,
+        "duration_ms": 208,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -664,7 +689,7 @@
         "effective_feed_url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 113,
+        "duration_ms": 145,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -679,7 +704,7 @@
         "effective_feed_url": "https://www.infoq.cn/feed",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 1353,
+        "duration_ms": 1024,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -694,7 +719,7 @@
         "effective_feed_url": "https://news.microsoft.com/source/topics/ai/feed/",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 171,
+        "duration_ms": 119,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -709,7 +734,7 @@
         "effective_feed_url": "https://developer.nvidia.com/blog/category/generative-ai/feed/",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 613,
+        "duration_ms": 392,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -724,7 +749,7 @@
         "effective_feed_url": "https://openai.com/news/rss.xml",
         "ok": true,
         "item_count": 1492,
-        "duration_ms": 747,
+        "duration_ms": 939,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -739,7 +764,7 @@
         "effective_feed_url": "https://openrouter.ai/blog/feed.xml",
         "ok": true,
         "item_count": 213,
-        "duration_ms": 120,
+        "duration_ms": 102,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -754,7 +779,7 @@
         "effective_feed_url": "https://simonwillison.net/atom/everything/",
         "ok": true,
         "item_count": 30,
-        "duration_ms": 156,
+        "duration_ms": 202,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -769,7 +794,7 @@
         "effective_feed_url": "https://www.wired.com/feed/tag/ai/latest/rss",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 125,
+        "duration_ms": 102,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -784,7 +809,7 @@
         "effective_feed_url": "https://baoyu.io/feed.xml",
         "ok": true,
         "item_count": 50,
-        "duration_ms": 754,
+        "duration_ms": 410,
         "error": null,
         "skipped": false,
         "skip_reason": null,
