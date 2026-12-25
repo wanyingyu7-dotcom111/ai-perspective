@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-24T23:55:27.392648Z",
+  "generated_at": "2026-12-25T01:11:47.146641Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -13,14 +13,14 @@
     "2026-12-25"
   ],
   "story_count": 2487,
-  "unique_story_count": 2244,
+  "unique_story_count": 2265,
   "counts": {
     "by_company_topic": {
       "anthropic": 546,
       "apple": 11,
       "cursor": 11,
       "deepseek": 37,
-      "doubao": 23,
+      "doubao": 24,
       "google-gemini": 177,
       "huggingface": 25,
       "hunyuan": 13,
@@ -28,25 +28,25 @@
       "meta-llama": 9,
       "microsoft": 24,
       "minimax": 9,
-      "nvidia": 50,
+      "nvidia": 49,
       "openai": 460,
-      "openrouter": 26,
+      "openrouter": 28,
       "perplexity": 17,
-      "qwen": 17,
+      "qwen": 16,
       "xai": 36,
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 453,
-      "monetization": 99,
-      "product-entry": 50,
+      "agent-ecosystem": 450,
+      "monetization": 101,
+      "product-entry": 49,
       "workplace": 55
     },
     "by_importance_label": {
-      "值得关注": 2020,
+      "值得关注": 2021,
       "多源热议": 52,
-      "官方更新": 191,
-      "行业动态": 224
+      "官方更新": 185,
+      "行业动态": 229
     },
     "by_source_count_bucket": {
       "1": 2332,
@@ -113,22 +113,6 @@
       ]
     },
     {
-      "story_id": "story_81424376de44",
-      "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
-      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-      "importance_score": 0.8411,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-25",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_e195cbf9bd2a",
       "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
@@ -140,6 +124,22 @@
         "deepseek"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_81424376de44",
+      "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "importance_score": 0.838,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-25",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
     },
     {
       "story_id": "story_728e9c1540e3",
