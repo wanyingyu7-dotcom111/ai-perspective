@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-25T05:08:23.456845Z",
+  "generated_at": "2026-12-25T06:23:13.348404Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -12,24 +12,24 @@
     "2026-12-24",
     "2026-12-25"
   ],
-  "story_count": 2471,
-  "unique_story_count": 2321,
+  "story_count": 2474,
+  "unique_story_count": 2337,
   "counts": {
     "by_company_topic": {
-      "anthropic": 539,
-      "apple": 10,
+      "anthropic": 541,
+      "apple": 11,
       "cursor": 13,
-      "deepseek": 38,
+      "deepseek": 39,
       "doubao": 22,
-      "google-gemini": 177,
+      "google-gemini": 176,
       "huggingface": 27,
-      "hunyuan": 10,
+      "hunyuan": 9,
       "kimi": 21,
-      "meta-llama": 9,
+      "meta-llama": 10,
       "microsoft": 25,
       "minimax": 9,
       "nvidia": 50,
-      "openai": 452,
+      "openai": 449,
       "openrouter": 30,
       "perplexity": 17,
       "qwen": 17,
@@ -37,21 +37,21 @@
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 451,
-      "monetization": 99,
+      "agent-ecosystem": 453,
+      "monetization": 98,
       "product-entry": 48,
-      "workplace": 55
+      "workplace": 56
     },
     "by_importance_label": {
-      "值得关注": 2010,
-      "多源热议": 52,
-      "官方更新": 183,
-      "行业动态": 226
+      "值得关注": 2014,
+      "多源热议": 51,
+      "官方更新": 184,
+      "行业动态": 225
     },
     "by_source_count_bucket": {
-      "1": 2316,
+      "1": 2320,
       "2": 100,
-      "3+": 55
+      "3+": 54
     }
   },
   "top_stories": [
@@ -126,18 +126,16 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_c266f57f39a5",
-      "title": "千问办公客户端更新：千问办公 2.9.3",
-      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月25日",
-      "importance_score": 0.8311,
+      "story_id": "story_046cafed05cd",
+      "title": "阿里云Agent手册：开源AIAgent故障排查指南 / Alibaba Cloud Agent Handbook: An Open-Source Troubleshooting Guide for AI Agents",
+      "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agent-handbook-an-open-source-troubleshooting-guide-for-ai-agents_603933",
+      "importance_score": 0.8341,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-25",
-      "company_topics": [
-        "qwen"
-      ],
+      "company_topics": [],
       "lens_topics": [
-        "workplace"
+        "agent-ecosystem"
       ]
     },
     {
@@ -167,18 +165,17 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_81424376de44",
-      "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
-      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-      "importance_score": 0.8288,
+      "story_id": "story_c266f57f39a5",
+      "title": "千问办公客户端更新：千问办公 2.9.3",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月25日",
+      "importance_score": 0.8281,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-25",
       "company_topics": [
-        "microsoft"
+        "qwen"
       ],
       "lens_topics": [
-        "agent-ecosystem",
         "workplace"
       ]
     },
@@ -195,6 +192,22 @@
       ],
       "lens_topics": [
         "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_81424376de44",
+      "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "importance_score": 0.826,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-25",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
       ]
     },
     {
@@ -572,19 +585,6 @@
       ],
       "lens_topics": [
         "monetization"
-      ]
-    },
-    {
-      "story_id": "story_8b591052c9a0",
-      "title": "当前模型如何表现不佳 / How current models misbehave",
-      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
-      "importance_score": 0.7968,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
       ]
     }
   ]
