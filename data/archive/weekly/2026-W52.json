@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-25T09:57:27.187984Z",
+  "generated_at": "2026-12-25T10:25:22.600133Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -12,24 +12,24 @@
     "2026-12-24",
     "2026-12-25"
   ],
-  "story_count": 2484,
-  "unique_story_count": 2406,
+  "story_count": 2475,
+  "unique_story_count": 2411,
   "counts": {
     "by_company_topic": {
-      "anthropic": 536,
+      "anthropic": 533,
       "apple": 12,
       "cursor": 13,
       "deepseek": 41,
       "doubao": 23,
-      "google-gemini": 180,
+      "google-gemini": 181,
       "huggingface": 29,
       "hunyuan": 9,
       "kimi": 23,
       "meta-llama": 10,
       "microsoft": 25,
       "minimax": 10,
-      "nvidia": 50,
-      "openai": 445,
+      "nvidia": 49,
+      "openai": 443,
       "openrouter": 30,
       "perplexity": 17,
       "qwen": 17,
@@ -37,20 +37,20 @@
       "zhipu": 6
     },
     "by_lens_topic": {
-      "agent-ecosystem": 454,
-      "monetization": 95,
+      "agent-ecosystem": 455,
+      "monetization": 94,
       "product-entry": 46,
-      "workplace": 59
+      "workplace": 58
     },
     "by_importance_label": {
-      "值得关注": 2017,
+      "值得关注": 2008,
       "多源热议": 51,
       "官方更新": 184,
       "行业动态": 232
     },
     "by_source_count_bucket": {
-      "1": 2330,
-      "2": 100,
+      "1": 2322,
+      "2": 99,
       "3+": 54
     }
   },
@@ -194,7 +194,7 @@
       "story_id": "story_046cafed05cd",
       "title": "阿里云Agent手册：开源AIAgent故障排查指南 / Alibaba Cloud Agent Handbook: An Open-Source Troubleshooting Guide for AI Agents",
       "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agent-handbook-an-open-source-troubleshooting-guide-for-ai-agents_603933",
-      "importance_score": 0.8259,
+      "importance_score": 0.8248,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-25",
@@ -233,21 +233,6 @@
       ]
     },
     {
-      "story_id": "story_c266f57f39a5",
-      "title": "千问办公客户端更新：千问办公 2.9.3",
-      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月25日",
-      "importance_score": 0.8199,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-25",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_b3833c4f20af",
       "title": "NVIDIA 教程：用 Hermes 智能体在 Isaac Sim 中控制 Microduck / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -264,10 +249,25 @@
       ]
     },
     {
+      "story_id": "story_c266f57f39a5",
+      "title": "千问办公客户端更新：千问办公 2.9.3",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月25日",
+      "importance_score": 0.8188,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-25",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_81424376de44",
       "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
       "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-      "importance_score": 0.8183,
+      "importance_score": 0.8173,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-25",
