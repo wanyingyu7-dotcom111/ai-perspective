@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-25T13:01:46.230171Z",
+  "generated_at": "2026-12-25T15:03:05.824448Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -12,44 +12,44 @@
     "2026-12-24",
     "2026-12-25"
   ],
-  "story_count": 2464,
-  "unique_story_count": 2439,
+  "story_count": 2461,
+  "unique_story_count": 2455,
   "counts": {
     "by_company_topic": {
-      "anthropic": 532,
+      "anthropic": 528,
       "apple": 12,
       "cursor": 13,
-      "deepseek": 42,
-      "doubao": 22,
-      "google-gemini": 179,
+      "deepseek": 44,
+      "doubao": 21,
+      "google-gemini": 178,
       "huggingface": 28,
       "hunyuan": 9,
-      "kimi": 23,
-      "meta-llama": 10,
+      "kimi": 24,
+      "meta-llama": 9,
       "microsoft": 25,
       "minimax": 10,
-      "nvidia": 48,
-      "openai": 437,
-      "openrouter": 30,
-      "perplexity": 17,
+      "nvidia": 49,
+      "openai": 431,
+      "openrouter": 31,
+      "perplexity": 18,
       "qwen": 17,
       "xai": 37,
       "zhipu": 6
     },
     "by_lens_topic": {
-      "agent-ecosystem": 454,
-      "monetization": 94,
+      "agent-ecosystem": 453,
+      "monetization": 95,
       "product-entry": 46,
       "workplace": 57
     },
     "by_importance_label": {
-      "值得关注": 2002,
+      "值得关注": 1998,
       "多源热议": 49,
-      "官方更新": 185,
+      "官方更新": 186,
       "行业动态": 228
     },
     "by_source_count_bucket": {
-      "1": 2313,
+      "1": 2310,
       "2": 99,
       "3+": 52
     }
@@ -220,19 +220,6 @@
       ]
     },
     {
-      "story_id": "story_046cafed05cd",
-      "title": "阿里云Agent手册：开源AIAgent故障排查指南 / Alibaba Cloud Agent Handbook: An Open-Source Troubleshooting Guide for AI Agents",
-      "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agent-handbook-an-open-source-troubleshooting-guide-for-ai-agents_603933",
-      "importance_score": 0.8191,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-25",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_b3833c4f20af",
       "title": "NVIDIA 教程：用 Hermes 智能体在 Isaac Sim 中控制 Microduck / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -249,6 +236,19 @@
       ]
     },
     {
+      "story_id": "story_66a47df79869",
+      "title": "Search API 支持图片搜索",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "importance_score": 0.8168,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-25",
+      "company_topics": [
+        "deepseek"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_a2556cc715c6",
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -260,6 +260,19 @@
         "openai"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_046cafed05cd",
+      "title": "阿里云Agent手册：开源AIAgent故障排查指南 / Alibaba Cloud Agent Handbook: An Open-Source Troubleshooting Guide for AI Agents",
+      "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agent-handbook-an-open-source-troubleshooting-guide-for-ai-agents_603933",
+      "importance_score": 0.8148,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-25",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_45ed68f672be",
@@ -367,21 +380,6 @@
       ]
     },
     {
-      "story_id": "story_c266f57f39a5",
-      "title": "千问办公客户端更新：千问办公 2.9.3",
-      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月25日",
-      "importance_score": 0.8131,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-25",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_4d0e90f71a43",
       "title": "Liquid AI 发布 LFM3-DFlash2 投机解码草稿模型，端侧解码最高提速 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -393,22 +391,6 @@
         "huggingface"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_81424376de44",
-      "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
-      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-      "importance_score": 0.8119,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-25",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
     },
     {
       "story_id": "story_c4a92aa32d76",
@@ -424,6 +406,21 @@
         "perplexity"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_c266f57f39a5",
+      "title": "千问办公客户端更新：千问办公 2.9.3",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月25日",
+      "importance_score": 0.8088,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-25",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
     },
     {
       "story_id": "story_7eccef8513a3",
@@ -466,6 +463,22 @@
         "qwen"
       ],
       "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_81424376de44",
+      "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "importance_score": 0.8079,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-25",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
         "workplace"
       ]
     },
@@ -570,21 +583,6 @@
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_2a347e5e91a9",
-      "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-      "importance_score": 0.7968,
-      "importance_label": "多源热议",
-      "source_count": 3,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": [
-        "monetization"
       ]
     }
   ]
