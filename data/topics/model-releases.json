@@ -6,11 +6,27 @@
   "item_count": 6,
   "listed_count": 6,
   "recent_item_count": 6,
-  "latest_title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-  "latest_published_at": "2026-12-26T17:19:49.725000Z",
+  "latest_title": "Anthropic的内部“模型7”无需展示其工作即可解决复杂问题",
+  "latest_published_at": "2026-12-26T19:10:36Z",
   "items_url": "data/topics/model-releases.json",
-  "generated_at": "2026-12-26T17:53:36.403123Z",
+  "generated_at": "2026-12-26T20:46:33.763018Z",
   "items": [
+    {
+      "id": "story_cf2b99a0c70f",
+      "story_id": "story_cf2b99a0c70f",
+      "title": "Anthropic的内部“模型7”无需展示其工作即可解决复杂问题",
+      "title_zh": "Anthropic的内部“模型7”无需展示其工作即可解决复杂问题",
+      "title_en": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work",
+      "summary": "Anthropic 未发布的 Model 7 可以解决棘手的数学问题，而无需阐明其推理，甚至可以用不到 320 个字符编写攻击代码。它“在头脑中”做这么多事情的能力可能会让人工智能系统更难监控。在 METR 的一项研究中，该模型还完成了它遇到的大约一半的自动化安全测试。",
+      "recommend_reason_zh": null,
+      "source": "The Decoder AI News",
+      "source_name": "Curated Media",
+      "site_id": "curated_media",
+      "published_at": "2026-12-26T19:10:36Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_718411f6dc13",
       "story_id": "story_718411f6dc13",
@@ -89,22 +105,6 @@
       "site_id": "wechat_bridge",
       "published_at": "2026-12-26T06:46:41Z",
       "source_count": 2,
-      "curated": true
-    },
-    {
-      "id": "story_4c3136ee4fbb",
-      "story_id": "story_4c3136ee4fbb",
-      "title": "FlashCUA 是 OpenAI Skydive 的快速、开源替代品，供计算机使用",
-      "title_zh": "FlashCUA 是 OpenAI Skydive 的快速、开源替代品，供计算机使用",
-      "title_en": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use",
-      "summary": "卡内基梅隆大学的研究人员推出了 FlashCUA，这是一个开源工具包，可将开放模型转变为无需专门培训即可实时操作计算机的人工智能代理。借助 FlashCUA，Qwen4-35B-A3B 在单个 B300 GPU 上每步响应速度约为 100 毫秒，大约是 OpenAI 的 Skydive 的两倍。文章 FlashCUA 是 OpenAI 的 Skydive 的快速、开源替代品，供计算机使用，首先出现在 The Decoder 上。",
-      "recommend_reason_zh": null,
-      "source": "The Decoder AI News",
-      "source_name": "Curated Media",
-      "site_id": "curated_media",
-      "published_at": "2026-12-25T19:35:47Z",
-      "source_count": 1,
       "curated": true
     }
   ]
