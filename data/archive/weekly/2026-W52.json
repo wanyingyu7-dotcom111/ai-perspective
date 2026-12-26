@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-26T06:11:42.664947Z",
+  "generated_at": "2026-12-26T08:50:45.820810Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -13,45 +13,45 @@
     "2026-12-25",
     "2026-12-26"
   ],
-  "story_count": 2675,
-  "unique_story_count": 2550,
+  "story_count": 2668,
+  "unique_story_count": 2576,
   "counts": {
     "by_company_topic": {
       "anthropic": 570,
-      "apple": 14,
+      "apple": 13,
       "cursor": 15,
       "deepseek": 50,
-      "doubao": 23,
-      "google-gemini": 195,
-      "huggingface": 30,
-      "hunyuan": 11,
-      "kimi": 28,
+      "doubao": 22,
+      "google-gemini": 192,
+      "huggingface": 29,
+      "hunyuan": 12,
+      "kimi": 27,
       "meta-llama": 9,
       "microsoft": 26,
-      "minimax": 11,
+      "minimax": 10,
       "nvidia": 51,
-      "openai": 469,
+      "openai": 464,
       "openrouter": 39,
       "perplexity": 20,
-      "qwen": 17,
+      "qwen": 18,
       "xai": 39,
-      "zhipu": 7
+      "zhipu": 8
     },
     "by_lens_topic": {
-      "agent-ecosystem": 493,
-      "monetization": 103,
+      "agent-ecosystem": 494,
+      "monetization": 104,
       "product-entry": 47,
-      "workplace": 61
+      "workplace": 59
     },
     "by_importance_label": {
-      "值得关注": 2194,
+      "值得关注": 2193,
       "多源热议": 53,
       "官方更新": 188,
-      "行业动态": 240
+      "行业动态": 234
     },
     "by_source_count_bucket": {
-      "1": 2512,
-      "2": 107,
+      "1": 2503,
+      "2": 109,
       "3+": 56
     }
   },
@@ -218,6 +218,19 @@
       ],
       "lens_topics": [
         "workplace"
+      ]
+    },
+    {
+      "story_id": "story_bb16ee47c205",
+      "title": "Ling-3.3-flash 正式开源，以更高智效比完成复杂智能体任务",
+      "url": "https://mp.weixin.qq.com/s/aA8IrPQJvi0AFmjTZ4uwCw",
+      "importance_score": 0.8197,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-26",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
       ]
     },
     {
@@ -572,19 +585,6 @@
         "google-gemini"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_dc68b139fe98",
-      "title": "将代理投入生产所需的一切 / Everything You Need to Take an Agent to Production",
-      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
-      "importance_score": 0.7976,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     }
   ]
 }
