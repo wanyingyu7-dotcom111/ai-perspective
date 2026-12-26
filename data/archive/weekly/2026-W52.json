@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-26T12:59:36.879937Z",
+  "generated_at": "2026-12-26T14:55:44.646550Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -14,45 +14,45 @@
     "2026-12-26"
   ],
   "story_count": 2638,
-  "unique_story_count": 2615,
+  "unique_story_count": 2632,
   "counts": {
     "by_company_topic": {
-      "anthropic": 572,
+      "anthropic": 573,
       "apple": 13,
-      "cursor": 15,
+      "cursor": 16,
       "deepseek": 49,
       "doubao": 22,
       "google-gemini": 190,
       "huggingface": 28,
       "hunyuan": 13,
-      "kimi": 27,
+      "kimi": 25,
       "meta-llama": 9,
       "microsoft": 26,
       "minimax": 10,
       "nvidia": 51,
-      "openai": 465,
-      "openrouter": 39,
-      "perplexity": 19,
+      "openai": 462,
+      "openrouter": 37,
+      "perplexity": 18,
       "qwen": 18,
-      "xai": 40,
+      "xai": 39,
       "zhipu": 7
     },
     "by_lens_topic": {
-      "agent-ecosystem": 489,
-      "monetization": 101,
-      "product-entry": 47,
+      "agent-ecosystem": 490,
+      "monetization": 99,
+      "product-entry": 48,
       "workplace": 60
     },
     "by_importance_label": {
-      "值得关注": 2161,
-      "多源热议": 53,
+      "值得关注": 2162,
+      "多源热议": 54,
       "官方更新": 187,
-      "行业动态": 237
+      "行业动态": 235
     },
     "by_source_count_bucket": {
       "1": 2474,
-      "2": 108,
-      "3+": 56
+      "2": 107,
+      "3+": 57
     }
   },
   "top_stories": [
@@ -394,19 +394,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_bb16ee47c205",
-      "title": "Ling-3.3-flash 正式开源，以更高智效比完成复杂智能体任务",
-      "url": "https://mp.weixin.qq.com/s/aA8IrPQJvi0AFmjTZ4uwCw",
-      "importance_score": 0.8095,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-26",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_c4a92aa32d76",
       "title": "OpenAI 提议用 perplexity 给 AI 发展设限，研究者指出盲区",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
@@ -546,6 +533,19 @@
       "archive_date": "2026-12-22",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_bb16ee47c205",
+      "title": "Ling-3.3-flash 正式开源，以更高智效比完成复杂智能体任务",
+      "url": "https://mp.weixin.qq.com/s/aA8IrPQJvi0AFmjTZ4uwCw",
+      "importance_score": 0.805,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-26",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_c9e932311006",
