@@ -5,7 +5,7 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 26 Dec 2026 08:56:57 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 11:55:06 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
 <title>Ling-3.3-flash 正式开源，以更高智效比完成复杂智能体任务</title>
@@ -24,14 +24,6 @@
 <pubDate>Sat, 26 Dec 2026 07:18:29 +0000</pubDate>
 </item>
 <item>
-<title>阿里快乐虾米2.0发布， AI音乐从抽卡走向精编</title>
-<link>https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg</link>
-<guid isPermaLink="true">https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg</guid>
-<description>公众号：通义实验室</description>
-<category>官方更新</category>
-<pubDate>Fri, 25 Dec 2026 10:12:00 +0000</pubDate>
-</item>
-<item>
 <title>OpenRouter MCP 统一接入多模态模型</title>
 <link>https://x.com/OpenRouter/status/2136505230347083839</link>
 <guid isPermaLink="true">https://x.com/OpenRouter/status/2136505230347083839</guid>
@@ -39,6 +31,14 @@
 支持 Claude Code、Codex、Cursor、OpenCode 及其他 MCP 客户端。（OpenRouter）</description>
 <category>行业动态</category>
 <pubDate>Fri, 25 Dec 2026 16:51:55 +0000</pubDate>
+</item>
+<item>
+<title>从决策模型到世界模型：2026 年 20 项 AI 技术盘点 / From Decision Models to World Models: Top 20 AI Technologies of 2026</title>
+<link>https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026</link>
+<guid isPermaLink="true">https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026</guid>
+<description>MarkTechPost 盘点了 2026 年 20 项 AI 技术，涵盖决策模型、Agent harness、开放权重 MoE、世界模型、扩散 LLM 与形式化数学等方向。（MarkTechPost（RSS））</description>
+<category>行业动态</category>
+<pubDate>Sat, 26 Dec 2026 11:16:24 +0000</pubDate>
 </item>
 <item>
 <title>Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型 / Kimi K3.2 Flash from @Kimi_Moonshot is live: Moonshot's first Flash model, with 1M context and image and video input, at $0.30/M input an...</title>
@@ -65,14 +65,6 @@
 2 条提示词，总计 $3.76。（OpenRouter）</description>
 <category>行业动态</category>
 <pubDate>Fri, 25 Dec 2026 16:51:47 +0000</pubDate>
-</item>
-<item>
-<title>Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter</title>
-<link>https://www.bestblogs.dev/en/newsletter/issue127</link>
-<guid isPermaLink="true">https://www.bestblogs.dev/en/newsletter/issue127</guid>
-<description>Weekly Newsletter</description>
-<category>值得关注</category>
-<pubDate>Fri, 25 Dec 2026 16:54:30 +0000</pubDate>
 </item>
 <item>
 <title>Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型</title>
@@ -169,6 +161,14 @@
 <description>Hacker News</description>
 <category>值得关注</category>
 <pubDate>Fri, 25 Dec 2026 17:35:19 +0000</pubDate>
+</item>
+<item>
+<title>Inference Cooperative 是由用户掌控的 AI</title>
+<link>https://docs.inference.coop</link>
+<guid isPermaLink="true">https://docs.inference.coop</guid>
+<description>docs.inference.coop</description>
+<category>多源热议</category>
+<pubDate>Fri, 25 Dec 2026 18:23:38 +0000</pubDate>
 </item>
 </channel>
 </rss>

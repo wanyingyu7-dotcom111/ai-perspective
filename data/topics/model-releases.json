@@ -9,7 +9,7 @@
   "latest_title": "GLM-5.4 权重放出来了，你的显卡能跑吗？我把 12 月四个开源模型的显存账单算了一遍",
   "latest_published_at": "2026-12-26T08:34:36.314000Z",
   "items_url": "data/topics/model-releases.json",
-  "generated_at": "2026-12-26T08:56:57.067440Z",
+  "generated_at": "2026-12-26T11:55:06.035711Z",
   "items": [
     {
       "id": "story_1cf09d2d4ca3",
@@ -60,6 +60,22 @@
       "curated": true
     },
     {
+      "id": "story_6da6465cca8c",
+      "story_id": "story_6da6465cca8c",
+      "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
+      "title_zh": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
+      "title_en": null,
+      "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
+      "summary": "蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。",
+      "recommend_reason_zh": null,
+      "source": "蚂蚁百灵：Developer Blog（网页）",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-25T16:00:00Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
       "id": "story_0031ce4eca73",
       "story_id": "story_0031ce4eca73",
       "title": "普林斯顿与 Google 论文：LLM 心智归因如何影响道德判断",
@@ -74,22 +90,6 @@
       "published_at": "2026-12-25T12:30:00Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "story_ce72ed3bbdd6",
-      "story_id": "story_ce72ed3bbdd6",
-      "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
-      "title_zh": "智谱开源GLM-5.4，拥有 7540 亿参数",
-      "title_en": null,
-      "url": "https://www.aibase.com/news/33118",
-      "summary": "近日，智浦AI正式发布了GLM-5.4的模型权重，在Hugging Face上提供了MXFP8和BF16版本，支持部署、微调和商用。在一些前沿模型收紧准入的背景下，此举为开发者社区提供了新的开源选择。 Loop架构深化计算，社群量化闪电般跟进 该模型拥有7540亿个参数，是智浦AI首个采用Loop的旗舰...",
-      "recommend_reason_zh": null,
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "site_id": "aibase",
-      "published_at": "2026-12-25T09:03:47.250015Z",
-      "source_count": 1,
-      "curated": false
     }
   ]
 }
