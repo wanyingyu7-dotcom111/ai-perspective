@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-26T20:46:33.763018Z",
+  "generated_at": "2026-12-26T21:56:25.878141Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -14,16 +14,16 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "story_count": 2815,
-  "unique_story_count": 2680,
+  "story_count": 2820,
+  "unique_story_count": 2687,
   "counts": {
     "by_company_topic": {
-      "anthropic": 614,
+      "anthropic": 615,
       "apple": 13,
       "cursor": 17,
       "deepseek": 53,
       "doubao": 22,
-      "google-gemini": 203,
+      "google-gemini": 204,
       "huggingface": 28,
       "hunyuan": 17,
       "kimi": 26,
@@ -31,7 +31,7 @@
       "microsoft": 27,
       "minimax": 10,
       "nvidia": 52,
-      "openai": 493,
+      "openai": 495,
       "openrouter": 39,
       "perplexity": 18,
       "qwen": 19,
@@ -39,21 +39,21 @@
       "zhipu": 8
     },
     "by_lens_topic": {
-      "agent-ecosystem": 518,
+      "agent-ecosystem": 519,
       "monetization": 103,
       "product-entry": 50,
       "workplace": 62
     },
     "by_importance_label": {
-      "值得关注": 2332,
-      "多源热议": 58,
-      "官方更新": 188,
+      "值得关注": 2335,
+      "多源热议": 59,
+      "官方更新": 189,
       "行业动态": 237
     },
     "by_source_count_bucket": {
-      "1": 2642,
-      "2": 112,
-      "3+": 61
+      "1": 2647,
+      "2": 111,
+      "3+": 62
     }
   },
   "top_stories": [
@@ -113,6 +113,19 @@
       "lens_topics": [
         "workplace"
       ]
+    },
+    {
+      "story_id": "story_62ace855bc18",
+      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "importance_score": 0.8489,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-27",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_e195cbf9bd2a",
@@ -573,19 +586,6 @@
       "lens_topics": [
         "workplace"
       ]
-    },
-    {
-      "story_id": "story_1c292073e79c",
-      "title": "2026 年 70 条最有用的提示和提示 / 70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-      "importance_score": 0.8008,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
     }
   ]
 }

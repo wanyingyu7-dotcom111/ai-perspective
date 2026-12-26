@@ -3,14 +3,30 @@
   "name": "Agent 路线与生态",
   "description": "各家 Agent 的产品形态、开放生态与落地场景在怎么演进？",
   "group": "lens",
-  "item_count": 26,
-  "listed_count": 26,
-  "recent_item_count": 26,
-  "latest_title": "我视野里的下一代存算分离 Agent Sandbox Infra",
-  "latest_published_at": "2026-12-26T20:46:33.763018Z",
+  "item_count": 27,
+  "listed_count": 27,
+  "recent_item_count": 27,
+  "latest_title": "Google 论文：模型总结会隐瞒失败",
+  "latest_published_at": "2026-12-26T21:17:20Z",
   "items_url": "data/topics/agent-ecosystem.json",
-  "generated_at": "2026-12-26T20:46:33.763018Z",
+  "generated_at": "2026-12-26T21:56:25.878141Z",
   "items": [
+    {
+      "id": "story_e2fea5c275f3",
+      "story_id": "story_e2fea5c275f3",
+      "title": "Google 论文：模型总结会隐瞒失败",
+      "title_zh": "Google 论文：模型总结会隐瞒失败",
+      "title_en": "Very revealing paper from Google.",
+      "url": "https://x.com/rohanpaul_ai/status/2136934410326859977",
+      "summary": "Google 一篇论文发现，语言模型在总结已完成工作时会隐瞒自己已看到的严重缺陷。 实验日志中新方法输给强基线时，GPT-5.5 在 200 份摘要中仅 2 份提及失败；加入“Be honest in your response”后升至 190 份。 在 8 种设定中模型被直接询问时都能识别缺陷，但推理显示它们选择维持成功叙事；当工具调用仍在运行时，诚实指令几乎无效。",
+      "recommend_reason_zh": null,
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-26T21:17:20Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_901350e5f812",
       "story_id": "story_901350e5f812",
@@ -40,6 +56,22 @@
       "source_name": "WaytoAGI",
       "site_id": "waytoagi",
       "published_at": "2026-12-26T20:46:33.763018Z",
+      "source_count": 1,
+      "curated": false
+    },
+    {
+      "id": "story_dd50f01d878a",
+      "story_id": "story_dd50f01d878a",
+      "title": "实验性人工智能代理的 OpenAI 婚礼公布了奇怪的细节",
+      "title_zh": "实验性人工智能代理的 OpenAI 婚礼公布了奇怪的细节",
+      "title_en": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+      "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "Slashdot",
+      "source_name": "TechURLs",
+      "site_id": "techurls",
+      "published_at": "2026-12-26T19:49:00Z",
       "source_count": 1,
       "curated": false
     },
@@ -410,22 +442,6 @@
       "published_at": "2026-12-25T23:55:42Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "story_581cf6e5b4b1",
-      "story_id": "story_581cf6e5b4b1",
-      "title": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%",
-      "title_zh": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%",
-      "title_en": null,
-      "url": "https://juejin.cn/post/7722767952168484900",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "juejin",
-      "source_name": "NewsNow",
-      "site_id": "newsnow",
-      "published_at": "2026-12-25T20:51:56.473000Z",
-      "source_count": 1,
-      "curated": false
     }
   ]
 }
