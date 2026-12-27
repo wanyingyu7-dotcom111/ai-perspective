@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-27T05:02:50.807795Z",
+  "generated_at": "2026-12-27T06:13:01.430320Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -14,16 +14,16 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "story_count": 2817,
-  "unique_story_count": 2729,
+  "story_count": 2819,
+  "unique_story_count": 2735,
   "counts": {
     "by_company_topic": {
-      "anthropic": 605,
+      "anthropic": 604,
       "apple": 13,
       "cursor": 17,
       "deepseek": 54,
       "doubao": 22,
-      "google-gemini": 201,
+      "google-gemini": 200,
       "huggingface": 29,
       "hunyuan": 15,
       "kimi": 26,
@@ -31,7 +31,7 @@
       "microsoft": 27,
       "minimax": 10,
       "nvidia": 53,
-      "openai": 492,
+      "openai": 493,
       "openrouter": 37,
       "perplexity": 18,
       "qwen": 20,
@@ -39,20 +39,20 @@
       "zhipu": 8
     },
     "by_lens_topic": {
-      "agent-ecosystem": 526,
+      "agent-ecosystem": 528,
       "monetization": 102,
       "product-entry": 52,
       "workplace": 63
     },
     "by_importance_label": {
-      "值得关注": 2325,
+      "值得关注": 2327,
       "多源热议": 58,
       "官方更新": 189,
       "行业动态": 245
     },
     "by_source_count_bucket": {
-      "1": 2643,
-      "2": 113,
+      "1": 2644,
+      "2": 114,
       "3+": 61
     }
   },
@@ -128,19 +128,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_62ace855bc18",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "importance_score": 0.8316,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-27",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_728e9c1540e3",
       "title": "Codex CLI 0.180.0",
       "url": "https://developers.openai.com/codex/changelog",
@@ -163,6 +150,19 @@
       "archive_date": "2026-12-21",
       "company_topics": [
         "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_62ace855bc18",
+      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "importance_score": 0.8289,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-27",
+      "company_topics": [
+        "anthropic"
       ],
       "lens_topics": []
     },
