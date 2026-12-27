@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-27T11:56:27.593305Z",
+  "generated_at": "2026-12-27T12:59:42.910314Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -14,18 +14,18 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "story_count": 2842,
-  "unique_story_count": 2805,
+  "story_count": 2845,
+  "unique_story_count": 2819,
   "counts": {
     "by_company_topic": {
-      "anthropic": 602,
+      "anthropic": 605,
       "apple": 13,
       "cursor": 17,
-      "deepseek": 54,
+      "deepseek": 55,
       "doubao": 22,
       "google-gemini": 201,
       "huggingface": 29,
-      "hunyuan": 14,
+      "hunyuan": 13,
       "kimi": 26,
       "meta-llama": 9,
       "microsoft": 28,
@@ -39,19 +39,19 @@
       "zhipu": 7
     },
     "by_lens_topic": {
-      "agent-ecosystem": 528,
+      "agent-ecosystem": 530,
       "monetization": 100,
       "product-entry": 52,
       "workplace": 64
     },
     "by_importance_label": {
-      "值得关注": 2345,
+      "值得关注": 2348,
       "多源热议": 59,
       "官方更新": 188,
       "行业动态": 250
     },
     "by_source_count_bucket": {
-      "1": 2666,
+      "1": 2669,
       "2": 114,
       "3+": 62
     }
@@ -264,19 +264,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_62ace855bc18",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "importance_score": 0.8165,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-27",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_046cafed05cd",
       "title": "阿里云Agent手册：开源AIAgent故障排查指南 / Alibaba Cloud Agent Handbook: An Open-Source Troubleshooting Guide for AI Agents",
       "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agent-handbook-an-open-source-troubleshooting-guide-for-ai-agents_603933",
@@ -378,6 +365,19 @@
       "archive_date": "2026-12-23",
       "company_topics": [
         "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_62ace855bc18",
+      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "importance_score": 0.8143,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-27",
+      "company_topics": [
+        "anthropic"
       ],
       "lens_topics": []
     },

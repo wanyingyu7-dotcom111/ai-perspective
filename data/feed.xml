@@ -5,7 +5,7 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 27 Dec 2026 11:56:27 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 12:59:42 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
 <title>秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors</title>
@@ -14,6 +14,14 @@
 <description>This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .（GitHub Changelog）</description>
 <category>官方更新</category>
 <pubDate>Sat, 26 Dec 2026 20:43:11 +0000</pubDate>
+</item>
+<item>
+<title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查</title>
+<link>https://x.com/bcherny/status/2136982002243101156</link>
+<guid isPermaLink="true">https://x.com/bcherny/status/2136982002243101156</guid>
+<description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。（Boris Cherny）</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
 </item>
 <item>
 <title>Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明</title>
@@ -38,22 +46,6 @@
 <description>Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。（X：Addy Osmani (@addyosmani)）</description>
 <category>行业动态</category>
 <pubDate>Sun, 27 Dec 2026 06:21:54 +0000</pubDate>
-</item>
-<item>
-<title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查</title>
-<link>https://x.com/bcherny/status/2136982002243101156</link>
-<guid isPermaLink="true">https://x.com/bcherny/status/2136982002243101156</guid>
-<description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。（Boris Cherny）</description>
-<category>行业动态</category>
-<pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
-</item>
-<item>
-<title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查 / A fun prompt to try on large brownfield codebases</title>
-<link>https://x.com/bcherny/status/2136982002243101156</link>
-<guid isPermaLink="true">https://x.com/bcherny/status/2136982002243101156</guid>
-<description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。（X：Boris Cherny (@bcherny)）</description>
-<category>行业动态</category>
-<pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
 </item>
 <item>
 <title>曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元</title>
@@ -94,6 +86,14 @@
 <description>《华尔街日报》报道，朝鲜黑客组织“FaceStealer”曾入侵至少五名 Binance 员工的电脑，并使用了 Google Gemini、Anthropic Claude、OpenAI ChatGPT 和 xAI Grok 等美国公司的 AI 工具。报道称该行动窃取了超过 1,400 名受害者的信息，FBI 估计已造成超过 4 亿美元加密资产被盗，攻击同时依赖传统社会工程手段。（TechCrunch：AI（RSS））</description>
 <category>行业动态</category>
 <pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
+</item>
+<item>
+<title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查 / A fun prompt to try on large brownfield codebases</title>
+<link>https://x.com/bcherny/status/2136982002243101156</link>
+<guid isPermaLink="true">https://x.com/bcherny/status/2136982002243101156</guid>
+<description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。（X：Boris Cherny (@bcherny)）</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
 </item>
 <item>
 <title>博主用 AI 扩写万字造谣文章并隐瞒 AI 生成，广州互联网法院判赔 1 万元</title>
