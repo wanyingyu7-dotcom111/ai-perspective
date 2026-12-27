@@ -5,8 +5,16 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 27 Dec 2026 12:59:42 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 14:55:55 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
+<item>
+<title>Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini</title>
+<link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</link>
+<guid isPermaLink="true">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</guid>
+<description>Google DeepMind</description>
+<category>官方更新</category>
+<pubDate>Sun, 27 Dec 2026 14:50:31 +0000</pubDate>
+</item>
 <item>
 <title>秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors</title>
 <link>https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors</link>
@@ -14,14 +22,6 @@
 <description>This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .（GitHub Changelog）</description>
 <category>官方更新</category>
 <pubDate>Sat, 26 Dec 2026 20:43:11 +0000</pubDate>
-</item>
-<item>
-<title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查</title>
-<link>https://x.com/bcherny/status/2136982002243101156</link>
-<guid isPermaLink="true">https://x.com/bcherny/status/2136982002243101156</guid>
-<description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。（Boris Cherny）</description>
-<category>行业动态</category>
-<pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
 </item>
 <item>
 <title>Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明</title>
@@ -48,6 +48,22 @@
 <pubDate>Sun, 27 Dec 2026 06:21:54 +0000</pubDate>
 </item>
 <item>
+<title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查</title>
+<link>https://x.com/bcherny/status/2136982002243101156</link>
+<guid isPermaLink="true">https://x.com/bcherny/status/2136982002243101156</guid>
+<description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。（Boris Cherny）</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
+</item>
+<item>
+<title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查 / A fun prompt to try on large brownfield codebases</title>
+<link>https://x.com/bcherny/status/2136982002243101156</link>
+<guid isPermaLink="true">https://x.com/bcherny/status/2136982002243101156</guid>
+<description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。（X：Boris Cherny (@bcherny)）</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
+</item>
+<item>
 <title>曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元</title>
 <link>https://www.ithome.com/1/048/031.htm</link>
 <guid isPermaLink="true">https://www.ithome.com/1/048/031.htm</guid>
@@ -72,6 +88,14 @@
 <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
 </item>
 <item>
+<title>2026 年最佳 AI 代码审查工具排名：Cubic、Copilot、CodeRabbit 等 9 款</title>
+<link>https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools</link>
+<guid isPermaLink="true">https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools</guid>
+<description>MarkTechPost 用 Martian Code Review Bench 的两项独立测试对 9 款 AI 代码审查工具排名，Cubic 以平均第 2.5 位居首，GitHub Copilot 和 CodeRabbit 分列二、三位。文章还给出各工具的价格与限制，并附一套两周内用自有仓库自建基准的评分方法。（MarkTechPost）</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 06:28:19 +0000</pubDate>
+</item>
+<item>
 <title>2026 年最佳 AI 代码审查工具排名：Cubic、Copilot、CodeRabbit 等 9 款 / Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more</title>
 <link>https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools</link>
 <guid isPermaLink="true">https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools</guid>
@@ -86,14 +110,6 @@
 <description>《华尔街日报》报道，朝鲜黑客组织“FaceStealer”曾入侵至少五名 Binance 员工的电脑，并使用了 Google Gemini、Anthropic Claude、OpenAI ChatGPT 和 xAI Grok 等美国公司的 AI 工具。报道称该行动窃取了超过 1,400 名受害者的信息，FBI 估计已造成超过 4 亿美元加密资产被盗，攻击同时依赖传统社会工程手段。（TechCrunch：AI（RSS））</description>
 <category>行业动态</category>
 <pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
-</item>
-<item>
-<title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查 / A fun prompt to try on large brownfield codebases</title>
-<link>https://x.com/bcherny/status/2136982002243101156</link>
-<guid isPermaLink="true">https://x.com/bcherny/status/2136982002243101156</guid>
-<description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。（X：Boris Cherny (@bcherny)）</description>
-<category>行业动态</category>
-<pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
 </item>
 <item>
 <title>博主用 AI 扩写万字造谣文章并隐瞒 AI 生成，广州互联网法院判赔 1 万元</title>
@@ -128,14 +144,6 @@
 <pubDate>Sun, 27 Dec 2026 02:58:58 +0000</pubDate>
 </item>
 <item>
-<title>怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude</title>
-<link>https://www.ithome.com/1/048/160.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/048/160.htm</guid>
-<description>首尔大学生命科学部副教授马丁·施泰因内格近日宣布停用 Claude，称自己曾在 Claude 中讨论未公开的科研构想，随后收到 Anthropic 员工发来的内容明显重合的邮件，但无法证明两者存在因果关系。他还指出，Anthropic 的安全限制正频繁阻碍正当的计算生物学研究。（IT之家·人工智能）</description>
-<category>行业动态</category>
-<pubDate>Sun, 27 Dec 2026 07:12:09 +0000</pubDate>
-</item>
-<item>
 <title>日本年度词汇是“gyurareru”，指因人工智能而失业</title>
 <link>https://www.nippon.com/en/articles/-/58275</link>
 <guid isPermaLink="true">https://www.nippon.com/en/articles/-/58275</guid>
@@ -144,28 +152,20 @@
 <pubDate>Sun, 27 Dec 2026 11:27:44 +0000</pubDate>
 </item>
 <item>
-<title>OSAI Defense：由你掌控的 AI，而不是掌控你的 AI</title>
-<link>https://osaidefense.org</link>
-<guid isPermaLink="true">https://osaidefense.org</guid>
-<description>osaidefense.org</description>
-<category>多源热议</category>
-<pubDate>Sun, 27 Dec 2026 07:43:21 +0000</pubDate>
-</item>
-<item>
-<title>Ask HN: 你希望如何在人工智能时代创业？</title>
-<link>https://news.ycombinator.com/item?id=51063812</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51063812</guid>
-<description>news.ycombinator.com</description>
-<category>多源热议</category>
-<pubDate>Sat, 26 Dec 2026 20:47:43 +0000</pubDate>
-</item>
-<item>
 <title>DeepSeek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置</title>
 <link>https://www.ithome.com/1/047/995.htm</link>
 <guid isPermaLink="true">https://www.ithome.com/1/047/995.htm</guid>
 <description>深度求索在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，修复大量问题并带来多项新功能。新增会话全文搜索，可搜索会话标题、正文、思考和工具调用内容；新增辅助模型配置，可在标题、翻译、时间线和自动审查中按任务选择模型。工作区支持配置多个本地目录，并改进 CUA 键鼠操作与 MCP 服务器导入。（IT之家·人工智能）</description>
 <category>值得关注</category>
 <pubDate>Sat, 26 Dec 2026 23:00:28 +0000</pubDate>
+</item>
+<item>
+<title>OSAI Defense：由你掌控的 AI，而不是掌控你的 AI</title>
+<link>https://osaidefense.org</link>
+<guid isPermaLink="true">https://osaidefense.org</guid>
+<description>osaidefense.org</description>
+<category>多源热议</category>
+<pubDate>Sun, 27 Dec 2026 07:43:21 +0000</pubDate>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-27T12:59:42.910314Z",
+  "generated_at": "2026-12-27T14:55:55.892009Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -14,45 +14,45 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "story_count": 2845,
-  "unique_story_count": 2819,
+  "story_count": 2834,
+  "unique_story_count": 2828,
   "counts": {
     "by_company_topic": {
-      "anthropic": 605,
+      "anthropic": 600,
       "apple": 13,
-      "cursor": 17,
+      "cursor": 16,
       "deepseek": 55,
       "doubao": 22,
-      "google-gemini": 201,
+      "google-gemini": 202,
       "huggingface": 29,
       "hunyuan": 13,
       "kimi": 26,
-      "meta-llama": 9,
-      "microsoft": 28,
+      "meta-llama": 10,
+      "microsoft": 29,
       "minimax": 10,
       "nvidia": 53,
-      "openai": 500,
+      "openai": 497,
       "openrouter": 37,
       "perplexity": 18,
       "qwen": 19,
-      "xai": 46,
+      "xai": 45,
       "zhipu": 7
     },
     "by_lens_topic": {
-      "agent-ecosystem": 530,
+      "agent-ecosystem": 527,
       "monetization": 100,
-      "product-entry": 52,
-      "workplace": 64
+      "product-entry": 51,
+      "workplace": 66
     },
     "by_importance_label": {
-      "值得关注": 2348,
+      "值得关注": 2336,
       "多源热议": 59,
-      "官方更新": 188,
+      "官方更新": 189,
       "行业动态": 250
     },
     "by_source_count_bucket": {
-      "1": 2669,
-      "2": 114,
+      "1": 2659,
+      "2": 113,
       "3+": 62
     }
   },
@@ -113,6 +113,19 @@
       "lens_topics": [
         "workplace"
       ]
+    },
+    {
+      "story_id": "story_e829d3f7d9d4",
+      "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "importance_score": 0.8518,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-27",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_e195cbf9bd2a",
@@ -369,19 +382,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_62ace855bc18",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "importance_score": 0.8143,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-27",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_89d7cff8eb51",
       "title": "Cloudflare 推出 Autonomous WAF：跨请求识别智能体攻击模式 / Introducing Autonomous WAF: The attack is in the pattern",
       "url": "https://blog.cloudflare.com/autonomous-waf",
@@ -404,6 +404,19 @@
       "archive_date": "2026-12-22",
       "company_topics": [
         "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_62ace855bc18",
+      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "importance_score": 0.8104,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-27",
+      "company_topics": [
+        "anthropic"
       ],
       "lens_topics": []
     },
@@ -571,21 +584,6 @@
       "archive_date": "2026-12-22",
       "company_topics": [],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_30b3eeb7645e",
-      "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-      "importance_score": 0.8008,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
     }
   ]
 }
