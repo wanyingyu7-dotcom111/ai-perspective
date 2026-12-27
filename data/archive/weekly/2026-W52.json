@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-27T06:13:01.430320Z",
+  "generated_at": "2026-12-27T08:55:48.052113Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -14,44 +14,44 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "story_count": 2819,
-  "unique_story_count": 2735,
+  "story_count": 2825,
+  "unique_story_count": 2764,
   "counts": {
     "by_company_topic": {
-      "anthropic": 604,
+      "anthropic": 602,
       "apple": 13,
       "cursor": 17,
-      "deepseek": 54,
+      "deepseek": 53,
       "doubao": 22,
-      "google-gemini": 200,
+      "google-gemini": 202,
       "huggingface": 29,
-      "hunyuan": 15,
+      "hunyuan": 14,
       "kimi": 26,
       "meta-llama": 9,
-      "microsoft": 27,
+      "microsoft": 28,
       "minimax": 10,
-      "nvidia": 53,
-      "openai": 493,
+      "nvidia": 52,
+      "openai": 498,
       "openrouter": 37,
       "perplexity": 18,
-      "qwen": 20,
-      "xai": 43,
-      "zhipu": 8
+      "qwen": 19,
+      "xai": 45,
+      "zhipu": 7
     },
     "by_lens_topic": {
-      "agent-ecosystem": 528,
-      "monetization": 102,
+      "agent-ecosystem": 527,
+      "monetization": 100,
       "product-entry": 52,
-      "workplace": 63
+      "workplace": 64
     },
     "by_importance_label": {
-      "值得关注": 2327,
+      "值得关注": 2332,
       "多源热议": 58,
-      "官方更新": 189,
-      "行业动态": 245
+      "官方更新": 188,
+      "行业动态": 247
     },
     "by_source_count_bucket": {
-      "1": 2644,
+      "1": 2650,
       "2": 114,
       "3+": 61
     }
@@ -154,19 +154,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_62ace855bc18",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "importance_score": 0.8289,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-27",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_0714f785d91a",
       "title": "Meta 推出 Muse Network，让个人 Muse 智能体之间协作完成共享事务 / Muse Network: Connect Your Muses and Get More Done Together",
       "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together",
@@ -215,6 +202,19 @@
       "archive_date": "2026-12-22",
       "company_topics": [
         "minimax"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_62ace855bc18",
+      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "importance_score": 0.8229,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-27",
+      "company_topics": [
+        "anthropic"
       ],
       "lens_topics": []
     },
