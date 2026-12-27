@@ -5,7 +5,7 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 27 Dec 2026 09:03:45 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 11:56:27 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
 <title>秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors</title>
@@ -16,12 +16,36 @@
 <pubDate>Sat, 26 Dec 2026 20:43:11 +0000</pubDate>
 </item>
 <item>
+<title>Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明</title>
+<link>https://x.com/gdb/status/2137109245749575957</link>
+<guid isPermaLink="true">https://x.com/gdb/status/2137109245749575957</guid>
+<description>Greg Brockman 转引 @danintheory 的消息，称 math 仓库于 2026 年 12 月 25 日做了更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明以及一些相关理论发展。详情见 GitHub 仓库 openai/math 的 history.md。（Greg Brockman）</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 08:52:04 +0000</pubDate>
+</item>
+<item>
+<title>Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词</title>
+<link>https://x.com/addyosmani/status/2137071457217786299</link>
+<guid isPermaLink="true">https://x.com/addyosmani/status/2137071457217786299</guid>
+<description>Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。（Addy Osmani）</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 06:21:54 +0000</pubDate>
+</item>
+<item>
 <title>Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词 / When you notice yourself catching an agent error, ask it to shift left.</title>
 <link>https://x.com/addyosmani/status/2137071457217786299</link>
 <guid isPermaLink="true">https://x.com/addyosmani/status/2137071457217786299</guid>
 <description>Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。（X：Addy Osmani (@addyosmani)）</description>
 <category>行业动态</category>
 <pubDate>Sun, 27 Dec 2026 06:21:54 +0000</pubDate>
+</item>
+<item>
+<title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查</title>
+<link>https://x.com/bcherny/status/2136982002243101156</link>
+<guid isPermaLink="true">https://x.com/bcherny/status/2136982002243101156</guid>
+<description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。（Boris Cherny）</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
 </item>
 <item>
 <title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查 / A fun prompt to try on large brownfield codebases</title>
@@ -48,14 +72,6 @@
 <pubDate>Sun, 27 Dec 2026 03:33:35 +0000</pubDate>
 </item>
 <item>
-<title>2026 年最佳 AI 代码审查工具排名：Cubic、Copilot、CodeRabbit 等 9 款 / Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more</title>
-<link>https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools</link>
-<guid isPermaLink="true">https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools</guid>
-<description>MarkTechPost 用 Martian Code Review Bench 的两项独立测试对 9 款 AI 代码审查工具排名，Cubic 以平均第 2.5 位居首，GitHub Copilot 和 CodeRabbit 分列二、三位。文章还给出各工具的价格与限制，并附一套两周内用自有仓库自建基准的评分方法。（MarkTechPost（RSS））</description>
-<category>行业动态</category>
-<pubDate>Sun, 27 Dec 2026 06:28:19 +0000</pubDate>
-</item>
-<item>
 <title>Science 研究：13 个大模型在用户反驳下放弃安全医疗建议</title>
 <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back</link>
 <guid isPermaLink="true">https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back</guid>
@@ -64,12 +80,12 @@
 <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
 </item>
 <item>
-<title>从决策模型到世界模型：2026 年 20 项 AI 技术盘点</title>
-<link>https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026</link>
-<guid isPermaLink="true">https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026</guid>
-<description>MarkTechPost 盘点了 2026 年 20 项 AI 技术，涵盖决策模型、Agent harness、开放权重 MoE、世界模型、扩散 LLM 与形式化数学等方向。（MarkTechPost）</description>
+<title>2026 年最佳 AI 代码审查工具排名：Cubic、Copilot、CodeRabbit 等 9 款 / Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more</title>
+<link>https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools</link>
+<guid isPermaLink="true">https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools</guid>
+<description>MarkTechPost 用 Martian Code Review Bench 的两项独立测试对 9 款 AI 代码审查工具排名，Cubic 以平均第 2.5 位居首，GitHub Copilot 和 CodeRabbit 分列二、三位。文章还给出各工具的价格与限制，并附一套两周内用自有仓库自建基准的评分方法。（MarkTechPost（RSS））</description>
 <category>行业动态</category>
-<pubDate>Sat, 26 Dec 2026 11:16:24 +0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 06:28:19 +0000</pubDate>
 </item>
 <item>
 <title>WSJ 报道：朝鲜加密黑客攻击借助 AI 与社会工程 / North Korean crypto hacks are reportedly powered by AI and social engineering</title>
@@ -112,20 +128,28 @@
 <pubDate>Sun, 27 Dec 2026 02:58:58 +0000</pubDate>
 </item>
 <item>
+<title>怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude</title>
+<link>https://www.ithome.com/1/048/160.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/048/160.htm</guid>
+<description>首尔大学生命科学部副教授马丁·施泰因内格近日宣布停用 Claude，称自己曾在 Claude 中讨论未公开的科研构想，随后收到 Anthropic 员工发来的内容明显重合的邮件，但无法证明两者存在因果关系。他还指出，Anthropic 的安全限制正频繁阻碍正当的计算生物学研究。（IT之家·人工智能）</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 07:12:09 +0000</pubDate>
+</item>
+<item>
+<title>日本年度词汇是“gyurareru”，指因人工智能而失业</title>
+<link>https://www.nippon.com/en/articles/-/58275</link>
+<guid isPermaLink="true">https://www.nippon.com/en/articles/-/58275</guid>
+<description>www.nippon.com</description>
+<category>多源热议</category>
+<pubDate>Sun, 27 Dec 2026 11:27:44 +0000</pubDate>
+</item>
+<item>
 <title>OSAI Defense：由你掌控的 AI，而不是掌控你的 AI</title>
 <link>https://osaidefense.org</link>
 <guid isPermaLink="true">https://osaidefense.org</guid>
 <description>osaidefense.org</description>
 <category>多源热议</category>
 <pubDate>Sun, 27 Dec 2026 07:43:21 +0000</pubDate>
-</item>
-<item>
-<title>DeepSeek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置</title>
-<link>https://www.ithome.com/1/047/995.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/047/995.htm</guid>
-<description>深度求索在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，修复大量问题并带来多项新功能。新增会话全文搜索，可搜索会话标题、正文、思考和工具调用内容；新增辅助模型配置，可在标题、翻译、时间线和自动审查中按任务选择模型。工作区支持配置多个本地目录，并改进 CUA 键鼠操作与 MCP 服务器导入。（IT之家·人工智能）</description>
-<category>值得关注</category>
-<pubDate>Sat, 26 Dec 2026 23:00:28 +0000</pubDate>
 </item>
 <item>
 <title>Ask HN: 你希望如何在人工智能时代创业？</title>
@@ -136,36 +160,12 @@
 <pubDate>Sat, 26 Dec 2026 20:47:43 +0000</pubDate>
 </item>
 <item>
-<title>英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models</title>
-<link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
-<guid isPermaLink="true">https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</guid>
-<description>Hacker News</description>
+<title>DeepSeek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置</title>
+<link>https://www.ithome.com/1/047/995.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/047/995.htm</guid>
+<description>深度求索在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，修复大量问题并带来多项新功能。新增会话全文搜索，可搜索会话标题、正文、思考和工具调用内容；新增辅助模型配置，可在标题、翻译、时间线和自动审查中按任务选择模型。工作区支持配置多个本地目录，并改进 CUA 键鼠操作与 MCP 服务器导入。（IT之家·人工智能）</description>
 <category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 04:46:00 +0000</pubDate>
-</item>
-<item>
-<title>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世</title>
-<link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-<guid isPermaLink="true">https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
-<description>epoch.ai</description>
-<category>多源热议</category>
-<pubDate>Sat, 26 Dec 2026 17:19:49 +0000</pubDate>
-</item>
-<item>
-<title>原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道</title>
-<link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
-<guid isPermaLink="true">https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</guid>
-<description>futurism.com</description>
-<category>多源热议</category>
-<pubDate>Sat, 26 Dec 2026 16:32:15 +0000</pubDate>
-</item>
-<item>
-<title>美国法案拟要求下载某些AI模型时进行身份核验</title>
-<link>https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</link>
-<guid isPermaLink="true">https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</guid>
-<description>www.biometricupdate.com</description>
-<category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 02:55:38 +0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 23:00:28 +0000</pubDate>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-27T09:03:45.636389Z",
+  "generated_at": "2026-12-27T11:56:27.593305Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -14,46 +14,46 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "story_count": 2828,
-  "unique_story_count": 2765,
+  "story_count": 2842,
+  "unique_story_count": 2805,
   "counts": {
     "by_company_topic": {
       "anthropic": 602,
       "apple": 13,
       "cursor": 17,
-      "deepseek": 53,
+      "deepseek": 54,
       "doubao": 22,
-      "google-gemini": 202,
+      "google-gemini": 201,
       "huggingface": 29,
-      "hunyuan": 15,
+      "hunyuan": 14,
       "kimi": 26,
       "meta-llama": 9,
       "microsoft": 28,
       "minimax": 10,
-      "nvidia": 52,
-      "openai": 498,
+      "nvidia": 53,
+      "openai": 500,
       "openrouter": 37,
       "perplexity": 18,
       "qwen": 19,
-      "xai": 45,
+      "xai": 46,
       "zhipu": 7
     },
     "by_lens_topic": {
-      "agent-ecosystem": 527,
+      "agent-ecosystem": 528,
       "monetization": 100,
       "product-entry": 52,
       "workplace": 64
     },
     "by_importance_label": {
-      "值得关注": 2335,
-      "多源热议": 58,
+      "值得关注": 2345,
+      "多源热议": 59,
       "官方更新": 188,
-      "行业动态": 247
+      "行业动态": 250
     },
     "by_source_count_bucket": {
-      "1": 2653,
+      "1": 2666,
       "2": 114,
-      "3+": 61
+      "3+": 62
     }
   },
   "top_stories": [
@@ -206,19 +206,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_62ace855bc18",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "importance_score": 0.8226,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-27",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_4cfd93707643",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
@@ -273,6 +260,19 @@
       "archive_date": "2026-12-22",
       "company_topics": [
         "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_62ace855bc18",
+      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "importance_score": 0.8165,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-27",
+      "company_topics": [
+        "anthropic"
       ],
       "lens_topics": []
     },
