@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-27T01:02:46.595626Z",
+  "generated_at": "2026-12-27T03:00:50.581694Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -14,11 +14,11 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "story_count": 2813,
-  "unique_story_count": 2698,
+  "story_count": 2812,
+  "unique_story_count": 2714,
   "counts": {
     "by_company_topic": {
-      "anthropic": 611,
+      "anthropic": 606,
       "apple": 13,
       "cursor": 17,
       "deepseek": 54,
@@ -28,30 +28,30 @@
       "hunyuan": 15,
       "kimi": 26,
       "meta-llama": 9,
-      "microsoft": 28,
+      "microsoft": 27,
       "minimax": 10,
       "nvidia": 52,
       "openai": 491,
       "openrouter": 37,
       "perplexity": 18,
       "qwen": 20,
-      "xai": 42,
+      "xai": 43,
       "zhipu": 8
     },
     "by_lens_topic": {
-      "agent-ecosystem": 516,
+      "agent-ecosystem": 521,
       "monetization": 102,
-      "product-entry": 51,
-      "workplace": 62
+      "product-entry": 52,
+      "workplace": 63
     },
     "by_importance_label": {
-      "值得关注": 2327,
+      "值得关注": 2321,
       "多源热议": 58,
       "官方更新": 189,
-      "行业动态": 239
+      "行业动态": 244
     },
     "by_source_count_bucket": {
-      "1": 2640,
+      "1": 2639,
       "2": 112,
       "3+": 61
     }
@@ -115,19 +115,6 @@
       ]
     },
     {
-      "story_id": "story_62ace855bc18",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "importance_score": 0.8411,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-27",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_e195cbf9bd2a",
       "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
@@ -137,6 +124,19 @@
       "archive_date": "2026-12-24",
       "company_topics": [
         "deepseek"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_62ace855bc18",
+      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "importance_score": 0.8364,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-27",
+      "company_topics": [
+        "anthropic"
       ],
       "lens_topics": []
     },
