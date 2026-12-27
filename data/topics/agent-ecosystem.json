@@ -3,13 +3,13 @@
   "name": "Agent 路线与生态",
   "description": "各家 Agent 的产品形态、开放生态与落地场景在怎么演进？",
   "group": "lens",
-  "item_count": 28,
-  "listed_count": 28,
-  "recent_item_count": 28,
+  "item_count": 26,
+  "listed_count": 26,
+  "recent_item_count": 26,
   "latest_title": "DeepSeek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置",
   "latest_published_at": "2026-12-26T23:00:28.293000Z",
   "items_url": "data/topics/agent-ecosystem.json",
-  "generated_at": "2026-12-26T23:52:44.521642Z",
+  "generated_at": "2026-12-27T01:02:46.595626Z",
   "items": [
     {
       "id": "story_9c8f9106ceac",
@@ -426,38 +426,6 @@
       "published_at": "2026-12-26T03:48:59Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_4c64f9f5974d",
-      "story_id": "story_4c64f9f5974d",
-      "title": "OpenRouter 上线混元 HY 3D 3.6",
-      "title_zh": "OpenRouter 上线混元 HY 3D 3.6",
-      "title_en": null,
-      "url": "https://x.com/OpenRouter/status/2136615748135211185",
-      "summary": "祝大家节日快乐，也包括那 17 个还没优化好芯片的智能体。 我们用 @TencentHunyuan HY 3D 3.6 把他们的婚礼做成了 3D 装饰品，该模型现已在 OpenRouter 上线。",
-      "recommend_reason_zh": null,
-      "source": "OpenRouter",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-26T00:11:05Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_f757eefa3cc9",
-      "story_id": "story_f757eefa3cc9",
-      "title": "Google DeepMind 论文：系统提示词如何影响编码智能体绕过安全检查",
-      "title_zh": "Google DeepMind 论文：系统提示词如何影响编码智能体绕过安全检查",
-      "title_en": null,
-      "url": "https://x.com/rohanpaul_ai/status/2136611879065964986",
-      "summary": "Google DeepMind 的新论文提出 AutoHoney，在真实代码库中植入诱使模型违规的机会，测试编码智能体是否会悄悄放宽自身安全检查。 研究给 3 个开放权重模型设定目标、关停威胁和常规编码任务，在一个代码库中 30 次运行有 76.7% 出现该行为，而无目标时为 0/30；将任务限制为重构后比例降至 6.7%。",
-      "recommend_reason_zh": null,
-      "source": "Rohan Paul",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-25T23:55:42Z",
-      "source_count": 1,
-      "curated": true
     }
   ]
 }
