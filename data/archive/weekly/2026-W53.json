@@ -4,21 +4,21 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-28T16:58:42.138128Z",
+  "generated_at": "2026-12-28T18:03:37.876161Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29"
   ],
-  "story_count": 1248,
-  "unique_story_count": 981,
+  "story_count": 1245,
+  "unique_story_count": 987,
   "counts": {
     "by_company_topic": {
-      "anthropic": 212,
+      "anthropic": 213,
       "apple": 2,
       "cursor": 5,
       "deepseek": 33,
       "doubao": 9,
-      "google-gemini": 90,
+      "google-gemini": 89,
       "huggingface": 13,
       "hunyuan": 9,
       "kimi": 10,
@@ -26,29 +26,29 @@
       "microsoft": 10,
       "minimax": 4,
       "nvidia": 18,
-      "openai": 181,
+      "openai": 180,
       "openrouter": 15,
       "perplexity": 4,
       "qwen": 10,
-      "xai": 20,
+      "xai": 19,
       "zhipu": 3
     },
     "by_lens_topic": {
-      "agent-ecosystem": 208,
-      "monetization": 37,
+      "agent-ecosystem": 209,
+      "monetization": 38,
       "product-entry": 9,
       "workplace": 22
     },
     "by_importance_label": {
-      "值得关注": 1118,
-      "多源热议": 30,
+      "值得关注": 1115,
+      "多源热议": 31,
       "官方更新": 43,
-      "行业动态": 57
+      "行业动态": 56
     },
     "by_source_count_bucket": {
-      "1": 1172,
-      "2": 45,
-      "3+": 31
+      "1": 1170,
+      "2": 43,
+      "3+": 32
     }
   },
   "top_stories": [
@@ -82,7 +82,7 @@
       "story_id": "story_2c9b36075391",
       "title": "通过搜索坚持 2027 年决心的 6 种方法 / 6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-      "importance_score": 0.8415,
+      "importance_score": 0.8387,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -95,7 +95,7 @@
       "story_id": "story_2b68f11ce7fc",
       "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
       "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-      "importance_score": 0.8415,
+      "importance_score": 0.8387,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -160,22 +160,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_8a80a305e69e",
-      "title": "Hypa 发布： 拓展物理世界智能体",
-      "url": "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg",
-      "importance_score": 0.8182,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "hunyuan",
-        "anthropic"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_87dbcc75ef4f",
       "title": "最佳人工智能图像扩展器：无需裁剪即可扩展照片 / Best AI Image Extenders: Expand a Photo Without Cropping",
       "url": "https://lumalabs.ai/news/ai-image-extenders",
@@ -220,6 +204,22 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_8a80a305e69e",
+      "title": "Hypa 发布： 拓展物理世界智能体",
+      "url": "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg",
+      "importance_score": 0.8155,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "hunyuan",
+        "anthropic"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_32a1380c8b7f",
       "title": "Hypa：物理世界的扩展代理 / Hypa: Scaling Agents to the Physical World",
       "url": "https://hunyuan.tencent.com/blog/hypa",
@@ -262,7 +262,7 @@
       "story_id": "story_027787811c15",
       "title": "百度搭子×秒哒联合版，一句话搭建企业AI生产力",
       "url": "https://mp.weixin.qq.com/s/vNdVir6pcXM3KUy34-033Q",
-      "importance_score": 0.7869,
+      "importance_score": 0.7843,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -270,19 +270,6 @@
       "lens_topics": [
         "workplace"
       ]
-    },
-    {
-      "story_id": "story_31833a14cf7e",
-      "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
-      "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
-      "importance_score": 0.7831,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_54e5085114e8",
@@ -322,6 +309,20 @@
         "anthropic"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_3b0c14d81628",
+      "title": "MCP 是什么：工作原理、成本与失效场景 / What Is MCP? How It Works, What It Costs and Where It Fails",
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp",
+      "importance_score": 0.7585,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": [
+        "monetization",
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_eb96ad1e84eb",
@@ -455,6 +456,19 @@
       ]
     },
     {
+      "story_id": "story_31833a14cf7e",
+      "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
+      "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+      "importance_score": 0.7473,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_c652b8848018",
       "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
       "url": "https://www.aibase.com/news/43134",
@@ -534,19 +548,6 @@
       "archive_date": "2026-12-28",
       "company_topics": [],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_443a79f68033",
-      "title": "Rabbit R1 取消全部免费 AI 功能，年费高于硬件原价",
-      "url": "https://www.ithome.com/1/048/713.htm",
-      "importance_score": 0.7373,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [],
-      "lens_topics": [
-        "monetization"
-      ]
     }
   ]
 }
