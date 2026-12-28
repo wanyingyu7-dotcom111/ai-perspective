@@ -4,15 +4,15 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-28T03:06:46.433528Z",
+  "generated_at": "2026-12-28T04:20:40.929932Z",
   "daily_dates": [
     "2026-12-28"
   ],
-  "story_count": 776,
-  "unique_story_count": 776,
+  "story_count": 793,
+  "unique_story_count": 793,
   "counts": {
     "by_company_topic": {
-      "anthropic": 130,
+      "anthropic": 132,
       "apple": 2,
       "cursor": 5,
       "deepseek": 22,
@@ -25,7 +25,7 @@
       "microsoft": 7,
       "minimax": 2,
       "nvidia": 9,
-      "openai": 131,
+      "openai": 134,
       "openrouter": 15,
       "perplexity": 3,
       "qwen": 6,
@@ -33,21 +33,21 @@
       "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 141,
+      "agent-ecosystem": 144,
       "monetization": 21,
       "product-entry": 7,
       "workplace": 19
     },
     "by_importance_label": {
-      "值得关注": 728,
-      "多源热议": 17,
-      "官方更新": 10,
+      "值得关注": 740,
+      "多源热议": 19,
+      "官方更新": 13,
       "行业动态": 21
     },
     "by_source_count_bucket": {
-      "1": 732,
-      "2": 26,
-      "3+": 18
+      "1": 746,
+      "2": 27,
+      "3+": 20
     }
   },
   "top_stories": [
@@ -55,7 +55,7 @@
       "story_id": "story_e829d3f7d9d4",
       "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "importance_score": 0.8728,
+      "importance_score": 0.8701,
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-28",
@@ -65,12 +65,45 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_f27a0452ab69",
+      "title": "最佳人工智能房间设计工具：从一张照片重新设计房间 / Best AI Room Design Tools: Redesign a Room From One Photo",
+      "url": "https://lumalabs.ai/news/ai-room-design-tools",
+      "importance_score": 0.8418,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_77094a3f1bd4",
+      "title": "最佳人工智能照片增强器：锐化和挽救低质量照片 / Best AI Photo Enhancers: Sharpen and Rescue Low-Quality Photos",
+      "url": "https://lumalabs.ai/news/ai-photo-enhancers",
+      "importance_score": 0.8418,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_50e3ca47f6ca",
+      "title": "2027 年最佳 AI 图像生成器：质量、创意控制和工作流程比较 / Best AI Image Generators in 2027: Quality, Creative Control, and Workflows Compared",
+      "url": "https://lumalabs.ai/news/ai-image-generators",
+      "importance_score": 0.8418,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_a341374d4c72",
       "title": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除 / Anthropic engineer argues Claude should have conditional lethal authority",
       "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-      "importance_score": 0.8186,
+      "importance_score": 0.8406,
       "importance_label": "多源热议",
-      "source_count": 3,
+      "source_count": 4,
       "archive_date": "2026-12-28",
       "company_topics": [
         "anthropic"
@@ -81,7 +114,7 @@
       "story_id": "story_a2bf34387538",
       "title": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
       "url": "https://www.ithome.com/1/048/329.htm",
-      "importance_score": 0.8172,
+      "importance_score": 0.8141,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -92,7 +125,7 @@
       "story_id": "story_62ace855bc18",
       "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
       "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "importance_score": 0.7881,
+      "importance_score": 0.786,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -102,10 +135,45 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_cf9c5b11e828",
+      "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+      "url": "https://www.aibase.com/news/43133",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_8de7665f2990",
+      "title": "我国人工智能法草案今日提请审议",
+      "url": "https://www.aibase.com/news/43132",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3ac6c00f571d",
+      "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+      "url": "https://www.aibase.com/news/43131",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_b11673d1eb3d",
       "title": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
       "url": "https://www.aibase.com/news/43129",
-      "importance_score": 0.7676,
+      "importance_score": 0.7644,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -118,7 +186,7 @@
       "story_id": "story_696c825f707b",
       "title": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
       "url": "https://www.aibase.com/news/43130",
-      "importance_score": 0.7676,
+      "importance_score": 0.7644,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -129,7 +197,7 @@
       "story_id": "story_c2f1e52aef5f",
       "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
       "url": "https://www.aibase.com/news/43124",
-      "importance_score": 0.7655,
+      "importance_score": 0.7623,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -140,7 +208,7 @@
       "story_id": "story_a00d04f47c3b",
       "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
       "url": "https://www.aibase.com/news/43123",
-      "importance_score": 0.7655,
+      "importance_score": 0.7623,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -153,7 +221,7 @@
       "story_id": "story_98caaf248b10",
       "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
       "url": "https://www.aibase.com/news/43128",
-      "importance_score": 0.7655,
+      "importance_score": 0.7623,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -166,7 +234,7 @@
       "story_id": "story_7be6223c7a73",
       "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
       "url": "https://www.aibase.com/news/43126",
-      "importance_score": 0.7655,
+      "importance_score": 0.7623,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -179,7 +247,7 @@
       "story_id": "story_48e3a20692e9",
       "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
       "url": "https://www.aibase.com/news/43127",
-      "importance_score": 0.7655,
+      "importance_score": 0.7623,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -190,7 +258,7 @@
       "story_id": "story_1a36ae429d31",
       "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
       "url": "https://www.aibase.com/news/43125",
-      "importance_score": 0.7655,
+      "importance_score": 0.7623,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -203,7 +271,7 @@
       "story_id": "story_6da9f9f51ff4",
       "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
       "url": "https://www.aibase.com/news/43122",
-      "importance_score": 0.7627,
+      "importance_score": 0.7596,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -216,7 +284,7 @@
       "story_id": "story_e9918ad75133",
       "title": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明",
       "url": "https://x.com/gdb/status/2137109245749575957",
-      "importance_score": 0.7439,
+      "importance_score": 0.7415,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -229,7 +297,7 @@
       "story_id": "story_bb16ee47c205",
       "title": "Ling-3.3-flash 正式开源，以更高智效比完成复杂智能体任务",
       "url": "https://mp.weixin.qq.com/s/aA8IrPQJvi0AFmjTZ4uwCw",
-      "importance_score": 0.7399,
+      "importance_score": 0.7382,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-28",
@@ -242,7 +310,7 @@
       "story_id": "story_81777efb2a12",
       "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
       "url": "https://x.com/addyosmani/status/2137071457217786299",
-      "importance_score": 0.739,
+      "importance_score": 0.7366,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -255,18 +323,7 @@
       "story_id": "story_d871e6d881c1",
       "title": "多家支付机构银企直联端口遭 AI 入侵，有机构证实近期受到攻击",
       "url": "https://www.ithome.com/1/048/264.htm",
-      "importance_score": 0.7365,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c1f6462e22d3",
-      "title": "Mistral AI 云设施遭网络攻击，部分 Vibe 沙盒环境被入侵",
-      "url": "https://www.ithome.com/1/048/271.htm",
-      "importance_score": 0.7364,
+      "importance_score": 0.7338,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -277,7 +334,7 @@
       "story_id": "story_a8acd8e0c888",
       "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词 / When you notice yourself catching an agent error, ask it to shift left.",
       "url": "https://x.com/addyosmani/status/2137071457217786299",
-      "importance_score": 0.736,
+      "importance_score": 0.7336,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -287,10 +344,34 @@
       ]
     },
     {
+      "story_id": "story_c1f6462e22d3",
+      "title": "Mistral AI 云设施遭网络攻击，部分 Vibe 沙盒环境被入侵",
+      "url": "https://www.ithome.com/1/048/271.htm",
+      "importance_score": 0.7334,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_66a47df79869",
+      "title": "Search API 支持图片搜索",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "importance_score": 0.7318,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [
+        "deepseek"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_95d07e631fdf",
       "title": "Perplexity 支持两款开源模型作编排模型 / Both are open-weight models running alongside Claude, GPT, Gemini, and Grok in one agent harness.",
       "url": "https://x.com/perplexity_ai/status/2137306685383598115",
-      "importance_score": 0.7341,
+      "importance_score": 0.7311,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -306,23 +387,23 @@
       ]
     },
     {
-      "story_id": "story_66a47df79869",
-      "title": "Search API 支持图片搜索",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "importance_score": 0.7328,
+      "story_id": "story_046cafed05cd",
+      "title": "阿里云Agent手册：开源AIAgent故障排查指南 / Alibaba Cloud Agent Handbook: An Open-Source Troubleshooting Guide for AI Agents",
+      "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agent-handbook-an-open-source-troubleshooting-guide-for-ai-agents_603933",
+      "importance_score": 0.7298,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-28",
-      "company_topics": [
-        "deepseek"
-      ],
-      "lens_topics": []
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_6599819978d1",
       "title": "三星电子将废除软件能力认证考试，员工评价转向 AI 应用能力",
       "url": "https://www.ithome.com/1/048/288.htm",
-      "importance_score": 0.7313,
+      "importance_score": 0.7282,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -334,23 +415,10 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_046cafed05cd",
-      "title": "阿里云Agent手册：开源AIAgent故障排查指南 / Alibaba Cloud Agent Handbook: An Open-Source Troubleshooting Guide for AI Agents",
-      "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agent-handbook-an-open-source-troubleshooting-guide-for-ai-agents_603933",
-      "importance_score": 0.7308,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_81424376de44",
       "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
       "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-      "importance_score": 0.7291,
+      "importance_score": 0.7281,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -366,7 +434,7 @@
       "story_id": "story_2b3d545d7d59",
       "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
       "url": "https://x.com/bcherny/status/2136982002243101156",
-      "importance_score": 0.7281,
+      "importance_score": 0.7259,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -379,7 +447,7 @@
       "story_id": "story_c266f57f39a5",
       "title": "千问办公客户端更新：千问办公 2.9.3",
       "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月25日",
-      "importance_score": 0.7248,
+      "importance_score": 0.7238,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -394,7 +462,7 @@
       "story_id": "story_415001be8181",
       "title": "北京移动千卡级“京芯”智算中心一期点亮，摩尔线程 MTT S5000 提供算力底座",
       "url": "https://www.ithome.com/1/048/285.htm",
-      "importance_score": 0.7247,
+      "importance_score": 0.7216,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -407,24 +475,11 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_2c5494d877d3",
-      "title": "“AI 教父”辛顿预警：2027 年 AI 行业可能遇到切尔诺贝利一样的事故",
-      "url": "https://www.ithome.com/1/048/321.htm",
-      "importance_score": 0.7204,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_afe403734408",
       "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查 / A fun prompt to try on large brownfield codebases",
       "url": "https://x.com/bcherny/status/2136982002243101156",
-      "importance_score": 0.7201,
-      "importance_label": "行业动态",
+      "importance_score": 0.7179,
+      "importance_label": "值得关注",
       "source_count": 2,
       "archive_date": "2026-12-28",
       "company_topics": [
@@ -433,11 +488,24 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_2c5494d877d3",
+      "title": "“AI 教父”辛顿预警：2027 年 AI 行业可能遇到切尔诺贝利一样的事故",
+      "url": "https://www.ithome.com/1/048/321.htm",
+      "importance_score": 0.7173,
+      "importance_label": "值得关注",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_95a9af6797d9",
       "title": "Google 为 Gemini 增加防护限制，禁止削弱密码学 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "importance_score": 0.72,
-      "importance_label": "行业动态",
+      "importance_score": 0.7171,
+      "importance_label": "值得关注",
       "source_count": 2,
       "archive_date": "2026-12-28",
       "company_topics": [
@@ -449,7 +517,7 @@
       "story_id": "story_c0320be98e23",
       "title": "2026 年 12 项语音 AI 技术盘点：从全双工模型到语音电脑操作 / From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
       "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026",
-      "importance_score": 0.7176,
+      "importance_score": 0.7147,
       "importance_label": "值得关注",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -462,18 +530,7 @@
       "story_id": "story_b464daf31398",
       "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
       "url": "https://www.ithome.com/1/048/031.htm",
-      "importance_score": 0.7167,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_65da08e8d616",
-      "title": "亚太地区年末网络安全警报升级：中国超50家支付机构遭AI辅助攻击 / Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-      "importance_score": 0.7161,
+      "importance_score": 0.7145,
       "importance_label": "值得关注",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -484,7 +541,7 @@
       "story_id": "story_692eb2783766",
       "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
       "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "importance_score": 0.7157,
+      "importance_score": 0.7134,
       "importance_label": "值得关注",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -492,82 +549,15 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_42f292f97fcc",
-      "title": "Science 研究：13 个大模型在用户反驳下放弃安全医疗建议",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "importance_score": 0.7119,
+      "story_id": "story_65da08e8d616",
+      "title": "亚太地区年末网络安全警报升级：中国超50家支付机构遭AI辅助攻击 / Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "importance_score": 0.7134,
       "importance_label": "值得关注",
       "source_count": 1,
       "archive_date": "2026-12-28",
       "company_topics": [],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_3e89d44b7c0d",
-      "title": "博主用 AI 扩写万字造谣文章并隐瞒 AI 生成，广州互联网法院判赔 1 万元",
-      "url": "https://www.ithome.com/1/048/027.htm",
-      "importance_score": 0.7101,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_a87a547161d5",
-      "title": "索尼更新 PlayStation 隐私政策：可用玩家个人信息训练 AI，未提供退出选项",
-      "url": "https://www.ithome.com/1/048/017.htm",
-      "importance_score": 0.7083,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_98c8b2ef379c",
-      "title": "从决策模型到世界模型：2026 年 20 项 AI 技术盘点",
-      "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026",
-      "importance_score": 0.7069,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_9f2db9d999c7",
-      "title": "2026 年最佳 AI 代码审查工具排名：Cubic、Copilot、CodeRabbit 等 9 款 / Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-      "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools",
-      "importance_score": 0.7062,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_222564094d88",
-      "title": "2026 年最佳 AI 代码审查工具排名：Cubic、Copilot、CodeRabbit 等 9 款",
-      "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools",
-      "importance_score": 0.7062,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
     }
   ]
 }
