@@ -5,7 +5,7 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 28 Dec 2026 09:06:44 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 09:38:51 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
 <title>Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini</title>
@@ -51,7 +51,7 @@
 <title>阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&amp;D: Agents as Production Workloads Bring New Platform Requirements</title>
 <link>https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935</link>
 <guid isPermaLink="true">https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935</guid>
-<description>Zhou Qi, Alibaba Cloud VP of R&amp;D: Agents as Production Workloads Bring New Platform Requirements This article introduces agent engineering for production workloads and the platform capabilities enterprises need to build, run, govern, and evolve agents. Alibaba Cloud Native Community December 28, 2026 115（Alibaba Cloud Blog）</description>
+<description>Zhou Qi, Alibaba Cloud VP of R&amp;D: Agents as Production Workloads Bring New Platform Requirements This article introduces agent engineering for production workloads and the platform capabilities enterprises need to build, run, govern, and evolve agents. Alibaba Cloud Native Community December 28, 2026 124（Alibaba Cloud Blog）</description>
 <category>官方更新</category>
 <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 </item>
@@ -120,14 +120,6 @@
 <pubDate>Sat, 26 Dec 2026 06:46:41 +0000</pubDate>
 </item>
 <item>
-<title>Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词</title>
-<link>https://x.com/addyosmani/status/2137071457217786299</link>
-<guid isPermaLink="true">https://x.com/addyosmani/status/2137071457217786299</guid>
-<description>Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。（Addy Osmani）</description>
-<category>行业动态</category>
-<pubDate>Sun, 27 Dec 2026 06:21:54 +0000</pubDate>
-</item>
-<item>
 <title>Search API 支持图片搜索</title>
 <link>https://api-docs.deepseek.com/zh-cn/updates</link>
 <guid isPermaLink="true">https://api-docs.deepseek.com/zh-cn/updates</guid>
@@ -136,21 +128,20 @@
 <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词</title>
+<link>https://x.com/addyosmani/status/2137071457217786299</link>
+<guid isPermaLink="true">https://x.com/addyosmani/status/2137071457217786299</guid>
+<description>Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。（Addy Osmani）</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 06:21:54 +0000</pubDate>
+</item>
+<item>
 <title>Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词 / When you notice yourself catching an agent error, ask it to shift left.</title>
 <link>https://x.com/addyosmani/status/2137071457217786299</link>
 <guid isPermaLink="true">https://x.com/addyosmani/status/2137071457217786299</guid>
 <description>Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。（X：Addy Osmani (@addyosmani)）</description>
 <category>行业动态</category>
 <pubDate>Sun, 27 Dec 2026 06:21:54 +0000</pubDate>
-</item>
-<item>
-<title>Perplexity 支持两款开源模型作编排模型 / Both are open-weight models running alongside Claude, GPT, Gemini, and Grok in one agent harness.</title>
-<link>https://x.com/perplexity_ai/status/2137306685383598115</link>
-<guid isPermaLink="true">https://x.com/perplexity_ai/status/2137306685383598115</guid>
-<description>这两款开源权重模型与 Claude、GPT、Gemini 和 Grok 在同一个 agent harness 中运行。
-选择 DeepSeek V4.1 Flash 或 Amazon Ergo 1.0 作为编排模型时，可免费使用。（X：Perplexity (@perplexity_ai)）</description>
-<category>官方更新</category>
-<pubDate>Sun, 27 Dec 2026 21:56:37 +0000</pubDate>
 </item>
 <item>
 <title>2027 年最佳 AI 照片编辑器，经过测试 / Best AI Photo Editors in 2027, Tested</title>
@@ -167,6 +158,14 @@
 <description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。（X：Boris Cherny (@bcherny)）</description>
 <category>值得关注</category>
 <pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
+</item>
+<item>
+<title>我国境内发现针对 AI 开发环境的挖矿窃密木马病毒</title>
+<link>https://www.ithome.com/1/048/361.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/048/361.htm</guid>
+<description>国家计算机病毒应急处理中心在我国境内发现一款针对 Windows 平台人工智能开发环境的木马病毒，伪装成系统服务长期驻留后台。该病毒利用本机 CPU 和 GPU 算力恶意挖矿，并意图窃取人工智能编程助手及浏览器中保存的登录凭据。中心建议排查内网与 AI 开发终端，避免在浏览器中保存重要凭据，并规范管理 AI Agent 工具的凭证与访问权限。（IT之家·人工智能）</description>
+<category>行业动态</category>
+<pubDate>Mon, 28 Dec 2026 03:41:59 +0000</pubDate>
 </item>
 </channel>
 </rss>
