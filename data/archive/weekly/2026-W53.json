@@ -4,51 +4,51 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-28T18:03:37.876161Z",
+  "generated_at": "2026-12-28T20:51:52.824625Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29"
   ],
-  "story_count": 1245,
-  "unique_story_count": 987,
+  "story_count": 1256,
+  "unique_story_count": 1017,
   "counts": {
     "by_company_topic": {
-      "anthropic": 213,
+      "anthropic": 214,
       "apple": 2,
       "cursor": 5,
-      "deepseek": 33,
+      "deepseek": 34,
       "doubao": 9,
-      "google-gemini": 89,
-      "huggingface": 13,
+      "google-gemini": 87,
+      "huggingface": 14,
       "hunyuan": 9,
       "kimi": 10,
       "meta-llama": 2,
       "microsoft": 10,
       "minimax": 4,
-      "nvidia": 18,
-      "openai": 180,
+      "nvidia": 19,
+      "openai": 182,
       "openrouter": 15,
-      "perplexity": 4,
+      "perplexity": 5,
       "qwen": 10,
       "xai": 19,
       "zhipu": 3
     },
     "by_lens_topic": {
-      "agent-ecosystem": 209,
-      "monetization": 38,
+      "agent-ecosystem": 212,
+      "monetization": 40,
       "product-entry": 9,
       "workplace": 22
     },
     "by_importance_label": {
-      "值得关注": 1115,
-      "多源热议": 31,
-      "官方更新": 43,
-      "行业动态": 56
+      "值得关注": 1125,
+      "多源热议": 29,
+      "官方更新": 45,
+      "行业动态": 57
     },
     "by_source_count_bucket": {
-      "1": 1170,
-      "2": 43,
-      "3+": 32
+      "1": 1182,
+      "2": 44,
+      "3+": 30
     }
   },
   "top_stories": [
@@ -82,7 +82,7 @@
       "story_id": "story_2c9b36075391",
       "title": "通过搜索坚持 2027 年决心的 6 种方法 / 6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-      "importance_score": 0.8387,
+      "importance_score": 0.8318,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -95,7 +95,7 @@
       "story_id": "story_2b68f11ce7fc",
       "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
       "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-      "importance_score": 0.8387,
+      "importance_score": 0.8318,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -207,7 +207,7 @@
       "story_id": "story_8a80a305e69e",
       "title": "Hypa 发布： 拓展物理世界智能体",
       "url": "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg",
-      "importance_score": 0.8155,
+      "importance_score": 0.8088,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-29",
@@ -259,19 +259,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_027787811c15",
-      "title": "百度搭子×秒哒联合版，一句话搭建企业AI生产力",
-      "url": "https://mp.weixin.qq.com/s/vNdVir6pcXM3KUy34-033Q",
-      "importance_score": 0.7843,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_54e5085114e8",
       "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
       "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
@@ -282,6 +269,19 @@
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_027787811c15",
+      "title": "百度搭子×秒哒联合版，一句话搭建企业AI生产力",
+      "url": "https://mp.weixin.qq.com/s/vNdVir6pcXM3KUy34-033Q",
+      "importance_score": 0.7778,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": [
+        "workplace"
       ]
     },
     {
@@ -298,6 +298,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_dcb14e946eb4",
+      "title": "Codex Cloud 支持在 iPhone 上构建并预览 iOS 应用 / You can now build and preview iPhone apps from your iPhone 📱",
+      "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+      "importance_score": 0.7743,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_62ace855bc18",
       "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
       "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
@@ -309,20 +322,6 @@
         "anthropic"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_3b0c14d81628",
-      "title": "MCP 是什么：工作原理、成本与失效场景 / What Is MCP? How It Works, What It Costs and Where It Fails",
-      "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp",
-      "importance_score": 0.7585,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [],
-      "lens_topics": [
-        "monetization",
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_eb96ad1e84eb",
@@ -428,6 +427,20 @@
       ]
     },
     {
+      "story_id": "story_3b0c14d81628",
+      "title": "MCP 是什么：工作原理、成本与失效场景 / What Is MCP? How It Works, What It Costs and Where It Fails",
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp",
+      "importance_score": 0.7515,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": [
+        "monetization",
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_f0fbe2963cf5",
       "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
       "url": "https://www.aibase.com/news/43136",
@@ -456,17 +469,19 @@
       ]
     },
     {
-      "story_id": "story_31833a14cf7e",
-      "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
-      "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+      "story_id": "story_e4af30761821",
+      "title": "Codex 预览版支持 iOS 应用开发 / Previews support iPhone and iPad app development.",
+      "url": "https://x.com/OpenAIDevs/status/2137619269257191865",
       "importance_score": 0.7473,
-      "importance_label": "行业动态",
+      "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
       "company_topics": [
-        "huggingface"
+        "openai"
       ],
-      "lens_topics": []
+      "lens_topics": [
+        "monetization"
+      ]
     },
     {
       "story_id": "story_c652b8848018",
@@ -477,6 +492,19 @@
       "source_count": 1,
       "archive_date": "2026-12-28",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3c898318d95f",
+      "title": "Greg Brockman 用手机在 Codex Cloud 上建成首个 iOS 应用 / i’ve been programming for almost 20 years, but never actually built an iOS app. just built my first one today from my phone. building has...",
+      "url": "https://x.com/gdb/status/2137635018843603293",
+      "importance_score": 0.7436,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "openai"
+      ],
       "lens_topics": []
     },
     {
@@ -515,38 +543,16 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_dd9a32e0ee05",
-      "title": "vLLM-Omni 上的 MAGI-2：开源最大 MoE 扩散模型的 Day-0 支持 / MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
-      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
-      "importance_score": 0.74,
-      "importance_label": "官方更新",
+      "story_id": "story_c0ebdab6b5c9",
+      "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2 / 🪄 The MAGI-2 base model is now open source!",
+      "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+      "importance_score": 0.7404,
+      "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_b11673d1eb3d",
-      "title": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
-      "url": "https://www.aibase.com/news/43129",
-      "importance_score": 0.7388,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
       "company_topics": [
-        "xai"
+        "huggingface"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_696c825f707b",
-      "title": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-      "url": "https://www.aibase.com/news/43130",
-      "importance_score": 0.7388,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
       "lens_topics": []
     }
   ]
