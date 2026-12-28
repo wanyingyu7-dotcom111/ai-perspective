@@ -4,50 +4,51 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-28T15:11:33.376717Z",
+  "generated_at": "2026-12-28T16:58:42.138128Z",
   "daily_dates": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
-  "story_count": 960,
-  "unique_story_count": 960,
+  "story_count": 1248,
+  "unique_story_count": 981,
   "counts": {
     "by_company_topic": {
-      "anthropic": 163,
+      "anthropic": 212,
       "apple": 2,
       "cursor": 5,
-      "deepseek": 25,
-      "doubao": 6,
-      "google-gemini": 67,
-      "huggingface": 10,
-      "hunyuan": 8,
-      "kimi": 7,
+      "deepseek": 33,
+      "doubao": 9,
+      "google-gemini": 90,
+      "huggingface": 13,
+      "hunyuan": 9,
+      "kimi": 10,
       "meta-llama": 2,
-      "microsoft": 8,
-      "minimax": 3,
-      "nvidia": 12,
-      "openai": 149,
+      "microsoft": 10,
+      "minimax": 4,
+      "nvidia": 18,
+      "openai": 181,
       "openrouter": 15,
-      "perplexity": 3,
-      "qwen": 7,
-      "xai": 16,
-      "zhipu": 2
+      "perplexity": 4,
+      "qwen": 10,
+      "xai": 20,
+      "zhipu": 3
     },
     "by_lens_topic": {
-      "agent-ecosystem": 169,
-      "monetization": 27,
-      "product-entry": 8,
-      "workplace": 20
+      "agent-ecosystem": 208,
+      "monetization": 37,
+      "product-entry": 9,
+      "workplace": 22
     },
     "by_importance_label": {
-      "值得关注": 886,
-      "多源热议": 22,
-      "官方更新": 24,
-      "行业动态": 28
+      "值得关注": 1118,
+      "多源热议": 30,
+      "官方更新": 43,
+      "行业动态": 57
     },
     "by_source_count_bucket": {
-      "1": 905,
-      "2": 32,
-      "3+": 23
+      "1": 1172,
+      "2": 45,
+      "3+": 31
     }
   },
   "top_stories": [
@@ -75,6 +76,30 @@
       "company_topics": [
         "anthropic"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2c9b36075391",
+      "title": "通过搜索坚持 2027 年决心的 6 种方法 / 6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "importance_score": 0.8415,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2b68f11ce7fc",
+      "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "importance_score": 0.8415,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -133,6 +158,22 @@
       "archive_date": "2026-12-28",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_8a80a305e69e",
+      "title": "Hypa 发布： 拓展物理世界智能体",
+      "url": "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg",
+      "importance_score": 0.8182,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "hunyuan",
+        "anthropic"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_87dbcc75ef4f",
@@ -214,6 +255,32 @@
       "archive_date": "2026-12-28",
       "company_topics": [
         "doubao"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_027787811c15",
+      "title": "百度搭子×秒哒联合版，一句话搭建企业AI生产力",
+      "url": "https://mp.weixin.qq.com/s/vNdVir6pcXM3KUy34-033Q",
+      "importance_score": 0.7869,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_31833a14cf7e",
+      "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
+      "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+      "importance_score": 0.7831,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "huggingface"
       ],
       "lens_topics": []
     },
@@ -434,6 +501,17 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_dd9a32e0ee05",
+      "title": "vLLM-Omni 上的 MAGI-2：开源最大 MoE 扩散模型的 Day-0 支持 / MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+      "importance_score": 0.74,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_b11673d1eb3d",
       "title": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
       "url": "https://www.aibase.com/news/43129",
@@ -458,91 +536,17 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_c2f1e52aef5f",
-      "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
-      "url": "https://www.aibase.com/news/43124",
-      "importance_score": 0.737,
+      "story_id": "story_443a79f68033",
+      "title": "Rabbit R1 取消全部免费 AI 功能，年费高于硬件原价",
+      "url": "https://www.ithome.com/1/048/713.htm",
+      "importance_score": 0.7373,
       "importance_label": "行业动态",
       "source_count": 1,
-      "archive_date": "2026-12-28",
+      "archive_date": "2026-12-29",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_a00d04f47c3b",
-      "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
-      "url": "https://www.aibase.com/news/43123",
-      "importance_score": 0.737,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_98caaf248b10",
-      "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
-      "url": "https://www.aibase.com/news/43128",
-      "importance_score": 0.737,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7be6223c7a73",
-      "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-      "url": "https://www.aibase.com/news/43126",
-      "importance_score": 0.737,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_48e3a20692e9",
-      "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
-      "url": "https://www.aibase.com/news/43127",
-      "importance_score": 0.737,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1a36ae429d31",
-      "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
-      "url": "https://www.aibase.com/news/43125",
-      "importance_score": 0.737,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6da9f9f51ff4",
-      "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
-      "url": "https://www.aibase.com/news/43122",
-      "importance_score": 0.7347,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
+      "lens_topics": [
+        "monetization"
+      ]
     }
   ]
 }
