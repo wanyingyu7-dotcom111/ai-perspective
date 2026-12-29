@@ -1,6 +1,6 @@
 {
   "schema": "wechat_accounts_v1",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "accounts": {
     "doubao": [
       {
@@ -259,7 +259,7 @@
         "title": "☝️大小姐加油不要哭！",
         "account_name": "千问APP",
         "published": "2026-12-28T09:50:00Z",
-        "verified_at": "2026-12-29T14:11:08.270073Z",
+        "verified_at": "2026-12-29T16:56:38.998140Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/Ducpcp99J7IsIjIiPxFCJg",
         "account_id": "MzYzNDE5MDEwMQ=="
@@ -269,7 +269,7 @@
         "title": "年底了，给大家送「亿」点Token",
         "account_name": "千问APP",
         "published": "2026-12-28T04:07:00Z",
-        "verified_at": "2026-12-29T14:11:08.270073Z",
+        "verified_at": "2026-12-29T16:56:38.998140Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/yX0sQfwty2xwllu7mQSTgA",
         "account_id": "MzYzNDE5MDEwMQ=="
@@ -279,7 +279,7 @@
         "title": "此刻我已无心上班，而千问懂我🥰",
         "account_name": "千问APP",
         "published": "2026-12-25T09:30:00Z",
-        "verified_at": "2026-12-29T14:11:08.270073Z",
+        "verified_at": "2026-12-29T16:56:38.998140Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/-qA99qs_3LX97VvIqzbd0A",
         "account_id": "MzYzNDE5MDEwMQ=="
@@ -289,7 +289,7 @@
         "title": "千问：好险，差点就要去上班了🙏",
         "account_name": "千问APP",
         "published": "2026-12-23T08:03:00Z",
-        "verified_at": "2026-12-29T14:11:08.270073Z",
+        "verified_at": "2026-12-29T16:56:38.998140Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/c_KhoMRQL7oIqF5eTIDHzQ",
         "account_id": "MzYzNDE5MDEwMQ=="
@@ -299,7 +299,7 @@
         "title": "在线劝人就医！千问每天要叨叨500万次",
         "account_name": "千问APP",
         "published": "2026-12-23T02:03:00Z",
-        "verified_at": "2026-12-29T14:11:08.270073Z",
+        "verified_at": "2026-12-29T16:56:38.998140Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/9X0XxuRLTqJBbirK0KMU0w",
         "account_id": "MzYzNDE5MDEwMQ=="
@@ -1893,20 +1893,23 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-29T14:11:08.270073Z",
+    "at": "2026-12-29T16:56:38.998140Z",
     "ok": false,
     "searched_accounts": 56,
-    "candidates": 174,
-    "verified": 12,
-    "added": 1,
+    "candidates": 167,
+    "verified": 5,
+    "added": 0,
     "covered_companies": 16,
     "covered_accounts": 21,
     "errors": [
       {
         "error": "blocked_or_missing_article_metadata",
-        "account_name": "钉钉",
+        "account_name": "Kimi",
         "previously_verified": false,
         "archive_error": "http_404"
+      },
+      {
+        "error": "aihot_http_522"
       },
       {
         "error": "aihot_http_522"
@@ -1923,7 +1926,8 @@
       },
       "Kimi": {
         "candidates": 3,
-        "rejected": 3
+        "failed": 1,
+        "rejected": 2
       },
       "Kimi K3": {
         "candidates": 3,
@@ -1934,8 +1938,7 @@
         "rejected": 3
       },
       "MiniMax": {
-        "candidates": 4,
-        "verified": 1,
+        "candidates": 3,
         "rejected": 3
       },
       "MiniMax稀宇科技": {
@@ -2028,8 +2031,7 @@
         "rejected": 3
       },
       "火山引擎": {
-        "candidates": 5,
-        "verified": 2,
+        "candidates": 3,
         "rejected": 3
       },
       "灵光": {
@@ -2053,8 +2055,7 @@
         "rejected": 3
       },
       "百度智能云": {
-        "candidates": 4,
-        "verified": 1,
+        "candidates": 3,
         "rejected": 3
       },
       "腾讯AI": {
@@ -2066,8 +2067,7 @@
         "rejected": 3
       },
       "腾讯混元": {
-        "candidates": 5,
-        "verified": 2,
+        "candidates": 3,
         "rejected": 3
       },
       "腾讯研究院": {
@@ -2109,14 +2109,12 @@
       "通义千问": {},
       "通义千问Qwen": {},
       "通义实验室": {
-        "candidates": 4,
-        "verified": 1,
+        "candidates": 3,
         "rejected": 3
       },
       "钉钉": {
         "candidates": 3,
-        "failed": 1,
-        "rejected": 2
+        "rejected": 3
       },
       "阿宝": {
         "candidates": 3,
@@ -2140,7 +2138,7 @@
       }
     },
     "collector": "public_search",
-    "recent_24h": 4,
+    "recent_24h": 3,
     "rejected": 161,
     "rejection_counts": {
       "account_mismatch": 161

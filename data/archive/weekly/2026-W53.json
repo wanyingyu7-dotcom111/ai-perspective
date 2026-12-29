@@ -4,51 +4,52 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-29T15:10:58.717476Z",
+  "generated_at": "2026-12-29T17:00:14.402149Z",
   "daily_dates": [
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
-  "story_count": 1265,
-  "unique_story_count": 1265,
+  "story_count": 1581,
+  "unique_story_count": 1293,
   "counts": {
     "by_company_topic": {
-      "anthropic": 210,
-      "apple": 3,
+      "anthropic": 263,
+      "apple": 4,
       "cursor": 5,
-      "deepseek": 38,
-      "doubao": 8,
-      "google-gemini": 89,
+      "deepseek": 51,
+      "doubao": 10,
+      "google-gemini": 112,
       "huggingface": 12,
-      "hunyuan": 11,
-      "kimi": 10,
+      "hunyuan": 14,
+      "kimi": 13,
       "meta-llama": 2,
-      "microsoft": 9,
-      "minimax": 6,
-      "nvidia": 15,
-      "openai": 200,
+      "microsoft": 10,
+      "minimax": 10,
+      "nvidia": 19,
+      "openai": 254,
       "openrouter": 15,
-      "perplexity": 5,
-      "qwen": 10,
-      "xai": 19,
+      "perplexity": 7,
+      "qwen": 13,
+      "xai": 22,
       "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 213,
-      "monetization": 37,
-      "product-entry": 13,
-      "workplace": 31
+      "agent-ecosystem": 255,
+      "monetization": 45,
+      "product-entry": 18,
+      "workplace": 43
     },
     "by_importance_label": {
-      "值得关注": 1128,
-      "多源热议": 31,
-      "官方更新": 39,
-      "行业动态": 67
+      "值得关注": 1373,
+      "多源热议": 41,
+      "官方更新": 54,
+      "行业动态": 113
     },
     "by_source_count_bucket": {
-      "1": 1195,
-      "2": 38,
-      "3+": 32
+      "1": 1491,
+      "2": 48,
+      "3+": 42
     }
   },
   "top_stories": [
@@ -77,6 +78,32 @@
         "anthropic"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_50f5383f1562",
+      "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "importance_score": 0.8414,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_43d80ba6688a",
+      "title": "工程领导者应提出 5 个问题以提高投资回报率 / 5 Questions Engineering Leaders Should Ask to Drive ROI",
+      "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+      "importance_score": 0.8414,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_9f8930b105fd",
@@ -263,6 +290,17 @@
       ]
     },
     {
+      "story_id": "story_adef8e929dc9",
+      "title": "TechCrunch 预测：2027 年 AI 使用更便宜、建设更昂贵",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "importance_score": 0.8074,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-30",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_32a1380c8b7f",
       "title": "Hypa：物理世界的扩展代理 / Hypa: Scaling Agents to the Physical World",
       "url": "https://hunyuan.tencent.com/blog/hypa",
@@ -299,6 +337,19 @@
       "source_count": 1,
       "archive_date": "2026-12-29",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_9031ea6de3ff",
+      "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "importance_score": 0.792,
+      "importance_label": "多源热议",
+      "source_count": 3,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "google-gemini"
+      ],
       "lens_topics": []
     },
     {
@@ -411,6 +462,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_a3221ab3ca42",
+      "title": "UP主耗时5天用AI打造103分钟《鬼灭之刃》电影，因版权在YouTube/X被下架",
+      "url": "https://www.ithome.com/1/049/416.htm",
+      "importance_score": 0.766,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_fce7baf21e35",
       "title": "投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值",
       "url": "https://www.ithome.com/1/048/825.htm",
@@ -420,6 +484,19 @@
       "archive_date": "2026-12-29",
       "company_topics": [
         "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_88e2468b224a",
+      "title": "Anthropic 移除 Claude Desktop 中静默扫描设备的 Umber Finch 模块",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "importance_score": 0.7621,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "anthropic"
       ],
       "lens_topics": []
     },
@@ -453,6 +530,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_9428dd880454",
+      "title": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取",
+      "url": "https://www.ithome.com/1/049/424.htm",
+      "importance_score": 0.7582,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_f3d1441a33df",
       "title": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
       "url": "https://www.ithome.com/1/049/389.htm",
@@ -474,101 +564,6 @@
       "source_count": 1,
       "archive_date": "2026-12-29",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_eb96ad1e84eb",
-      "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
-      "url": "https://www.aibase.com/news/43143",
-      "importance_score": 0.7557,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_9ee608a173da",
-      "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
-      "url": "https://www.aibase.com/news/43170",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "deepseek"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_51866fc78c49",
-      "title": "OpenAI 总裁布罗克曼：使用 Skydive 就是活在未来",
-      "url": "https://www.ithome.com/1/048/496.htm",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_273543a73bc3",
-      "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
-      "url": "https://www.aibase.com/news/43171",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "deepseek"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_0dea43f5cc6e",
-      "title": "Sony 被曝已用 PlayStation 个人数据训练 AI 数月，隐私政策更新上周才通知用户 / PlayStation has been training AI on your personal data for months",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_4156e5dd8ece",
-      "title": "Musk 转发网友整理的 LeCun AI 预测反例网站，逐条列出 18 个例证",
-      "url": "https://x.com/elonmusk/status/2137530157770404248",
-      "importance_score": 0.7553,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "deepseek",
-        "openai",
-        "google-gemini",
-        "xai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d2ab4feea9b3",
-      "title": "Gemini 图像风格化新入口",
-      "url": "https://x.com/GeminiApp/status/2137731721760227552",
-      "importance_score": 0.7546,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "google-gemini"
-      ],
       "lens_topics": []
     }
   ]

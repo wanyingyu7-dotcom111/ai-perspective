@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T15:10:58.717476Z",
+  "generated_at": "2026-12-29T17:00:14.402149Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
-  "total_events": 28,
+  "total_events": 34,
   "events": [
     {
       "story_id": "story_2ed574353611",
@@ -186,6 +186,13 @@
       "similarity": 1.0
     },
     {
+      "story_id": "story_71983ece170c",
+      "item_id": "b2d16cf7b2956be3384094ab3987c575d1547958",
+      "merged_into": "story_71983ece170c",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
       "story_id": "story_9031ea6de3ff",
       "item_id": "21c9ada749c0c1bda0dd116baa88bfe94f3a8f70",
       "merged_into": "story_9031ea6de3ff",
@@ -193,9 +200,44 @@
       "similarity": 1.0
     },
     {
+      "story_id": "story_54c61851b06c",
+      "item_id": "3649120992f0352a93f65192f9bdd16a252fd767",
+      "merged_into": "story_54c61851b06c",
+      "reason": "title_similarity",
+      "similarity": 1.0
+    },
+    {
       "story_id": "story_9031ea6de3ff",
       "item_id": "e41c63e8d9d451e883d2d3cc2fa6efcfb25b8a4a",
       "merged_into": "story_9031ea6de3ff",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_91552e05c06e",
+      "item_id": "76785e23a2b843c116ca4e9ff1c1267324be9a38",
+      "merged_into": "story_91552e05c06e",
+      "reason": "title_similarity",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_adef8e929dc9",
+      "item_id": "87fa4e5e6bc29e684180875a6a82207bbd242b28",
+      "merged_into": "story_adef8e929dc9",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_54c61851b06c",
+      "item_id": "627c09f264eb3e5fbbc03fe534d87fb17165fd4e",
+      "merged_into": "story_54c61851b06c",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_88499bb09ff6",
+      "item_id": "752a50b2ef5396f2cac817f0dc9fa2415a578490",
+      "merged_into": "story_88499bb09ff6",
       "reason": "canonical_url",
       "similarity": 1.0
     }

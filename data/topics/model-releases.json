@@ -6,11 +6,27 @@
   "item_count": 5,
   "listed_count": 5,
   "recent_item_count": 5,
-  "latest_title": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
-  "latest_published_at": "2026-12-29T12:10:47.473000Z",
+  "latest_title": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取",
+  "latest_published_at": "2026-12-29T14:29:02Z",
   "items_url": "data/topics/model-releases.json",
-  "generated_at": "2026-12-29T15:10:58.717476Z",
+  "generated_at": "2026-12-29T17:00:14.402149Z",
   "items": [
+    {
+      "id": "story_9428dd880454",
+      "story_id": "story_9428dd880454",
+      "title": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取",
+      "title_zh": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取",
+      "title_en": null,
+      "url": "https://www.ithome.com/1/049/424.htm",
+      "summary": "谷歌发布安全公告称，12 月 24 日至 25 日一名攻击者利用员工凭证漏洞，未经授权访问托管 Gemini 模型的独立云端测试环境，获取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本。 谷歌已阻断访问，并表示没有迹象显示模型被篡改、客户与训练数据被访问或攻击者触及尚未发布的下一代模型，正与执法部门合作调查。",
+      "recommend_reason_zh": null,
+      "source": "IT之家·人工智能",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-29T14:29:02Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_f3d1441a33df",
       "story_id": "story_f3d1441a33df",
@@ -72,22 +88,6 @@
       "source_name": "vLLM Blog",
       "site_id": "official_ai",
       "published_at": "2026-12-29T00:00:00Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_5756738a150b",
-      "story_id": "story_5756738a150b",
-      "title": "MCP 是什么：工作原理、成本与失效场景",
-      "title_zh": "MCP 是什么：工作原理、成本与失效场景",
-      "title_en": null,
-      "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp",
-      "summary": "MCP 是连接 AI 应用与工具、数据的开放标准，2026-07-28 版规范改为无状态，移除了会话与初始化握手。 服务器提供工具、资源、提示词三类能力，工具定义会消耗 token，且协议本身无法保证安全，权限与审查仍需自行负责。 规范与官方 SDK 开源，但模型 token、托管和服务器背后的服务仍可能收费。",
-      "recommend_reason_zh": null,
-      "source": "MarkTechPost",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-28T16:51:35Z",
       "source_count": 1,
       "curated": true
     }
