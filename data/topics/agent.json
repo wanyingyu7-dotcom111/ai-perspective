@@ -6,11 +6,27 @@
   "item_count": 32,
   "listed_count": 32,
   "recent_item_count": 32,
-  "latest_title": "RedClaw，人工智能代理的开源红队",
-  "latest_published_at": "2026-12-28T20:32:51Z",
+  "latest_title": "Amazon 论文：70+ Agent 系统失败多因未用已有证据",
+  "latest_published_at": "2026-12-28T22:25:48Z",
   "items_url": "data/topics/agent.json",
-  "generated_at": "2026-12-28T21:59:41.239885Z",
+  "generated_at": "2026-12-28T23:58:24.470839Z",
   "items": [
+    {
+      "id": "story_09787131c3ab",
+      "story_id": "story_09787131c3ab",
+      "title": "Amazon 论文：70+ Agent 系统失败多因未用已有证据",
+      "title_zh": "Amazon 论文：70+ Agent 系统失败多因未用已有证据",
+      "title_en": null,
+      "url": "https://x.com/rohanpaul_ai/status/2137676416229814594",
+      "summary": "Amazon 一篇论文分析了一个超过 70 个 Agent 的实时基础设施故障诊断系统，发现扩大知识库几乎无法修复这些失败。 在 172 个失败案例中，68% 的 Agent 本可获取证据却未请求或使用，缺失知识仅占 1%。 两种追踪方法对失败类型的判定一致率为 70.9%，因此作者建议先修提示词，再考虑增加知识或工具。",
+      "recommend_reason_zh": null,
+      "source": "Rohan Paul",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-28T22:25:48Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_27df8cf43047",
       "story_id": "story_27df8cf43047",
@@ -20,9 +36,9 @@
       "url": "https://github.com/1clawAI/redclaw",
       "summary": "",
       "recommend_reason_zh": null,
-      "source": "Hacker News (黑客新闻)",
-      "source_name": "Info Flow",
-      "site_id": "iris",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "site_id": "techurls",
       "published_at": "2026-12-28T20:32:51Z",
       "source_count": 1,
       "curated": false
@@ -506,22 +522,6 @@
       "published_at": "2026-12-28T00:00:00Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "story_3e7fd223b7c0",
-      "story_id": "story_3e7fd223b7c0",
-      "title": "[分享创造] tmux-agents tmux 原生 多项目 多 AI 多角色的并行指挥台",
-      "title_zh": "[分享创造] tmux-agents tmux 原生 多项目 多 AI 多角色的并行指挥台",
-      "title_en": null,
-      "url": "https://www.v2ex.com/t/1268030",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "V2EX (创意工作者社区)",
-      "source_name": "Info Flow",
-      "site_id": "iris",
-      "published_at": "2026-12-27T22:44:44Z",
-      "source_count": 1,
-      "curated": false
     }
   ]
 }
