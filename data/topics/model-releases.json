@@ -6,11 +6,27 @@
   "item_count": 5,
   "listed_count": 5,
   "recent_item_count": 5,
-  "latest_title": "vLLM-Omni 上的 MAGI-2：开源最大 MoE 扩散模型的 Day-0 支持",
-  "latest_published_at": "2026-12-29T00:00:00Z",
+  "latest_title": "三呆科技开源 MAGI-2 视频生成模型",
+  "latest_published_at": "2026-12-29T02:33:03.957000Z",
   "items_url": "data/topics/model-releases.json",
-  "generated_at": "2026-12-29T02:14:20.107194Z",
+  "generated_at": "2026-12-29T03:10:09.206549Z",
   "items": [
+    {
+      "id": "story_af320858e863",
+      "story_id": "story_af320858e863",
+      "title": "三呆科技开源 MAGI-2 视频生成模型",
+      "title_zh": "三呆科技开源 MAGI-2 视频生成模型",
+      "title_en": null,
+      "url": "https://www.ithome.com/1/048/891.htm",
+      "summary": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，基础模型支持文生视频、参考生成和首帧图生视频。 开源版本采用全注意力机制，支持 16 步采样，可直接输出 540p 或 720p 有声视频，帧率为 25 帧或 12.5 帧。 推理代码基于纯 PyTorch 和 FlashAttention，便于移植到不同硬件平台，vLLM、SGLang 等社区及多家厂商即将完成适配。",
+      "recommend_reason_zh": null,
+      "source": "IT之家·人工智能",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-29T02:33:03.957000Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_dd9a32e0ee05",
       "story_id": "story_dd9a32e0ee05",
@@ -74,22 +90,6 @@
       "published_at": "2026-12-28T12:47:34.260000Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "story_98caaf248b10",
-      "story_id": "story_98caaf248b10",
-      "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
-      "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
-      "title_en": null,
-      "url": "https://www.aibase.com/news/43128",
-      "summary": "据财联社报道，近期，多家中国科技公司采取措施限制Anthropic获取或使用其技术成果，涉及内容访问控制、开源模型许可等领域。生牌、蚂蚁集团的包容AI、原点星汇等都从不同角度设定了使用规则，限制了人类对相关资源的访问。此次争议源于Anthropic近期对其Claude模型使用政策的调整。",
-      "recommend_reason_zh": null,
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "site_id": "aibase",
-      "published_at": "2026-12-28T02:17:17.455342Z",
-      "source_count": 1,
-      "curated": false
     }
   ]
 }
