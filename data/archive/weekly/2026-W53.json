@@ -4,50 +4,50 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-29T05:56:20.787046Z",
+  "generated_at": "2026-12-29T06:51:17.948888Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29"
   ],
-  "story_count": 1270,
-  "unique_story_count": 1144,
+  "story_count": 1278,
+  "unique_story_count": 1161,
   "counts": {
     "by_company_topic": {
-      "anthropic": 212,
+      "anthropic": 215,
       "apple": 2,
       "cursor": 5,
       "deepseek": 33,
       "doubao": 8,
-      "google-gemini": 88,
-      "huggingface": 13,
+      "google-gemini": 89,
+      "huggingface": 12,
       "hunyuan": 11,
       "kimi": 11,
       "meta-llama": 2,
       "microsoft": 10,
       "minimax": 3,
       "nvidia": 16,
-      "openai": 196,
+      "openai": 199,
       "openrouter": 15,
       "perplexity": 5,
-      "qwen": 8,
-      "xai": 21,
+      "qwen": 9,
+      "xai": 20,
       "zhipu": 3
     },
     "by_lens_topic": {
-      "agent-ecosystem": 222,
+      "agent-ecosystem": 220,
       "monetization": 41,
-      "product-entry": 11,
-      "workplace": 27
+      "product-entry": 12,
+      "workplace": 29
     },
     "by_importance_label": {
-      "值得关注": 1137,
+      "值得关注": 1151,
       "多源热议": 30,
       "官方更新": 39,
-      "行业动态": 64
+      "行业动态": 58
     },
     "by_source_count_bucket": {
-      "1": 1199,
-      "2": 40,
+      "1": 1206,
+      "2": 41,
       "3+": 31
     }
   },
@@ -82,7 +82,7 @@
       "story_id": "story_7f4b594d89e2",
       "title": "生产中的客户体验 (CX) 代理：Lyft、沃达丰和 LATAM 航空公司的经验教训 / Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
       "url": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
-      "importance_score": 0.8371,
+      "importance_score": 0.8348,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -95,13 +95,44 @@
       "story_id": "story_6669eece13a0",
       "title": "阿里云Kafka推出流代理：消息一到AI就开始工作 / Alibaba Cloud Kafka Launches Streaming Agent: AI Gets to Work as Soon as Messages Arrive",
       "url": "https://www.alibabacloud.com/blog/alibaba-cloud-kafka-launches-streaming-agent-ai-gets-to-work-as-soon-as-messages-arrive_603938",
-      "importance_score": 0.8352,
+      "importance_score": 0.833,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_e2c7b8e43c17",
+      "title": "千问办公客户端更新：千问办公 2.9.4",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月29日-2",
+      "importance_score": 0.827,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_7aa50bf6b9ff",
+      "title": "千问办公客户端更新：千问办公 2.10.0",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月29日",
+      "importance_score": 0.827,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": [
+        "product-entry",
+        "workplace"
       ]
     },
     {
@@ -209,7 +240,7 @@
       "story_id": "story_2c9b36075391",
       "title": "通过搜索坚持 2027 年决心的 6 种方法 / 6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-      "importance_score": 0.8112,
+      "importance_score": 0.8092,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -222,7 +253,7 @@
       "story_id": "story_2b68f11ce7fc",
       "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
       "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-      "importance_score": 0.8112,
+      "importance_score": 0.8092,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -248,28 +279,12 @@
       "story_id": "story_d05475cc8a14",
       "title": "Hypa 发布： 拓展物理世界智能体",
       "url": "https://mp.weixin.qq.com/s/s5HZjvWWwB4-uIbErd4d7Q",
-      "importance_score": 0.7919,
+      "importance_score": 0.7897,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
       "company_topics": [
         "hunyuan"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_8a80a305e69e",
-      "title": "Hypa 发布： 拓展物理世界智能体",
-      "url": "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg",
-      "importance_score": 0.7886,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "hunyuan",
-        "anthropic"
       ],
       "lens_topics": [
         "agent-ecosystem"
@@ -300,28 +315,31 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_8a80a305e69e",
+      "title": "Hypa 发布： 拓展物理世界智能体",
+      "url": "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg",
+      "importance_score": 0.7868,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "hunyuan",
+        "anthropic"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_fce7baf21e35",
       "title": "投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值",
       "url": "https://www.ithome.com/1/048/825.htm",
-      "importance_score": 0.785,
+      "importance_score": 0.7828,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
       "company_topics": [
         "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1086e2805003",
-      "title": "Google DeepMind 为 Gemini Carbon 和 Neon 增加密码分析防护",
-      "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards",
-      "importance_score": 0.7801,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "google-gemini"
       ],
       "lens_topics": []
     },
@@ -339,14 +357,16 @@
       ]
     },
     {
-      "story_id": "story_6f45830f60ee",
-      "title": "数字生命卡兹克分享AI辅助短视频制作全套工作流",
-      "url": "https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ",
-      "importance_score": 0.7766,
+      "story_id": "story_1086e2805003",
+      "title": "Google DeepMind 为 Gemini Carbon 和 Neon 增加密码分析防护",
+      "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards",
+      "importance_score": 0.7778,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
-      "company_topics": [],
+      "company_topics": [
+        "google-gemini"
+      ],
       "lens_topics": []
     },
     {
@@ -363,10 +383,21 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_6f45830f60ee",
+      "title": "数字生命卡兹克分享AI辅助短视频制作全套工作流",
+      "url": "https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ",
+      "importance_score": 0.7745,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_d2ab4feea9b3",
       "title": "Gemini 图像风格化新入口",
       "url": "https://x.com/GeminiApp/status/2137731721760227552",
-      "importance_score": 0.7759,
+      "importance_score": 0.7736,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -389,10 +420,32 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_2540e352a585",
+      "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+      "url": "https://www.aibase.com/news/43160",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_0ba178071aa2",
+      "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+      "url": "https://www.aibase.com/news/43161",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_dfb06946f0ac",
       "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
       "url": "https://www.aibase.com/news/43158",
-      "importance_score": 0.7676,
+      "importance_score": 0.7652,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -403,7 +456,7 @@
       "story_id": "story_2de85a4b6e55",
       "title": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
       "url": "https://www.aibase.com/news/43159",
-      "importance_score": 0.7676,
+      "importance_score": 0.7652,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -416,7 +469,7 @@
       "story_id": "story_db7c2dd4a246",
       "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
       "url": "https://www.aibase.com/news/43156",
-      "importance_score": 0.7657,
+      "importance_score": 0.7633,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -427,7 +480,7 @@
       "story_id": "story_07462e3c706e",
       "title": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
       "url": "https://www.aibase.com/news/43157",
-      "importance_score": 0.7657,
+      "importance_score": 0.7633,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -438,7 +491,7 @@
       "story_id": "story_8d585b49b2e5",
       "title": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
       "url": "https://www.aibase.com/news/43154",
-      "importance_score": 0.7605,
+      "importance_score": 0.7583,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -451,7 +504,7 @@
       "story_id": "story_4f8631d1873a",
       "title": "​灵光事务托管量突破1000万，个人AI助理从对话走向持续服务",
       "url": "https://www.aibase.com/news/43155",
-      "importance_score": 0.7605,
+      "importance_score": 0.7583,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -462,7 +515,7 @@
       "story_id": "story_027787811c15",
       "title": "百度搭子×秒哒联合版，一句话搭建企业AI生产力",
       "url": "https://mp.weixin.qq.com/s/vNdVir6pcXM3KUy34-033Q",
-      "importance_score": 0.7584,
+      "importance_score": 0.7566,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -475,7 +528,7 @@
       "story_id": "story_ddf64871073e",
       "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
       "url": "https://www.aibase.com/news/43152",
-      "importance_score": 0.7582,
+      "importance_score": 0.756,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -486,7 +539,7 @@
       "story_id": "story_cc787063ecdc",
       "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
       "url": "https://www.aibase.com/news/43151",
-      "importance_score": 0.7582,
+      "importance_score": 0.756,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-29",
@@ -494,56 +547,6 @@
         "anthropic"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_1863755e6723",
-      "title": "OpenAI为Codex Cloud推出iOS应用实时预览功能，支持对话开发与交互试玩",
-      "url": "https://www.aibase.com/news/43153",
-      "importance_score": 0.7582,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d78064c2518a",
-      "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
-      "url": "https://www.aibase.com/news/43150",
-      "importance_score": 0.7576,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_bf22df11452c",
-      "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
-      "url": "https://www.aibase.com/news/43148",
-      "importance_score": 0.7576,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_96c71470b55a",
-      "title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
-      "url": "https://www.aibase.com/news/43144",
-      "importance_score": 0.7576,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "hunyuan"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     }
   ]
 }

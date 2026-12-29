@@ -3,13 +3,13 @@
   "name": "NVIDIA",
   "description": "英伟达的 AI 芯片与生态：GPU 新品、CUDA、NIM、机器人与算力市场。",
   "group": "company",
-  "item_count": 1156,
-  "listed_count": 1156,
-  "recent_item_count": 762,
+  "item_count": 1157,
+  "listed_count": 1157,
+  "recent_item_count": 763,
   "latest_title": "Megaspeed now faces criminal charges in Singapore",
   "latest_published_at": "2026-12-28T21:24:37Z",
   "items_url": "data/topics/nvidia.json",
-  "generated_at": "2026-12-29T05:56:20.787046Z",
+  "generated_at": "2026-12-29T06:51:17.948888Z",
   "items": [
     {
       "id": "273d4e4ecfaea70fc44eacae09962d6f3cb9185b",
@@ -170,6 +170,22 @@
       "published_at": "2026-12-28T02:47:31Z",
       "source_count": 1,
       "curated": false
+    },
+    {
+      "id": "72a42cefe82752b4c2acc3577abd0ef9f97906d3",
+      "story_id": null,
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "summary": "vLLM-Router 如何通过平衡集群负载和跨回合重用缓存工作来优化多回合代理推理的吞吐量和延迟。 AgentX 在 NVIDIA H20-3e 和 Ascend 910C 上的结果。",
+      "recommend_reason_zh": null,
+      "source": "vLLM Blog",
+      "source_name": "vLLM Blog",
+      "site_id": "official_ai",
+      "published_at": "2026-12-28T00:00:00Z",
+      "source_count": 1,
+      "curated": true
     },
     {
       "id": "dd05e938f6e4cd0bc909aa619f0de5e4d4fd9565",
@@ -1132,7 +1148,7 @@
       "curated": false
     },
     {
-      "id": "6933f2d103cc97543f52781e1bdee99098d97c83",
+      "id": "764a9279b59ee9dd8653c1ac0307021edaed625f",
       "story_id": null,
       "title": "美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战",
       "title_zh": null,
@@ -1140,8 +1156,8 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
       "summary": "美国国会以 331 比 0 全票通过 Export Controls Modernization Act，包含要求对中国等国出口先进 AI 芯片需许可证的 AI OVERWATCH Act、要求 Nvidia 在先进芯片上安装定位追踪的 Chip Security Act，以及要求盟友对齐出口管制否则断供芯片的 Match Act。",
       "recommend_reason_zh": null,
-      "source": "Ars Technica：AI",
-      "source_name": "Ars Technica：AI",
+      "source": "Ars Technica：AI（RSS）",
+      "source_name": "Ars Technica：AI（RSS）",
       "site_id": "aihot",
       "published_at": "2026-12-22T17:20:26Z",
       "source_count": 1,
