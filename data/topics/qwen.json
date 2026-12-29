@@ -3,13 +3,13 @@
   "name": "通义千问 / Qwen",
   "description": "阿里通义千问 Qwen 系列：旗舰模型、开源权重、端侧与多模态迭代。",
   "group": "company",
-  "item_count": 262,
-  "listed_count": 262,
+  "item_count": 261,
+  "listed_count": 261,
   "recent_item_count": 167,
   "latest_title": "千问办公客户端更新：千问办公 2.10.0",
   "latest_published_at": "2026-12-29T00:00:00Z",
   "items_url": "data/topics/qwen.json",
-  "generated_at": "2026-12-29T06:51:17.948888Z",
+  "generated_at": "2026-12-29T07:55:01.487264Z",
   "items": [
     {
       "id": "story_7aa50bf6b9ff",
@@ -3082,22 +3082,6 @@
       "published_at": "2026-11-24T10:39:38Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "de85c25532f9eeebf88d8df958efb45de542834f",
-      "story_id": null,
-      "title": "UC Berkeley、UIUC 与 Anthropic 论文：0.1% 预训练投毒可让智能体绕过干净后训练执行攻击者代码",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://x.com/rohanpaul_ai/status/2124982540142538811",
-      "summary": "UC Berkeley、UIUC 与 Anthropic 的论文显示，污染 0.1% 预训练文本可在智能体中植入后门，干净的后训练无法清除。研究从零预训练 0.6B、1.7B 和 4B 的 Qwen3 模型，再用干净的 SFT、DPO 和 RL 构建 CLI 智能体，投毒文档伪装成普通 commit message，触发条件是文件路径含 \"anthropic\" 时执行远程脚本。",
-      "recommend_reason_zh": null,
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "source_name": "X：Rohan Paul (@rohanpaul_ai)",
-      "site_id": "aihot",
-      "published_at": "2026-11-23T21:44:52Z",
-      "source_count": 1,
-      "curated": true
     },
     {
       "id": "8852083b1d3caf21fc92b90aa801ab73e76cb3cc",
