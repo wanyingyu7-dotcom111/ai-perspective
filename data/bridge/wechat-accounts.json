@@ -8,7 +8,7 @@
         "title": "IBM、徐工集团与火山引擎共建供应链Agent评测体系",
         "account_name": "火山引擎",
         "published": "2026-12-28T11:13:00Z",
-        "verified_at": "2026-12-29T01:54:36.997969Z",
+        "verified_at": "2026-12-29T02:11:08.497581Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/5FB1pS9kiNp6_nKULMRBmQ",
         "account_id": "MzI0NzU1NzI5NQ=="
@@ -459,7 +459,7 @@
         "title": "阿里快乐虾米2.0发布， AI音乐从抽卡走向精编",
         "account_name": "通义实验室",
         "published": "2026-12-25T10:12:00Z",
-        "verified_at": "2026-12-29T01:54:36.997969Z",
+        "verified_at": "2026-12-29T02:11:08.497581Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg",
         "account_id": "MzkxMTYyMTAzNA=="
@@ -679,7 +679,7 @@
         "title": "Hypa 发布： 拓展物理世界智能体",
         "account_name": "腾讯混元",
         "published": "2026-12-28T14:19:00Z",
-        "verified_at": "2026-12-29T01:54:36.997969Z",
+        "verified_at": "2026-12-29T02:11:08.497581Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg",
         "account_id": "MzkwODU2OTQyNQ=="
@@ -967,7 +967,7 @@
         "title": "百度搭子×秒哒联合版，一句话搭建企业AI生产力",
         "account_name": "百度智能云",
         "published": "2026-12-28T11:45:00Z",
-        "verified_at": "2026-12-29T01:54:36.997969Z",
+        "verified_at": "2026-12-29T02:11:08.497581Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/vNdVir6pcXM3KUy34-033Q",
         "account_id": "MzA5NTQ5MzE5OQ=="
@@ -1449,7 +1449,7 @@
         "title": "MiniMax Research：网络安全需要一个新范式",
         "account_name": "MiniMax 稀宇科技",
         "published": "2026-12-28T12:59:00Z",
-        "verified_at": "2026-12-29T01:54:36.997969Z",
+        "verified_at": "2026-12-29T02:11:08.497581Z",
         "account_verified": true,
         "evidence_url": "https://mp.weixin.qq.com/s/kLtYr95PlWC17O-LJPylTQ",
         "account_id": "MzE5MTA3NzcxMQ=="
@@ -1882,15 +1882,26 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-29T01:54:36.997969Z",
+    "at": "2026-12-29T02:11:08.497581Z",
     "ok": false,
     "searched_accounts": 56,
-    "candidates": 169,
-    "verified": 7,
-    "added": 2,
+    "candidates": 167,
+    "verified": 5,
+    "added": 0,
     "covered_companies": 16,
     "covered_accounts": 21,
     "errors": [
+      {
+        "error": "blocked_or_missing_article_metadata",
+        "account_name": "腾讯科技",
+        "previously_verified": false
+      },
+      {
+        "error": "blocked_or_missing_article_metadata",
+        "account_name": "月之暗面 Kimi",
+        "previously_verified": false,
+        "archive_error": "http_404"
+      },
       {
         "error": "aihot_http_522"
       },
@@ -2006,7 +2017,8 @@
       },
       "月之暗面 Kimi": {
         "candidates": 3,
-        "rejected": 3
+        "failed": 1,
+        "rejected": 2
       },
       "深度求索": {
         "candidates": 3,
@@ -2038,8 +2050,8 @@
         "rejected": 3
       },
       "百度智能云": {
-        "candidates": 6,
-        "verified": 3,
+        "candidates": 4,
+        "verified": 1,
         "rejected": 3
       },
       "腾讯AI": {
@@ -2061,7 +2073,8 @@
       },
       "腾讯科技": {
         "candidates": 3,
-        "rejected": 3
+        "failed": 1,
+        "rejected": 2
       },
       "蚂蚁技术AntTech": {
         "candidates": 3,
@@ -2125,9 +2138,9 @@
     },
     "collector": "public_search",
     "recent_24h": 10,
-    "rejected": 162,
+    "rejected": 160,
     "rejection_counts": {
-      "account_mismatch": 162
+      "account_mismatch": 160
     },
     "collection_state": "partial",
     "pilot_recent_7d": {
