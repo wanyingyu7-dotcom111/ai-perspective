@@ -6,11 +6,27 @@
   "item_count": 52,
   "listed_count": 52,
   "recent_item_count": 52,
-  "latest_title": "[分享创造] 做了 11 个零死链的 Awesome 开源目录（1,460+ 条目），附 RSS 和零安装远程 MCP",
-  "latest_published_at": "2026-12-29T04:54:09Z",
+  "latest_title": "GEO 开源 Prompt Research：让 Agent 一条命令就能用",
+  "latest_published_at": "2026-12-29T05:56:20.787046Z",
   "items_url": "data/topics/agent-ecosystem.json",
-  "generated_at": "2026-12-29T05:11:35.670984Z",
+  "generated_at": "2026-12-29T05:56:20.787046Z",
   "items": [
+    {
+      "id": "story_7ffd59a0f770",
+      "story_id": "story_7ffd59a0f770",
+      "title": "GEO 开源 Prompt Research：让 Agent 一条命令就能用",
+      "title_zh": "GEO 开源 Prompt Research：让 Agent 一条命令就能用",
+      "title_en": null,
+      "url": "https://waytoagi.feishu.cn/wiki/AxPvw5q2niykkHkB6xZcFWLJnbb?from=from_copylink",
+      "summary": "子木开源了搜索需求分析工具 Prompt Research，输入网址，就能梳理用户可能怎么问、AI 联网时可能搜什么，再按主题和搜索意图分组。做网站和内容运营的朋友，可以用一条命令把它装进 Codex，让 AI 结合研究报告、现有页面和产品文档，找出哪些内容需要补充、哪些需求值得单独建页，还能进一步挖掘外链建设和品牌推广的机会。",
+      "recommend_reason_zh": null,
+      "source": "社区更新 · 2026-12-28",
+      "source_name": "WaytoAGI",
+      "site_id": "waytoagi",
+      "published_at": "2026-12-29T05:56:20.787046Z",
+      "source_count": 1,
+      "curated": false
+    },
     {
       "id": "story_0ab763c4bfe6",
       "story_id": "story_0ab763c4bfe6",
@@ -106,6 +122,22 @@
       "published_at": "2026-12-29T03:01:07.147000Z",
       "source_count": 1,
       "curated": false
+    },
+    {
+      "id": "story_d05475cc8a14",
+      "story_id": "story_d05475cc8a14",
+      "title": "Hypa 发布： 拓展物理世界智能体",
+      "title_zh": "Hypa 发布： 拓展物理世界智能体",
+      "title_en": null,
+      "url": "https://mp.weixin.qq.com/s/s5HZjvWWwB4-uIbErd4d7Q",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "公众号：腾讯混元",
+      "source_name": "官方公众号",
+      "site_id": "wechat_bridge",
+      "published_at": "2026-12-29T02:46:00Z",
+      "source_count": 1,
+      "curated": true
     },
     {
       "id": "story_9375d6c2a61a",
@@ -236,15 +268,15 @@
       "curated": false
     },
     {
-      "id": "story_af956bd451ae",
-      "story_id": "story_af956bd451ae",
+      "id": "story_4cbecf707e34",
+      "story_id": "story_4cbecf707e34",
       "title": "哈佛等机构论文：AI 智能体不应照搬人类代理法",
       "title_zh": "哈佛等机构论文：AI 智能体不应照搬人类代理法",
-      "title_en": "New Harvard+Univ of Washington and other top labs paper argues AI agents should not copy human agency law blindly, since providers contro...",
+      "title_en": null,
       "url": "https://x.com/rohanpaul_ai/status/2137721512740503846",
       "summary": "哈佛大学、华盛顿大学等机构研究者发表论文，认为 AI 智能体不应盲目套用人类代理法，因为服务商通过训练、系统提示词和工具权限控制着智能体的大部分行为。 作者梳理了 62 份法律、政策与技术资料，其中 44 份把用户或部署者视为委托人，19 份未指明任何责任方，并提出 7 项供法律与计算机学者合作的研究任务。 文章建议开发者记录用户批准的操作与智能体实际行为，并公开所设规则。",
       "recommend_reason_zh": null,
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "source": "Rohan Paul",
       "source_name": "AI HOT",
       "site_id": "aihot",
       "published_at": "2026-12-29T01:25:00Z",
@@ -810,38 +842,6 @@
       "published_at": "2026-12-28T06:16:54.968000Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "story_8da099877802",
-      "story_id": "story_8da099877802",
-      "title": "从智能体轨迹记录到智能体行为轨迹",
-      "title_zh": "从智能体轨迹记录到智能体行为轨迹",
-      "title_en": null,
-      "url": "https://waytoagi.feishu.cn/wiki/UpoMwgw0aiNwmrk2zagcU3ltnQd?from=from_copylink",
-      "summary": "AI 客服明明没查到订单，最后怎么又批了 79 美元的退款？把运行日志整理成一条「行为轨迹」，就能看清它是怎么解决问题的。正在搭建智能体的朋友，可以试试文中的四步复盘法。按时间梳理操作，去掉耗时、编号等细节，标注每次决策、失败和重试，再附上最终结果。除了看任务有没有完成，更值得关注的是，AI 遇到问题后如何调整策略、自行纠错。",
-      "recommend_reason_zh": null,
-      "source": "社区更新 · 2026-12-27",
-      "source_name": "WaytoAGI",
-      "site_id": "waytoagi",
-      "published_at": "2026-12-28T05:14:14.194179Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
-      "id": "story_9095c8809c12",
-      "story_id": "story_9095c8809c12",
-      "title": "12.21—12.27｜本周顶级 AI 论文",
-      "title_zh": "12.21—12.27｜本周顶级 AI 论文",
-      "title_en": null,
-      "url": "https://waytoagi.feishu.cn/wiki/T8cGwfe3ZihVaakxv6qcx8NunJe?from=from_copylink",
-      "summary": "AI 反复读取文件，消耗了 1.32 亿个 Token，却没有完成任何任务，问题究竟出在哪？ 本周 10 篇 AI 论文里，有几项关于智能体的研究特别有意思：英伟达把 3400 个公开 Skill 转化为 8000 个训练环境，让 AI 从真实工作经验中学习；研究人员通过对照实验，找出了拖累 AI 表现的技能，还揭示了上下文压缩如何让 AI 陷入死循环。 正在搭建智能体的朋友，可以重点看看这些研究提供的解决思路。",
-      "recommend_reason_zh": null,
-      "source": "社区更新 · 2026-12-27",
-      "source_name": "WaytoAGI",
-      "site_id": "waytoagi",
-      "published_at": "2026-12-28T05:14:14.194179Z",
-      "source_count": 1,
-      "curated": false
     }
   ]
 }
