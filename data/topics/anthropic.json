@@ -3,13 +3,13 @@
   "name": "Anthropic / Claude",
   "description": "Anthropic 与 Claude 系列：模型发布、Claude Code、安全研究与公司进展。",
   "group": "company",
-  "item_count": 1857,
-  "listed_count": 1857,
-  "recent_item_count": 1574,
+  "item_count": 1859,
+  "listed_count": 1859,
+  "recent_item_count": 1565,
   "latest_title": "Claude 5.6 现在禁止家谱研究了？",
   "latest_published_at": "2026-12-30T20:46:49.496000Z",
   "items_url": "data/topics/anthropic.json",
-  "generated_at": "2026-12-30T20:54:50.400294Z",
+  "generated_at": "2026-12-30T22:04:09.920259Z",
   "items": [
     {
       "id": "story_e4efb6399809",
@@ -44,6 +44,22 @@
       "curated": true
     },
     {
+      "id": "story_8789ae2d38cb",
+      "story_id": "story_8789ae2d38cb",
+      "title": "人工智能记住了互联网。那不是情报。 – Yann LeCun [视频]",
+      "title_zh": "人工智能记住了互联网。那不是情报。 – Yann LeCun [视频]",
+      "title_en": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "site_id": "zeli",
+      "published_at": "2026-12-30T20:20:51Z",
+      "source_count": 2,
+      "curated": true
+    },
+    {
       "id": "story_9bb3e8e99edf",
       "story_id": "story_9bb3e8e99edf",
       "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
@@ -56,7 +72,7 @@
       "source_name": "Buzzing",
       "site_id": "buzzing",
       "published_at": "2026-12-30T19:42:45.164000Z",
-      "source_count": 3,
+      "source_count": 4,
       "curated": true
     },
     {
@@ -74,6 +90,22 @@
       "published_at": "2026-12-30T19:30:25Z",
       "source_count": 2,
       "curated": true
+    },
+    {
+      "id": "story_0b1752f18392",
+      "story_id": "story_0b1752f18392",
+      "title": "更新后，“No Claude”许可证在 10 天内获得了 25,000 个 GitHub 星",
+      "title_zh": "更新后，“No Claude”许可证在 10 天内获得了 25,000 个 GitHub 星",
+      "title_en": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
+      "url": "https://thenewstack.io/no-claude-license-mitnc",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "site_id": "zeli",
+      "published_at": "2026-12-30T19:10:42Z",
+      "source_count": 1,
+      "curated": false
     },
     {
       "id": "story_0ac38b02ac6c",
@@ -178,7 +210,7 @@
       "title_zh": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作",
       "title_en": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
       "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
-      "summary": "据《纽约时报》报道，一年多来，SpaceX 秘密使用 Anthropic 的模型来训练 Grok。当 Anthropic 切断访问权限后，SpaceX 工程师转向个人账户和第三方提供商。在 Anthropic 投诉后，SpaceX 最终关闭了涉及数百人的培训项目。",
+      "summary": "据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。",
       "recommend_reason_zh": null,
       "source": "The Decoder：AI News（RSS）",
       "source_name": "AI HOT",
@@ -222,8 +254,8 @@
     {
       "id": "story_cdae31e9d552",
       "story_id": "story_cdae31e9d552",
-      "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
-      "title_zh": null,
+      "title": "SpaceX 和特斯拉在秘密举升模型后失去了人类访问权：纽约时报",
+      "title_zh": "SpaceX 和特斯拉在秘密举升模型后失去了人类访问权：纽约时报",
       "title_en": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
       "summary": "",
@@ -300,8 +332,8 @@
       "curated": false
     },
     {
-      "id": "story_8789ae2d38cb",
-      "story_id": "story_8789ae2d38cb",
+      "id": "dc15ca7448a9e2c7f6d9c721ac66daec24662597",
+      "story_id": null,
       "title": "人类黑客攻击了数百万Claude用户[视频]",
       "title_zh": "人类黑客攻击了数百万Claude用户[视频]",
       "title_en": "Anthropic hacks Millions of Claude users [video]",
@@ -309,7 +341,7 @@
       "summary": "",
       "recommend_reason_zh": null,
       "source": "Hacker News",
-      "source_name": "TechURLs",
+      "source_name": "Hacker News",
       "site_id": "techurls",
       "published_at": "2026-12-30T14:52:32Z",
       "source_count": 1,
@@ -748,8 +780,8 @@
       "curated": true
     },
     {
-      "id": "story_b4513e31d7f4",
-      "story_id": "story_b4513e31d7f4",
+      "id": "story_6c0373512357",
+      "story_id": "story_6c0373512357",
       "title": "人性问拉比谁认为杀死婴儿来帮助塑造Claude的道德是正当的",
       "title_zh": "人性问拉比谁认为杀死婴儿来帮助塑造Claude的道德是正当的",
       "title_en": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
@@ -760,8 +792,8 @@
       "source_name": "Hacker News",
       "site_id": "hackernews",
       "published_at": "2026-12-30T02:35:52Z",
-      "source_count": 2,
-      "curated": true
+      "source_count": 1,
+      "curated": false
     },
     {
       "id": "story_566ec3326849",
@@ -908,8 +940,8 @@
       "curated": false
     },
     {
-      "id": "story_a6e621d85517",
-      "story_id": "story_a6e621d85517",
+      "id": "0009cbddb61c0d4127d38414f13f17fb5946f875",
+      "story_id": null,
       "title": "据报道，NVIDIA 开放权重模型 Nemotron 4 击败了 Claude Fable 5.2",
       "title_zh": "据报道，NVIDIA 开放权重模型 Nemotron 4 击败了 Claude Fable 5.2",
       "title_en": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2",
@@ -917,15 +949,15 @@
       "summary": "",
       "recommend_reason_zh": null,
       "source": "HN Algolia · AI 24h",
-      "source_name": "Hacker News",
+      "source_name": "HN Algolia · AI 24h",
       "site_id": "hackernews",
       "published_at": "2026-12-29T21:48:17Z",
       "source_count": 1,
       "curated": false
     },
     {
-      "id": "story_d633ed0be14b",
-      "story_id": "story_d633ed0be14b",
+      "id": "04b5c8c97ff47fc594871b6739592ce896c1f082",
+      "story_id": null,
       "title": "Claude Code 的压缩如何变化以及它对您的上下文意味着什么",
       "title_zh": "Claude Code 的压缩如何变化以及它对您的上下文意味着什么",
       "title_en": "How Claude Code's compaction changed and what it means for your context",
@@ -933,15 +965,15 @@
       "summary": "",
       "recommend_reason_zh": null,
       "source": "HN Algolia · AI 24h",
-      "source_name": "Hacker News",
+      "source_name": "HN Algolia · AI 24h",
       "site_id": "hackernews",
       "published_at": "2026-12-29T21:22:36Z",
       "source_count": 1,
       "curated": false
     },
     {
-      "id": "story_2f6bcee0a871",
-      "story_id": "story_2f6bcee0a871",
+      "id": "33e537f7dd09a8200496959f014b03bae81a57c7",
+      "story_id": null,
       "title": "Google 禁止使用 Claude Code 和 Codex 的 Gmail API 脚本",
       "title_zh": "Google 禁止使用 Claude Code 和 Codex 的 Gmail API 脚本",
       "title_en": "Google Is Banning Gmail API Scripts with Claude Code and Codex",
@@ -949,23 +981,23 @@
       "summary": "",
       "recommend_reason_zh": null,
       "source": "HN Algolia · AI 24h",
-      "source_name": "Hacker News",
+      "source_name": "HN Algolia · AI 24h",
       "site_id": "hackernews",
       "published_at": "2026-12-29T20:59:12Z",
       "source_count": 1,
       "curated": false
     },
     {
-      "id": "story_e48890c55edf",
-      "story_id": "story_e48890c55edf",
+      "id": "bb3b9852c3231f36046b6d9b0b9bdd48114fef5a",
+      "story_id": null,
       "title": "深入理解 Claude Projects ：告别多 session 对话时代",
-      "title_zh": "深入理解 Claude Projects ：告别多 session 对话时代",
+      "title_zh": null,
       "title_en": null,
       "url": "https://waytoagi.feishu.cn/wiki/Q9b7w5A1DiV1D3kfiyHc7xaTnxg",
-      "summary": "同时开着五六个对话框，哪个任务做完了，哪个还在等你点同意，难道得挨个翻？ 新版 Claude Projects 让你在一个窗口交代工作，由 AI 负责分派任务、跟踪进度、汇总结果。 特别值得一看的是它怎么决定何时打扰你。",
+      "summary": "同时开着五六个对话框，哪个任务做完了，哪个还在等你点同意，难道得挨个翻？新版 Claude Projects 让你在一个窗口交代工作，由 AI 负责分派任务、跟踪进度、汇总结果。特别值得一看的是它怎么决定何时打扰你。只有需要你拍板、任务完成，或尝试补救后仍然失败时，它才会发来提醒。正在做 AI 助手和协作工具的朋友，可以参考这套通知规则。",
       "recommend_reason_zh": null,
       "source": "社区更新 · 2026-12-29",
-      "source_name": "WaytoAGI",
+      "source_name": "社区更新 · 2026-12-29",
       "site_id": "waytoagi",
       "published_at": "2026-12-29T20:56:34.656835Z",
       "source_count": 1,
