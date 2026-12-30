@@ -4,51 +4,51 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-30T05:06:04.699383Z",
+  "generated_at": "2026-12-30T06:21:21.907004Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30"
   ],
   "story_count": 1579,
-  "unique_story_count": 1451,
+  "unique_story_count": 1467,
   "counts": {
     "by_company_topic": {
-      "anthropic": 273,
+      "anthropic": 276,
       "apple": 4,
       "cursor": 5,
-      "deepseek": 49,
+      "deepseek": 48,
       "doubao": 12,
-      "google-gemini": 114,
+      "google-gemini": 116,
       "huggingface": 13,
       "hunyuan": 12,
       "kimi": 12,
       "meta-llama": 6,
-      "microsoft": 10,
+      "microsoft": 11,
       "minimax": 10,
       "nvidia": 20,
-      "openai": 239,
+      "openai": 241,
       "openrouter": 16,
       "perplexity": 5,
-      "qwen": 12,
+      "qwen": 14,
       "xai": 19,
       "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 240,
+      "agent-ecosystem": 243,
       "monetization": 43,
       "product-entry": 15,
-      "workplace": 36
+      "workplace": 37
     },
     "by_importance_label": {
-      "值得关注": 1379,
+      "值得关注": 1385,
       "多源热议": 40,
-      "官方更新": 46,
-      "行业动态": 114
+      "官方更新": 47,
+      "行业动态": 107
     },
     "by_source_count_bucket": {
-      "1": 1486,
-      "2": 52,
+      "1": 1487,
+      "2": 51,
       "3+": 41
     }
   },
@@ -83,7 +83,7 @@
       "story_id": "story_50f5383f1562",
       "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "importance_score": 0.838,
+      "importance_score": 0.8353,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-30",
@@ -91,6 +91,19 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_4bd85847a735",
+      "title": "使用阿里云AI解决方案构建智能人脸考勤系统：Qoder和Qwen3-VL-Plus / Building an Intelligent Face Attendance System with Alibaba Cloud AI Solutions: Qoder and Qwen3-VL-Plus",
+      "url": "https://www.alibabacloud.com/blog/building-an-intelligent-face-attendance-system-with-alibaba-cloud-ai-solutions-qoder-and-qwen3-vl-plus_603948",
+      "importance_score": 0.8342,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_9f8930b105fd",
@@ -249,7 +262,7 @@
       "story_id": "story_43d80ba6688a",
       "title": "工程领导者应提出 5 个问题以提高投资回报率 / 5 Questions Engineering Leaders Should Ask to Drive ROI",
       "url": "https://www.langchain.com/blog/engineering-leaders-roi",
-      "importance_score": 0.813,
+      "importance_score": 0.8103,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -257,32 +270,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_bb28ca6ef473",
-      "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "importance_score": 0.8108,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6160ee37d4d1",
-      "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "importance_score": 0.8108,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_e2c7b8e43c17",
@@ -314,6 +301,32 @@
         "product-entry",
         "workplace"
       ]
+    },
+    {
+      "story_id": "story_bb28ca6ef473",
+      "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "importance_score": 0.8082,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6160ee37d4d1",
+      "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "importance_score": 0.8082,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_32a1380c8b7f",
@@ -392,10 +405,23 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_d2e62ff9ec46",
+      "title": "Meta AI 负责人私人活动录音曝光：称人类“愚蠢”并预测后 AI 社会",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "importance_score": 0.7869,
+      "importance_label": "多源热议",
+      "source_count": 3,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "meta-llama"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_9add8ce65080",
       "title": "谷歌 AI 芯片产量明年或将追平英伟达，Meta 已同意大笔 TPU 算力订单",
       "url": "https://www.ithome.com/1/049/442.htm",
-      "importance_score": 0.7866,
+      "importance_score": 0.7836,
       "importance_label": "行业动态",
       "source_count": 2,
       "archive_date": "2026-12-30",
@@ -408,7 +434,7 @@
       "story_id": "story_467b17205757",
       "title": "阿里发布 Qwen-Audio-4 系列语音模型，TTS 登顶 Artificial Analysis 双榜",
       "url": "https://www.ithome.com/1/049/656.htm",
-      "importance_score": 0.7846,
+      "importance_score": 0.7814,
       "importance_label": "行业动态",
       "source_count": 2,
       "archive_date": "2026-12-30",
@@ -490,10 +516,36 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_bd42a0e299d7",
+      "title": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
+      "url": "https://www.aibase.com/news/43187",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_fce7baf21e35",
+      "title": "投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值",
+      "url": "https://www.ithome.com/1/048/825.htm",
+      "importance_score": 0.7645,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_933cb6b0ea96",
       "title": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
       "url": "https://www.aibase.com/news/43186",
-      "importance_score": 0.7653,
+      "importance_score": 0.7622,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -506,62 +558,10 @@
       "story_id": "story_8b5f2c61ed3b",
       "title": "甲骨文拟向博通借款至多157亿美元采购OpenAI定制推理芯片",
       "url": "https://www.aibase.com/news/43183",
-      "importance_score": 0.7653,
+      "importance_score": 0.7622,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-30",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1d5fc49b76b6",
-      "title": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
-      "url": "https://www.aibase.com/news/43184",
-      "importance_score": 0.7653,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_13a0b25453c4",
-      "title": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
-      "url": "https://www.aibase.com/news/43185",
-      "importance_score": 0.7653,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "doubao"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d2e62ff9ec46",
-      "title": "Meta AI 负责人私人活动录音曝光：称人类“愚蠢”并预测后 AI 社会",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "importance_score": 0.7648,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "meta-llama"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_fce7baf21e35",
-      "title": "投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值",
-      "url": "https://www.ithome.com/1/048/825.htm",
-      "importance_score": 0.7645,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
       "company_topics": [
         "openai"
       ],
