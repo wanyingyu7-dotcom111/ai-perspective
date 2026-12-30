@@ -4,14 +4,14 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-30T14:51:35.160591Z",
+  "generated_at": "2026-12-30T15:12:55.413889Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30"
   ],
-  "story_count": 1588,
-  "unique_story_count": 1582,
+  "story_count": 1580,
+  "unique_story_count": 1580,
   "counts": {
     "by_company_topic": {
       "anthropic": 273,
@@ -19,13 +19,13 @@
       "cursor": 7,
       "deepseek": 42,
       "doubao": 14,
-      "google-gemini": 117,
+      "google-gemini": 113,
       "huggingface": 16,
       "hunyuan": 11,
       "kimi": 11,
       "meta-llama": 7,
       "microsoft": 12,
-      "minimax": 8,
+      "minimax": 7,
       "nvidia": 23,
       "openai": 238,
       "openrouter": 16,
@@ -41,14 +41,14 @@
       "workplace": 34
     },
     "by_importance_label": {
-      "值得关注": 1396,
+      "值得关注": 1390,
       "多源热议": 38,
-      "官方更新": 48,
+      "官方更新": 46,
       "行业动态": 106
     },
     "by_source_count_bucket": {
-      "1": 1500,
-      "2": 49,
+      "1": 1490,
+      "2": 51,
       "3+": 39
     }
   },
@@ -83,7 +83,7 @@
       "story_id": "story_68a31889d742",
       "title": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
       "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-      "importance_score": 0.8342,
+      "importance_score": 0.8335,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-30",
@@ -166,7 +166,7 @@
       "story_id": "story_50f5383f1562",
       "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "importance_score": 0.8184,
+      "importance_score": 0.8177,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-30",
@@ -246,10 +246,23 @@
       ]
     },
     {
+      "story_id": "story_6669eece13a0",
+      "title": "阿里云Kafka推出流代理：消息一到AI就开始工作 / Alibaba Cloud Kafka Launches Streaming Agent: AI Gets to Work as Soon as Messages Arrive",
+      "url": "https://www.alibabacloud.com/blog/alibaba-cloud-kafka-launches-streaming-agent-ai-gets-to-work-as-soon-as-messages-arrive_603938",
+      "importance_score": 0.8146,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_4f848a3aac64",
       "title": "一个平台，更智能的图书馆运营：将 AI 代理和工作流程自动化与 QwenWork 集成 / One Platform, Smarter Library Operations: Integrating AI Agents and Workflow Automation with QwenWork",
       "url": "https://www.alibabacloud.com/blog/one-platform-smarter-library-operations-integrating-ai-agents-and-workflow-automation-with-qwenwork_603949",
-      "importance_score": 0.8152,
+      "importance_score": 0.8145,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -262,7 +275,7 @@
       "story_id": "story_4bd85847a735",
       "title": "使用阿里云AI解决方案构建智能人脸考勤系统：Qoder和Qwen3-VL-Plus / Building an Intelligent Face Attendance System with Alibaba Cloud AI Solutions: Qoder and Qwen3-VL-Plus",
       "url": "https://www.alibabacloud.com/blog/building-an-intelligent-face-attendance-system-with-alibaba-cloud-ai-solutions-qoder-and-qwen3-vl-plus_603948",
-      "importance_score": 0.8152,
+      "importance_score": 0.8145,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -270,19 +283,6 @@
         "qwen"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_6669eece13a0",
-      "title": "阿里云Kafka推出流代理：消息一到AI就开始工作 / Alibaba Cloud Kafka Launches Streaming Agent: AI Gets to Work as Soon as Messages Arrive",
-      "url": "https://www.alibabacloud.com/blog/alibaba-cloud-kafka-launches-streaming-agent-ai-gets-to-work-as-soon-as-messages-arrive_603938",
-      "importance_score": 0.8146,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_e2c7b8e43c17",
@@ -313,19 +313,6 @@
       "lens_topics": [
         "product-entry",
         "workplace"
-      ]
-    },
-    {
-      "story_id": "story_43d80ba6688a",
-      "title": "工程领导者应提出 5 个问题以提高投资回报率 / 5 Questions Engineering Leaders Should Ask to Drive ROI",
-      "url": "https://www.langchain.com/blog/engineering-leaders-roi",
-      "importance_score": 0.7934,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
       ]
     },
     {
@@ -368,30 +355,17 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_bb28ca6ef473",
-      "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "importance_score": 0.7915,
+      "story_id": "story_43d80ba6688a",
+      "title": "工程领导者应提出 5 个问题以提高投资回报率 / 5 Questions Engineering Leaders Should Ask to Drive ROI",
+      "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+      "importance_score": 0.7927,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-30",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6160ee37d4d1",
-      "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "importance_score": 0.7915,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_ff1b10efb280",
@@ -460,7 +434,7 @@
       "story_id": "story_22dcb7ca2404",
       "title": "FBI 调查 Google Gemini 模型代码被盗事件 / Google’s Gemini AI code breach is being investigated by the FBI",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "importance_score": 0.7756,
+      "importance_score": 0.7747,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -503,34 +477,6 @@
       ]
     },
     {
-      "story_id": "story_d41144780e3a",
-      "title": "Qwen-Image-3.5 以 1481 分进入 Image Edit Arena，助力 Alibaba 升至总榜第 2 实验室",
-      "url": "https://x.com/Alibaba_Qwen/status/2138191457811054765",
-      "importance_score": 0.7699,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_37225807eb07",
-      "title": "阿里千问发布 Qwen-Image-3.5：生图编辑一体化，百轮操作稳如初",
-      "url": "https://www.ithome.com/1/049/815.htm",
-      "importance_score": 0.7698,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_62ace855bc18",
       "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
       "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
@@ -544,10 +490,38 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_d41144780e3a",
+      "title": "Qwen-Image-3.5 以 1481 分进入 Image Edit Arena，助力 Alibaba 升至总榜第 2 实验室",
+      "url": "https://x.com/Alibaba_Qwen/status/2138191457811054765",
+      "importance_score": 0.7691,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_37225807eb07",
+      "title": "阿里千问发布 Qwen-Image-3.5：生图编辑一体化，百轮操作稳如初",
+      "url": "https://www.ithome.com/1/049/815.htm",
+      "importance_score": 0.769,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_d2e62ff9ec46",
       "title": "Meta AI 负责人私人活动录音曝光：称人类“愚蠢”并预测后 AI 社会",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "importance_score": 0.7682,
+      "importance_score": 0.7675,
       "importance_label": "多源热议",
       "source_count": 3,
       "archive_date": "2026-12-30",
@@ -557,15 +531,41 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_fce7baf21e35",
+      "title": "投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值",
+      "url": "https://www.ithome.com/1/048/825.htm",
+      "importance_score": 0.7645,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_9add8ce65080",
       "title": "谷歌 AI 芯片产量明年或将追平英伟达，Meta 已同意大笔 TPU 算力订单",
       "url": "https://www.ithome.com/1/049/442.htm",
-      "importance_score": 0.7649,
+      "importance_score": 0.7641,
       "importance_label": "行业动态",
       "source_count": 2,
       "archive_date": "2026-12-30",
       "company_topics": [
         "nvidia"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_467b17205757",
+      "title": "阿里发布 Qwen-Audio-4 系列语音模型，TTS 登顶 Artificial Analysis 双榜",
+      "url": "https://www.ithome.com/1/049/656.htm",
+      "importance_score": 0.7604,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "qwen"
       ],
       "lens_topics": []
     }
