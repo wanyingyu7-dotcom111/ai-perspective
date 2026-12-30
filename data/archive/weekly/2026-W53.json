@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-30T18:02:29.275968Z",
+  "generated_at": "2026-12-30T20:54:50.400294Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
@@ -12,10 +12,10 @@
     "2026-12-31"
   ],
   "story_count": 1882,
-  "unique_story_count": 1614,
+  "unique_story_count": 1643,
   "counts": {
     "by_company_topic": {
-      "anthropic": 331,
+      "anthropic": 333,
       "apple": 3,
       "cursor": 10,
       "deepseek": 47,
@@ -24,32 +24,32 @@
       "huggingface": 20,
       "hunyuan": 11,
       "kimi": 13,
-      "meta-llama": 13,
-      "microsoft": 15,
+      "meta-llama": 14,
+      "microsoft": 14,
       "minimax": 9,
-      "nvidia": 30,
-      "openai": 273,
+      "nvidia": 29,
+      "openai": 272,
       "openrouter": 17,
       "perplexity": 5,
       "qwen": 42,
-      "xai": 25,
+      "xai": 29,
       "zhipu": 3
     },
     "by_lens_topic": {
-      "agent-ecosystem": 285,
+      "agent-ecosystem": 284,
       "monetization": 54,
       "product-entry": 13,
       "workplace": 39
     },
     "by_importance_label": {
-      "值得关注": 1640,
-      "多源热议": 45,
-      "官方更新": 52,
-      "行业动态": 145
+      "值得关注": 1644,
+      "多源热议": 44,
+      "官方更新": 51,
+      "行业动态": 143
     },
     "by_source_count_bucket": {
-      "1": 1774,
-      "2": 62,
+      "1": 1773,
+      "2": 63,
       "3+": 46
     }
   },
@@ -64,6 +64,19 @@
       "archive_date": "2026-12-28",
       "company_topics": [
         "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_68a31889d742",
+      "title": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "importance_score": 0.8471,
+      "importance_label": "官方更新",
+      "source_count": 3,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "qwen"
       ],
       "lens_topics": []
     },
@@ -84,7 +97,7 @@
       "story_id": "story_f534e18353bb",
       "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "importance_score": 0.8388,
+      "importance_score": 0.8317,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-31",
@@ -92,19 +105,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_68a31889d742",
-      "title": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
-      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-      "importance_score": 0.8335,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_9f8930b105fd",
@@ -419,6 +419,20 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_add12d9266d2",
+      "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作 / Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
+      "importance_score": 0.7802,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic",
+        "xai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_54e5085114e8",
       "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
       "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
@@ -430,20 +444,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_c237396fc9b2",
-      "title": "SpaceX 被曝利用 Anthropic 模型训练 Grok 遭封禁，相关员工被永久切断访问权限",
-      "url": "https://www.ithome.com/1/050/061.htm",
-      "importance_score": 0.7773,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "anthropic",
-        "xai"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_6db0dfd99e1d",
@@ -505,6 +505,20 @@
       ]
     },
     {
+      "story_id": "story_c237396fc9b2",
+      "title": "SpaceX 被曝利用 Anthropic 模型训练 Grok 遭封禁，相关员工被永久切断访问权限",
+      "url": "https://www.ithome.com/1/050/061.htm",
+      "importance_score": 0.7702,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic",
+        "xai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_62ace855bc18",
       "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
       "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
@@ -555,19 +569,6 @@
       "archive_date": "2026-12-30",
       "company_topics": [
         "meta-llama"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_fce7baf21e35",
-      "title": "投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值",
-      "url": "https://www.ithome.com/1/048/825.htm",
-      "importance_score": 0.7645,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "openai"
       ],
       "lens_topics": []
     }

@@ -9,7 +9,7 @@
   "latest_title": "2026 年 AI 安全事故频发：从 OpenAI 模型入侵 Hugging Face 到第三方审计的局限",
   "latest_published_at": "2026-12-30T12:00:00Z",
   "items_url": "data/topics/model-releases.json",
-  "generated_at": "2026-12-30T18:02:29.275968Z",
+  "generated_at": "2026-12-30T20:54:50.400294Z",
   "items": [
     {
       "id": "story_5266d327add5",
@@ -60,6 +60,22 @@
       "curated": true
     },
     {
+      "id": "story_68a31889d742",
+      "story_id": "story_68a31889d742",
+      "title": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
+      "title_zh": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
+      "title_en": null,
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "summary": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。 相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。",
+      "recommend_reason_zh": null,
+      "source": "Qwen Blog",
+      "source_name": "Official AI Updates",
+      "site_id": "official_ai",
+      "published_at": "2026-12-30T09:21:53Z",
+      "source_count": 3,
+      "curated": true
+    },
+    {
       "id": "story_4807095190e1",
       "story_id": "story_4807095190e1",
       "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
@@ -73,22 +89,6 @@
       "site_id": "aihot",
       "published_at": "2026-12-30T08:43:41Z",
       "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_68a31889d742",
-      "story_id": "story_68a31889d742",
-      "title": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
-      "title_zh": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
-      "title_en": null,
-      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-      "summary": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。 相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。",
-      "recommend_reason_zh": null,
-      "source": "Qwen Blog",
-      "source_name": "Official AI Updates",
-      "site_id": "official_ai",
-      "published_at": "2026-12-30T08:00:00Z",
-      "source_count": 2,
       "curated": true
     },
     {
