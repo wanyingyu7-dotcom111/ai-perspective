@@ -4,52 +4,53 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-30T15:12:55.413889Z",
+  "generated_at": "2026-12-30T16:54:25.604473Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
-  "story_count": 1580,
-  "unique_story_count": 1580,
+  "story_count": 1884,
+  "unique_story_count": 1604,
   "counts": {
     "by_company_topic": {
-      "anthropic": 273,
+      "anthropic": 331,
       "apple": 3,
-      "cursor": 7,
-      "deepseek": 42,
-      "doubao": 14,
-      "google-gemini": 113,
-      "huggingface": 16,
+      "cursor": 10,
+      "deepseek": 46,
+      "doubao": 21,
+      "google-gemini": 137,
+      "huggingface": 20,
       "hunyuan": 11,
-      "kimi": 11,
-      "meta-llama": 7,
-      "microsoft": 12,
-      "minimax": 7,
-      "nvidia": 23,
-      "openai": 238,
-      "openrouter": 16,
+      "kimi": 12,
+      "meta-llama": 13,
+      "microsoft": 15,
+      "minimax": 8,
+      "nvidia": 30,
+      "openai": 274,
+      "openrouter": 17,
       "perplexity": 5,
-      "qwen": 26,
-      "xai": 20,
+      "qwen": 42,
+      "xai": 23,
       "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 249,
-      "monetization": 45,
+      "agent-ecosystem": 287,
+      "monetization": 54,
       "product-entry": 13,
-      "workplace": 34
+      "workplace": 39
     },
     "by_importance_label": {
-      "值得关注": 1390,
-      "多源热议": 38,
-      "官方更新": 46,
-      "行业动态": 106
+      "值得关注": 1643,
+      "多源热议": 44,
+      "官方更新": 52,
+      "行业动态": 145
     },
     "by_source_count_bucket": {
-      "1": 1490,
-      "2": 51,
-      "3+": 39
+      "1": 1777,
+      "2": 62,
+      "3+": 45
     }
   },
   "top_stories": [
@@ -65,6 +66,19 @@
         "google-gemini"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_f534e18353bb",
+      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "importance_score": 0.8417,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_a341374d4c72",
@@ -405,6 +419,20 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_c237396fc9b2",
+      "title": "SpaceX 被曝利用 Anthropic 模型训练 Grok 遭封禁，相关员工被永久切断访问权限",
+      "url": "https://www.ithome.com/1/050/061.htm",
+      "importance_score": 0.7802,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic",
+        "xai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_54e5085114e8",
       "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
       "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
@@ -540,32 +568,6 @@
       "archive_date": "2026-12-29",
       "company_topics": [
         "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_9add8ce65080",
-      "title": "谷歌 AI 芯片产量明年或将追平英伟达，Meta 已同意大笔 TPU 算力订单",
-      "url": "https://www.ithome.com/1/049/442.htm",
-      "importance_score": 0.7641,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "nvidia"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_467b17205757",
-      "title": "阿里发布 Qwen-Audio-4 系列语音模型，TTS 登顶 Artificial Analysis 双榜",
-      "url": "https://www.ithome.com/1/049/656.htm",
-      "importance_score": 0.7604,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "qwen"
       ],
       "lens_topics": []
     }
