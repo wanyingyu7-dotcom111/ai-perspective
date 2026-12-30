@@ -3,9 +3,9 @@
   "projection": "compact_v1",
   "archive_date": "2026-12-30",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-30T12:59:45.629196Z",
+  "generated_at": "2026-12-30T14:51:35.160591Z",
   "window_hours": 24,
-  "story_count": 319,
+  "story_count": 323,
   "live_snapshot": "data/stories-merged.json",
   "stories": [
     {
@@ -19,7 +19,7 @@
         "Qwen 官方博客"
       ],
       "source_count": 2,
-      "importance_score": 0.8382,
+      "importance_score": 0.8342,
       "importance_label": "官方更新",
       "category": "official",
       "reasons": [
@@ -46,7 +46,7 @@
         "hackernews"
       ],
       "source_count": 2,
-      "importance_score": 0.8219,
+      "importance_score": 0.8184,
       "importance_label": "官方更新",
       "category": "official",
       "reasons": [
@@ -72,7 +72,7 @@
         "Alibaba Cloud Blog"
       ],
       "source_count": 1,
-      "importance_score": 0.8192,
+      "importance_score": 0.8152,
       "importance_label": "官方更新",
       "category": "official",
       "reasons": [
@@ -97,7 +97,7 @@
         "Alibaba Cloud Blog"
       ],
       "source_count": 1,
-      "importance_score": 0.8192,
+      "importance_score": 0.8152,
       "importance_label": "官方更新",
       "category": "official",
       "reasons": [
@@ -122,7 +122,7 @@
         "LangChain Blog"
       ],
       "source_count": 1,
-      "importance_score": 0.7969,
+      "importance_score": 0.7934,
       "importance_label": "官方更新",
       "category": "official",
       "reasons": [
@@ -147,7 +147,7 @@
         "Google AI Blog"
       ],
       "source_count": 1,
-      "importance_score": 0.795,
+      "importance_score": 0.7915,
       "importance_label": "官方更新",
       "category": "official",
       "reasons": [
@@ -172,7 +172,7 @@
         "Google AI Blog"
       ],
       "source_count": 1,
-      "importance_score": 0.795,
+      "importance_score": 0.7915,
       "importance_label": "官方更新",
       "category": "official",
       "reasons": [
@@ -188,6 +188,30 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_22dcb7ca2404",
+      "title": "FBI 调查 Google Gemini 模型代码被盗事件 / Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "primary_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge：AI（RSS）",
+      "source_names": [
+        "The Verge：AI（RSS）"
+      ],
+      "source_count": 1,
+      "importance_score": 0.7756,
+      "importance_label": "行业动态",
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-30T14:28:47Z",
+      "latest_at": "2026-12-30T14:28:47Z",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_d41144780e3a",
       "title": "Qwen-Image-3.5 以 1481 分进入 Image Edit Arena，助力 Alibaba 升至总榜第 2 实验室",
       "url": "https://x.com/Alibaba_Qwen/status/2138191457811054765",
@@ -197,7 +221,7 @@
         "通义千问 / Qwen"
       ],
       "source_count": 1,
-      "importance_score": 0.7744,
+      "importance_score": 0.7699,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -222,7 +246,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 2,
-      "importance_score": 0.7743,
+      "importance_score": 0.7698,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -251,7 +275,7 @@
         "The Verge：AI（RSS）"
       ],
       "source_count": 3,
-      "importance_score": 0.7721,
+      "importance_score": 0.7682,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -277,7 +301,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 2,
-      "importance_score": 0.7688,
+      "importance_score": 0.7649,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -303,7 +327,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 2,
-      "importance_score": 0.7654,
+      "importance_score": 0.7612,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -319,6 +343,33 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_701dee2236cc",
+      "title": "Nvidia 曾扶持一批 AI 云公司，如今可能让它们陷入困境",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge：AI（RSS）",
+      "source_names": [
+        "The Verge",
+        "The Verge：AI（RSS）"
+      ],
+      "source_count": 2,
+      "importance_score": 0.7608,
+      "importance_label": "行业动态",
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-30T13:00:00Z",
+      "latest_at": "2026-12-30T13:00:00Z",
+      "company_topics": [
+        "anthropic",
+        "nvidia"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_8a1a0156c2d5",
       "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
       "url": "https://www.aibase.com/news/43195",
@@ -328,7 +379,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.761,
+      "importance_score": 0.7564,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -350,7 +401,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7586,
+      "importance_score": 0.754,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -375,7 +426,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7575,
+      "importance_score": 0.753,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -399,7 +450,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7546,
+      "importance_score": 0.7501,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -423,7 +474,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7546,
+      "importance_score": 0.7501,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -445,7 +496,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7546,
+      "importance_score": 0.7501,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -467,7 +518,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7546,
+      "importance_score": 0.7501,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -489,7 +540,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7546,
+      "importance_score": 0.7501,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -513,12 +564,11 @@
         "MarkTechPost（RSS）"
       ],
       "source_count": 1,
-      "importance_score": 0.7528,
+      "importance_score": 0.7482,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T10:43:15Z",
       "latest_at": "2026-12-30T10:43:15Z",
@@ -539,43 +589,16 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7511,
+      "importance_score": 0.7468,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T06:21:21.907004Z",
       "latest_at": "2026-12-30T06:21:21.907004Z",
       "company_topics": [
         "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_9031ea6de3ff",
-      "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "source": "Google Blog：AI（RSS）",
-      "source_names": [
-        "Google Blog：AI（RSS）",
-        "blog.google",
-        "hackernews"
-      ],
-      "source_count": 3,
-      "importance_score": 0.7487,
-      "importance_label": "多源热议",
-      "category": "multi_source",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T14:00:00Z",
-      "latest_at": "2026-12-29T14:55:56.744000Z",
-      "company_topics": [
-        "google-gemini"
       ],
       "lens_topics": []
     },
@@ -589,7 +612,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7462,
+      "importance_score": 0.742,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -612,7 +635,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7462,
+      "importance_score": 0.742,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -635,7 +658,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7462,
+      "importance_score": 0.742,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -658,7 +681,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7462,
+      "importance_score": 0.742,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -681,7 +704,7 @@
         "OpenAI Developers"
       ],
       "source_count": 1,
-      "importance_score": 0.7447,
+      "importance_score": 0.741,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -704,7 +727,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7437,
+      "importance_score": 0.7395,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -725,7 +748,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7437,
+      "importance_score": 0.7395,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -749,7 +772,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7437,
+      "importance_score": 0.7395,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -772,7 +795,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7437,
+      "importance_score": 0.7395,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -784,29 +807,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_4807095190e1",
-      "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
-      "url": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw",
-      "primary_url": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw",
-      "source": "公众号：面壁智能（MiniCPM）",
-      "source_names": [
-        "公众号：面壁智能（MiniCPM）"
-      ],
-      "source_count": 1,
-      "importance_score": 0.7418,
-      "importance_label": "行业动态",
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-30T08:43:41Z",
-      "latest_at": "2026-12-30T08:43:41Z",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_23363698a8f5",
       "title": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
       "url": "https://www.aibase.com/news/43178",
@@ -816,7 +816,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7417,
+      "importance_score": 0.7376,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -837,7 +837,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7417,
+      "importance_score": 0.7376,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -858,7 +858,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7417,
+      "importance_score": 0.7376,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -872,6 +872,29 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_4807095190e1",
+      "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+      "url": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw",
+      "primary_url": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw",
+      "source": "公众号：面壁智能（MiniCPM）",
+      "source_names": [
+        "公众号：面壁智能（MiniCPM）"
+      ],
+      "source_count": 1,
+      "importance_score": 0.7373,
+      "importance_label": "行业动态",
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-30T08:43:41Z",
+      "latest_at": "2026-12-30T08:43:41Z",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_133b90ed4842",
       "title": "Anthropic 工程师就 Claude 桌面版防欺诈测试致歉",
       "url": "https://www.ithome.com/1/049/444.htm",
@@ -881,7 +904,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.7411,
+      "importance_score": 0.7372,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -904,7 +927,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7392,
+      "importance_score": 0.7352,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -927,7 +950,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7392,
+      "importance_score": 0.7352,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -950,7 +973,7 @@
         "AIbase"
       ],
       "source_count": 1,
-      "importance_score": 0.7392,
+      "importance_score": 0.7352,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -971,7 +994,7 @@
         "TechCrunch：AI"
       ],
       "source_count": 1,
-      "importance_score": 0.738,
+      "importance_score": 0.7345,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -993,7 +1016,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 2,
-      "importance_score": 0.736,
+      "importance_score": 0.7319,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -1018,7 +1041,7 @@
         "X：通义千问 / Qwen (@Alibaba_Qwen)"
       ],
       "source_count": 1,
-      "importance_score": 0.7354,
+      "importance_score": 0.7309,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -1032,6 +1055,29 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_3cc735308c49",
+      "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型 / inclusionAI/LLaDA3.0-Air-Preview",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "primary_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+      "source_names": [
+        "蚂蚁 inclusionAI：HuggingFace 新模型"
+      ],
+      "source_count": 1,
+      "importance_score": 0.7303,
+      "importance_label": "行业动态",
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-30T08:16:34Z",
+      "latest_at": "2026-12-30T08:16:34Z",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_5266d327add5",
       "title": "2026 年 AI 安全事故频发：从 OpenAI 模型入侵 Hugging Face 到第三方审计的局限 / The year AI hacked it all",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
@@ -1041,7 +1087,7 @@
         "The Verge：AI（RSS）"
       ],
       "source_count": 1,
-      "importance_score": 0.732,
+      "importance_score": 0.7273,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -1066,7 +1112,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.7255,
+      "importance_score": 0.7214,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -1080,29 +1126,6 @@
       ]
     },
     {
-      "story_id": "story_a3221ab3ca42",
-      "title": "UP主耗时5天用AI打造103分钟《鬼灭之刃》电影，因版权在YouTube/X被下架",
-      "url": "https://www.ithome.com/1/049/416.htm",
-      "primary_url": "https://www.ithome.com/1/049/416.htm",
-      "source": "IT之家·人工智能",
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "source_count": 1,
-      "importance_score": 0.7227,
-      "importance_label": "行业动态",
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T14:00:21Z",
-      "latest_at": "2026-12-29T14:00:21Z",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_cf5a05e19f61",
       "title": "Redwood Research 分析：AI 训练知识产权安全与前沿模型追赶速度",
       "url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the",
@@ -1112,38 +1135,15 @@
         "Redwood Research：Blog（RSS）"
       ],
       "source_count": 1,
-      "importance_score": 0.7202,
-      "importance_label": "行业动态",
-      "category": "industry",
+      "importance_score": 0.7161,
+      "importance_label": "值得关注",
+      "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T01:59:35Z",
       "latest_at": "2026-12-30T01:59:35Z",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_9428dd880454",
-      "title": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取",
-      "url": "https://www.ithome.com/1/049/424.htm",
-      "primary_url": "https://www.ithome.com/1/049/424.htm",
-      "source": "IT之家·人工智能",
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "source_count": 1,
-      "importance_score": 0.7146,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T14:29:02Z",
-      "latest_at": "2026-12-29T14:29:02Z",
-      "company_topics": [
-        "google-gemini"
-      ],
       "lens_topics": []
     },
     {
@@ -1156,7 +1156,7 @@
         "Redwood Research：Blog（RSS）"
       ],
       "source_count": 1,
-      "importance_score": 0.7142,
+      "importance_score": 0.7101,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1177,7 +1177,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.7129,
+      "importance_score": 0.7089,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1198,7 +1198,7 @@
         "X：OpenAI Developers (@OpenAIDevs)"
       ],
       "source_count": 1,
-      "importance_score": 0.7121,
+      "importance_score": 0.7084,
       "importance_label": "官方更新",
       "category": "official",
       "reasons": [
@@ -1221,7 +1221,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.7118,
+      "importance_score": 0.7077,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1239,12 +1239,12 @@
       "title": "Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响",
       "url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the",
       "primary_url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the",
-      "source": "Redwood Research：Blog",
+      "source": "Redwood Research：Blog（RSS）",
       "source_names": [
-        "Redwood Research：Blog"
+        "Redwood Research：Blog（RSS）"
       ],
       "source_count": 1,
-      "importance_score": 0.7112,
+      "importance_score": 0.7071,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1265,7 +1265,7 @@
         "TechCrunch：AI"
       ],
       "source_count": 1,
-      "importance_score": 0.7099,
+      "importance_score": 0.7059,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1286,7 +1286,7 @@
         "TechCrunch：AI（RSS）"
       ],
       "source_count": 1,
-      "importance_score": 0.7099,
+      "importance_score": 0.7059,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1294,48 +1294,6 @@
       ],
       "earliest_at": "2026-12-30T00:02:26Z",
       "latest_at": "2026-12-30T00:02:26Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_edb8cece48f0",
-      "title": "Sony 被曝已用 PlayStation 个人数据训练 AI 数月，隐私政策更新上周才通知用户",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "primary_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge：AI",
-      "source_names": [
-        "The Verge：AI"
-      ],
-      "source_count": 1,
-      "importance_score": 0.7077,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T13:57:14Z",
-      "latest_at": "2026-12-29T13:57:14Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_0dea43f5cc6e",
-      "title": "Sony 被曝已用 PlayStation 个人数据训练 AI 数月，隐私政策更新上周才通知用户 / PlayStation has been training AI on your personal data for months",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "primary_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge：AI（RSS）",
-      "source_names": [
-        "The Verge：AI（RSS）"
-      ],
-      "source_count": 1,
-      "importance_score": 0.7077,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T13:57:14Z",
-      "latest_at": "2026-12-29T13:57:14Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -1349,7 +1307,7 @@
         "vLLM Blog"
       ],
       "source_count": 1,
-      "importance_score": 0.7072,
+      "importance_score": 0.7032,
       "importance_label": "官方更新",
       "category": "official",
       "reasons": [
@@ -1373,7 +1331,7 @@
         "面壁智能 OpenBMB"
       ],
       "source_count": 1,
-      "importance_score": 0.7068,
+      "importance_score": 0.7027,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1398,7 +1356,7 @@
         "X：面壁智能 OpenBMB (@OpenBMB)"
       ],
       "source_count": 1,
-      "importance_score": 0.7068,
+      "importance_score": 0.7027,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1423,7 +1381,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.7057,
+      "importance_score": 0.7015,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1431,27 +1389,6 @@
       ],
       "earliest_at": "2026-12-30T03:34:12Z",
       "latest_at": "2026-12-30T03:34:12Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_0ca4edc32a3d",
-      "title": "Meta 首席 AI 官汪滔被曝私下称“人类太蠢了”，本人回应称部分言论遭断章取义",
-      "url": "https://www.ithome.com/1/049/445.htm",
-      "primary_url": "https://www.ithome.com/1/049/445.htm",
-      "source": "IT之家·人工智能",
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "source_count": 1,
-      "importance_score": 0.6994,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T23:19:29.577000Z",
-      "latest_at": "2026-12-29T23:19:29.577000Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -1465,7 +1402,7 @@
         "X：Krea AI (@krea_ai)"
       ],
       "source_count": 1,
-      "importance_score": 0.6993,
+      "importance_score": 0.6957,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1479,26 +1416,24 @@
       ]
     },
     {
-      "story_id": "story_d81825fcc595",
-      "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "source": "Google Blog：AI",
+      "story_id": "story_0ca4edc32a3d",
+      "title": "Meta 首席 AI 官汪滔被曝私下称“人类太蠢了”，本人回应称部分言论遭断章取义",
+      "url": "https://www.ithome.com/1/049/445.htm",
+      "primary_url": "https://www.ithome.com/1/049/445.htm",
+      "source": "IT之家·人工智能",
       "source_names": [
-        "Google Blog：AI"
+        "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.6987,
+      "importance_score": 0.6954,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-29T14:00:00Z",
-      "latest_at": "2026-12-29T14:00:00Z",
-      "company_topics": [
-        "google-gemini"
-      ],
+      "earliest_at": "2026-12-29T23:19:29.577000Z",
+      "latest_at": "2026-12-29T23:19:29.577000Z",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -1511,7 +1446,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.6954,
+      "importance_score": 0.6911,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1534,7 +1469,7 @@
         "X：面壁智能 OpenBMB (@OpenBMB)"
       ],
       "source_count": 1,
-      "importance_score": 0.6904,
+      "importance_score": 0.6858,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1548,6 +1483,30 @@
       ]
     },
     {
+      "story_id": "story_9c8416e9fb2e",
+      "title": "inclusionAI 发布 Uni-Merge-Qwen3.5-9B-Embodied-9in1 具身多模态模型 / inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+      "primary_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+      "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+      "source_names": [
+        "蚂蚁 inclusionAI：HuggingFace 新模型"
+      ],
+      "source_count": 1,
+      "importance_score": 0.6847,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-30T06:45:55Z",
+      "latest_at": "2026-12-30T06:45:55Z",
+      "company_topics": [
+        "qwen",
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_f3cf97245004",
       "title": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
       "url": "https://www.ithome.com/1/049/598.htm",
@@ -1557,7 +1516,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.6883,
+      "importance_score": 0.6841,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1580,7 +1539,7 @@
         "TechCrunch：AI（RSS）"
       ],
       "source_count": 1,
-      "importance_score": 0.687,
+      "importance_score": 0.6835,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1601,7 +1560,7 @@
         "面壁智能 OpenBMB"
       ],
       "source_count": 1,
-      "importance_score": 0.6861,
+      "importance_score": 0.6826,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1622,7 +1581,7 @@
         "X：面壁智能 OpenBMB (@OpenBMB)"
       ],
       "source_count": 1,
-      "importance_score": 0.6861,
+      "importance_score": 0.6826,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1643,7 +1602,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.6852,
+      "importance_score": 0.6805,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1657,56 +1616,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_1bd6da27fde4",
-      "title": "Claude 办公套件是职场走向“AI 垃圾化”的合理一步",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge：AI",
-      "source_names": [
-        "The Verge：AI"
-      ],
-      "source_count": 1,
-      "importance_score": 0.6789,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T13:00:00Z",
-      "latest_at": "2026-12-29T13:00:00Z",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_a52e88674be8",
-      "title": "Claude 办公套件是职场走向“AI 垃圾化”的合理一步 / Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge：AI（RSS）",
-      "source_names": [
-        "The Verge：AI（RSS）"
-      ],
-      "source_count": 1,
-      "importance_score": 0.6789,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T13:00:00Z",
-      "latest_at": "2026-12-29T13:00:00Z",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_963495f176c3",
       "title": "Krea AI 视频调色技巧 / 8. do the color last",
       "url": "https://x.com/krea_ai/status/2137960126330135014",
@@ -1716,7 +1625,7 @@
         "X：Krea AI (@krea_ai)"
       ],
       "source_count": 1,
-      "importance_score": 0.6749,
+      "importance_score": 0.6713,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1725,31 +1634,6 @@
       "earliest_at": "2026-12-29T17:13:10Z",
       "latest_at": "2026-12-29T17:13:10Z",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_71983ece170c",
-      "title": "谷歌 Gemini 测试端侧离线对话功能，可下载 Gemma 4 模型",
-      "url": "https://www.ithome.com/1/049/410.htm",
-      "primary_url": "https://www.ithome.com/1/049/410.htm",
-      "source": "IT之家·人工智能",
-      "source_names": [
-        "IT之家",
-        "IT之家·人工智能"
-      ],
-      "source_count": 2,
-      "importance_score": 0.6662,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T13:41:36Z",
-      "latest_at": "2026-12-29T13:41:36Z",
-      "company_topics": [
-        "google-gemini"
-      ],
       "lens_topics": []
     },
     {
@@ -1762,7 +1646,7 @@
         "通义千问 / Qwen"
       ],
       "source_count": 1,
-      "importance_score": 0.6607,
+      "importance_score": 0.6561,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1785,7 +1669,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.6568,
+      "importance_score": 0.6526,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1810,7 +1694,7 @@
         "Follow Builders · X · Swyx"
       ],
       "source_count": 1,
-      "importance_score": 0.6488,
+      "importance_score": 0.6449,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1831,7 +1715,7 @@
         "The Decoder AI News"
       ],
       "source_count": 1,
-      "importance_score": 0.6445,
+      "importance_score": 0.6398,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1854,7 +1738,7 @@
         "X：通义千问 / Qwen (@Alibaba_Qwen)"
       ],
       "source_count": 1,
-      "importance_score": 0.6307,
+      "importance_score": 0.6261,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1877,7 +1761,7 @@
         "The Decoder AI News"
       ],
       "source_count": 1,
-      "importance_score": 0.629,
+      "importance_score": 0.6244,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1891,6 +1775,29 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_2e25fe769706",
+      "title": "字节跳动推出 SeedWorld，一种用于创建交互式 4D 世界的“可编程世界模型” / Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds",
+      "primary_url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds",
+      "source": "The Decoder AI News",
+      "source_names": [
+        "The Decoder AI News"
+      ],
+      "source_count": 1,
+      "importance_score": 0.6235,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T14:46:24Z",
+      "latest_at": "2026-12-30T14:46:24Z",
+      "company_topics": [
+        "doubao"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_170688e75c1d",
       "title": "用真实照片让 Claude 建模",
       "url": "https://x.com/krea_ai/status/2137945531334947226",
@@ -1900,7 +1807,7 @@
         "Krea AI"
       ],
       "source_count": 1,
-      "importance_score": 0.625,
+      "importance_score": 0.6215,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1923,7 +1830,7 @@
         "X：Krea AI (@krea_ai)"
       ],
       "source_count": 1,
-      "importance_score": 0.625,
+      "importance_score": 0.6215,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1937,6 +1844,29 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_f7e7ea620e3b",
+      "title": "阿里巴巴称Qwen-Image-3.5可以通过数百次编辑保留图像细节 / Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+      "primary_url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+      "source": "The Decoder AI News",
+      "source_names": [
+        "The Decoder AI News"
+      ],
+      "source_count": 1,
+      "importance_score": 0.6201,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T13:26:54Z",
+      "latest_at": "2026-12-30T13:26:54Z",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_e7d0448b8211",
       "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
       "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment",
@@ -1946,7 +1876,7 @@
         "The Decoder AI News"
       ],
       "source_count": 1,
-      "importance_score": 0.6154,
+      "importance_score": 0.6108,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1969,7 +1899,7 @@
         "Follow Builders · X · Amjad Masad"
       ],
       "source_count": 1,
-      "importance_score": 0.6074,
+      "importance_score": 0.6034,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1990,7 +1920,7 @@
         "InfoQ CN"
       ],
       "source_count": 1,
-      "importance_score": 0.6071,
+      "importance_score": 0.6029,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2014,7 +1944,7 @@
         "Follow Builders · X · Garry Tan"
       ],
       "source_count": 1,
-      "importance_score": 0.6027,
+      "importance_score": 0.5988,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2035,7 +1965,7 @@
         "Testing Catalog"
       ],
       "source_count": 1,
-      "importance_score": 0.6025,
+      "importance_score": 0.5986,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2058,7 +1988,7 @@
         "Follow Builders · X · Guillermo Rauch"
       ],
       "source_count": 1,
-      "importance_score": 0.5983,
+      "importance_score": 0.5945,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2067,29 +1997,6 @@
       "earliest_at": "2026-12-29T20:21:21Z",
       "latest_at": "2026-12-29T20:21:21Z",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_659579c4f814",
-      "title": "Anthropic 就秘密收集 Claude 用户的设备数据表示歉意，并表示将删除这些数据 / Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
-      "primary_url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
-      "source": "The Decoder AI News",
-      "source_names": [
-        "The Decoder AI News"
-      ],
-      "source_count": 1,
-      "importance_score": 0.5979,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T14:02:07Z",
-      "latest_at": "2026-12-29T14:02:07Z",
-      "company_topics": [
-        "anthropic"
-      ],
       "lens_topics": []
     },
     {
@@ -2102,7 +2009,7 @@
         "InfoQ CN"
       ],
       "source_count": 1,
-      "importance_score": 0.5966,
+      "importance_score": 0.5918,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2125,7 +2032,7 @@
         "InfoQ CN"
       ],
       "source_count": 1,
-      "importance_score": 0.5947,
+      "importance_score": 0.5901,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2148,7 +2055,7 @@
         "TechCrunch AI"
       ],
       "source_count": 1,
-      "importance_score": 0.5934,
+      "importance_score": 0.5897,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2169,7 +2076,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.593,
+      "importance_score": 0.5889,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2190,7 +2097,7 @@
         "The Decoder AI News"
       ],
       "source_count": 1,
-      "importance_score": 0.5922,
+      "importance_score": 0.5886,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2204,6 +2111,27 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_e42836670146",
+      "title": "SwitchBot全新AI艺术画框让我重新思考彩色电子墨水 / SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "primary_url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "source": "The Verge",
+      "source_names": [
+        "The Verge"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5883,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T14:00:00Z",
+      "latest_at": "2026-12-30T14:00:00Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_da3085e6b7d9",
       "title": "我们挖掘、我们纠缠、我们发布：我们最喜欢的 2026 年独家新闻 / We dug, we pestered, we published: our favorite scoops of 2026",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
@@ -2213,7 +2141,7 @@
         "TechCrunch AI"
       ],
       "source_count": 1,
-      "importance_score": 0.5917,
+      "importance_score": 0.5877,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2225,6 +2153,29 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_8bf3ef4c0864",
+      "title": "谷歌在 Antigravity 中添加了远程分叉和插件同步 / Google adds remote forking and plugin sync to Antigravity",
+      "url": "https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity",
+      "primary_url": "https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity",
+      "source": "Testing Catalog",
+      "source_names": [
+        "Testing Catalog"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5867,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T22:54:44Z",
+      "latest_at": "2026-12-29T22:54:44Z",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_96e9cc1e18be",
       "title": "安卓版 Skydive？谷歌 Gemini Live 新功能曝光：让 AI 直接操控安卓应用",
       "url": "https://www.ithome.com/1/049/817.htm",
@@ -2234,7 +2185,7 @@
         "IT之家"
       ],
       "source_count": 1,
-      "importance_score": 0.591,
+      "importance_score": 0.5865,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2251,29 +2202,6 @@
       ]
     },
     {
-      "story_id": "story_8bf3ef4c0864",
-      "title": "谷歌在 Antigravity 中添加了远程分叉和插件同步 / Google adds remote forking and plugin sync to Antigravity",
-      "url": "https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity",
-      "primary_url": "https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity",
-      "source": "Testing Catalog",
-      "source_names": [
-        "Testing Catalog"
-      ],
-      "source_count": 1,
-      "importance_score": 0.5906,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T22:54:44Z",
-      "latest_at": "2026-12-29T22:54:44Z",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_b75d7f5964dd",
       "title": "OpenRouter AI 2026 状态显示代理现在在代币方面处于领先地位 / OpenRouter State of AI 2026 shows agents now lead in tokens",
       "url": "https://www.testingcatalog.com/openrouter-state-of-ai-2026-shows-agents-now-lead-in-tokens",
@@ -2283,7 +2211,7 @@
         "Testing Catalog"
       ],
       "source_count": 1,
-      "importance_score": 0.5899,
+      "importance_score": 0.586,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2299,6 +2227,29 @@
       ]
     },
     {
+      "story_id": "story_10afaacf1641",
+      "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)",
+      "url": "https://www.techmeme.com/261230/p19",
+      "primary_url": "https://www.techmeme.com/261230/p19",
+      "source": "Techmeme",
+      "source_names": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5857,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-30T12:35:01Z",
+      "latest_at": "2026-12-30T12:35:01Z",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_2b064cd3aafa",
       "title": "腾讯WorkBuddy构建幻灯片和3D游戏 / Tencent WorkBuddy builds a slide deck and a 3D game",
       "url": "https://www.testingcatalog.com/tencent-workbuddy-builds-a-slide-deck-and-a-3d-game",
@@ -2308,7 +2259,7 @@
         "Testing Catalog"
       ],
       "source_count": 1,
-      "importance_score": 0.5878,
+      "importance_score": 0.584,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2316,27 +2267,6 @@
       ],
       "earliest_at": "2026-12-29T21:33:28Z",
       "latest_at": "2026-12-29T21:33:28Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_30a483f44ce0",
-      "title": "谷歌取消了其在发布时大肆宣传的另一项 Pixel AI 功能 / Google pulls yet another Pixel AI feature that it hyped at launch",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "primary_url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge",
-      "source_names": [
-        "The Verge"
-      ],
-      "source_count": 1,
-      "importance_score": 0.5854,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-30T11:00:48Z",
-      "latest_at": "2026-12-30T11:00:48Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -2350,7 +2280,7 @@
         "TechCrunch AI"
       ],
       "source_count": 1,
-      "importance_score": 0.5852,
+      "importance_score": 0.5816,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2364,6 +2294,27 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_30a483f44ce0",
+      "title": "谷歌取消了其在发布时大肆宣传的另一项 Pixel AI 功能 / Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "primary_url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "source_names": [
+        "The Verge"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5808,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T11:00:48Z",
+      "latest_at": "2026-12-30T11:00:48Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_561effa84284",
       "title": "有人可能用AI证明了“数学大统一理论”的一部分 / Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
       "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
@@ -2373,7 +2324,7 @@
         "The Decoder AI News"
       ],
       "source_count": 1,
-      "importance_score": 0.5828,
+      "importance_score": 0.5791,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2396,7 +2347,7 @@
         "InfoQ CN"
       ],
       "source_count": 1,
-      "importance_score": 0.5824,
+      "importance_score": 0.5781,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2425,7 +2376,7 @@
         "osano.ai"
       ],
       "source_count": 5,
-      "importance_score": 0.5805,
+      "importance_score": 0.5768,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -2448,7 +2399,7 @@
         "InfoQ CN"
       ],
       "source_count": 1,
-      "importance_score": 0.5784,
+      "importance_score": 0.5738,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2471,7 +2422,7 @@
         "IT之家·人工智能"
       ],
       "source_count": 1,
-      "importance_score": 0.5708,
+      "importance_score": 0.5667,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2496,7 +2447,7 @@
         "soullessmusic.com"
       ],
       "source_count": 3,
-      "importance_score": 0.5703,
+      "importance_score": 0.5655,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -2517,7 +2468,7 @@
         "Wired AI"
       ],
       "source_count": 1,
-      "importance_score": 0.5636,
+      "importance_score": 0.559,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2540,7 +2491,7 @@
         "Rohan Paul"
       ],
       "source_count": 1,
-      "importance_score": 0.5622,
+      "importance_score": 0.5582,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2563,7 +2514,7 @@
         "X：Rohan Paul (@rohanpaul_ai)"
       ],
       "source_count": 1,
-      "importance_score": 0.5622,
+      "importance_score": 0.5582,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2586,7 +2537,7 @@
         "InfoQ CN"
       ],
       "source_count": 1,
-      "importance_score": 0.5593,
+      "importance_score": 0.5548,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2609,7 +2560,7 @@
         "twitter.com"
       ],
       "source_count": 3,
-      "importance_score": 0.5551,
+      "importance_score": 0.5507,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -2632,7 +2583,7 @@
         "InfoQ CN"
       ],
       "source_count": 1,
-      "importance_score": 0.5541,
+      "importance_score": 0.5495,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2655,7 +2606,7 @@
         "InfoQ CN"
       ],
       "source_count": 1,
-      "importance_score": 0.5514,
+      "importance_score": 0.5471,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2676,7 +2627,7 @@
         "X：Rohan Paul (@rohanpaul_ai)"
       ],
       "source_count": 1,
-      "importance_score": 0.5504,
+      "importance_score": 0.5468,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2701,7 +2652,7 @@
         "www.nytimes.com"
       ],
       "source_count": 3,
-      "importance_score": 0.5483,
+      "importance_score": 0.5441,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -2726,7 +2677,7 @@
         "schwitzsplinters.blogspot.com"
       ],
       "source_count": 3,
-      "importance_score": 0.5476,
+      "importance_score": 0.5435,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -2749,7 +2700,7 @@
         "InfoQ CN"
       ],
       "source_count": 1,
-      "importance_score": 0.5446,
+      "importance_score": 0.5404,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2771,7 +2722,7 @@
         "web.archive.org"
       ],
       "source_count": 2,
-      "importance_score": 0.5378,
+      "importance_score": 0.5333,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2795,7 +2746,7 @@
         "daringfireball.net"
       ],
       "source_count": 2,
-      "importance_score": 0.5372,
+      "importance_score": 0.5326,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2818,7 +2769,7 @@
         "社区更新 · 2026-12-29"
       ],
       "source_count": 1,
-      "importance_score": 0.532,
+      "importance_score": 0.5282,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2841,7 +2792,7 @@
         "社区更新 · 2026-12-29"
       ],
       "source_count": 1,
-      "importance_score": 0.532,
+      "importance_score": 0.5282,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2866,7 +2817,7 @@
         "www.reddit.com"
       ],
       "source_count": 3,
-      "importance_score": 0.5279,
+      "importance_score": 0.5242,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -2880,28 +2831,112 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_54c61851b06c",
-      "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "primary_url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "source": "twitter.com",
+      "story_id": "story_54fc73e57881",
+      "title": "[程序员] 在 V2EX 发了自己做的软件，怀疑被 AI 精准社工诈骗",
+      "url": "https://www.v2ex.com/t/1268888",
+      "primary_url": "https://www.v2ex.com/t/1268888",
+      "source": "V2EX (创意工作者社区)",
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "twitter.com"
+        "V2EX (创意工作者社区)"
       ],
-      "source_count": 3,
-      "importance_score": 0.5237,
-      "importance_label": "多源热议",
-      "category": "multi_source",
+      "source_count": 1,
+      "importance_score": 0.5207,
+      "importance_label": "值得关注",
+      "category": "watch",
       "reasons": [
-        "multi_source"
+        "recent_ai_signal"
       ],
-      "earliest_at": "2026-12-29T14:26:54Z",
-      "latest_at": "2026-12-29T15:59:51.365000Z",
+      "earliest_at": "2026-12-30T14:50:16Z",
+      "latest_at": "2026-12-30T14:50:16Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_26d74245925f",
+      "title": "[酷工作] ai 视频制作大量要人了，纯线上办公\nAI 内容生成专员（视频剪辑）8-20k\nAI 内容编辑（AI 短剧生成师/ 画面生成方向）15-18k\nAI 短剧制作 8-22k",
+      "url": "https://www.v2ex.com/t/1268887",
+      "primary_url": "https://www.v2ex.com/t/1268887",
+      "source": "V2EX (创意工作者社区)",
+      "source_names": [
+        "V2EX (创意工作者社区)"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5206,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T14:46:30Z",
+      "latest_at": "2026-12-30T14:46:30Z",
+      "company_topics": [],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_a67b1ea706a9",
+      "title": "据路透社报道，谷歌预计 2027 年 AI 芯片产量将与 Nvidia 匹敌 / Google expects to match Nvidia on AI chip volume in 2027, Reuters reports",
+      "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+      "primary_url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+      "source": "The Next Web",
+      "source_names": [
+        "The Next Web"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5177,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T13:38:49Z",
+      "latest_at": "2026-12-30T13:38:49Z",
       "company_topics": [
-        "anthropic"
+        "nvidia"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_a57321a37db3",
+      "title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
+      "url": "https://www.techmeme.com/261230/p21",
+      "primary_url": "https://www.techmeme.com/261230/p21",
+      "source": "Techmeme",
+      "source_names": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5173,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T13:30:01Z",
+      "latest_at": "2026-12-30T13:30:01Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_5c81b3760bc7",
+      "title": "[Local LLM] 2026.12.30",
+      "url": "https://www.v2ex.com/t/1268881",
+      "primary_url": "https://www.v2ex.com/t/1268881",
+      "source": "V2EX (创意工作者社区)",
+      "source_names": [
+        "V2EX (创意工作者社区)"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5171,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T13:24:54Z",
+      "latest_at": "2026-12-30T13:24:54Z",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -2914,7 +2949,7 @@
         "HN Algolia · AI 24h"
       ],
       "source_count": 2,
-      "importance_score": 0.5207,
+      "importance_score": 0.5166,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2922,6 +2957,52 @@
       ],
       "earliest_at": "2026-12-29T21:05:10Z",
       "latest_at": "2026-12-30T02:35:52Z",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_62fd54d448a2",
+      "title": "据英国《金融时报》报道，FBI 正在调查谷歌 Gemini 代码被盗事件 / FBI investigates theft of Google’s Gemini code, Financial Times reports",
+      "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+      "primary_url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+      "source": "The Next Web",
+      "source_names": [
+        "The Next Web"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5162,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T13:04:37Z",
+      "latest_at": "2026-12-30T13:04:37Z",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_25dec2a27e25",
+      "title": "[程序员] 要不要将开源协议改成 MIT + No Claude 呢？",
+      "url": "https://www.v2ex.com/t/1268877",
+      "primary_url": "https://www.v2ex.com/t/1268877",
+      "source": "V2EX (创意工作者社区)",
+      "source_names": [
+        "V2EX (创意工作者社区)"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5161,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T13:02:34Z",
+      "latest_at": "2026-12-30T13:02:34Z",
       "company_topics": [
         "anthropic"
       ],
@@ -2937,7 +3018,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5206,
+      "importance_score": 0.516,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2953,6 +3034,27 @@
       ]
     },
     {
+      "story_id": "story_aa7182bf93ab",
+      "title": "Signal 的 Meredith Whittaker 警告人工智能可能会在两年内结束私人消息传递 / Signal's Meredith Whittaker Warns AI Could End Private Messaging Within Two Years",
+      "url": "https://it.slashdot.org/story/26/12/29/2052204/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years",
+      "primary_url": "https://it.slashdot.org/story/26/12/29/2052204/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years",
+      "source": "Slashdot",
+      "source_names": [
+        "Slashdot"
+      ],
+      "source_count": 1,
+      "importance_score": 0.516,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T13:00:00Z",
+      "latest_at": "2026-12-30T13:00:00Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_55b26164886c",
       "title": "ViralDrop AI",
       "url": "https://www.producthunt.com/products/viraldrop-ai",
@@ -2962,7 +3064,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.5205,
+      "importance_score": 0.5157,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2983,7 +3085,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.5205,
+      "importance_score": 0.5157,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2992,6 +3094,71 @@
       "earliest_at": "2026-12-30T12:52:41.881000Z",
       "latest_at": "2026-12-30T12:52:41.881000Z",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d06cb770b8e4",
+      "title": "韩国将向一家私营公司投资 3.5B 美元以打造前沿人工智能 / South Korea will put $3.5B into a private company to build frontier AI",
+      "url": "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
+      "primary_url": "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
+      "source": "The Next Web",
+      "source_names": [
+        "The Next Web"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5149,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T12:32:37Z",
+      "latest_at": "2026-12-30T12:32:37Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_836e6ee9b26f",
+      "title": "Spotify 上的人工智能艺术家在 6 个月内失去了三分之二的听众 / AI artists on Spotify lose two-thirds of their listeners in 6 months",
+      "url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months",
+      "primary_url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months",
+      "source": "TechRadar",
+      "source_names": [
+        "TechRadar"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5148,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T12:30:00Z",
+      "latest_at": "2026-12-30T12:30:00Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_baeaeb0be255",
+      "title": "Claude现在拒绝做大量数学题 / Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "Hacker News · 24h最热",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5139,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T12:10:02Z",
+      "latest_at": "2026-12-30T12:10:02Z",
+      "company_topics": [
+        "anthropic"
+      ],
       "lens_topics": []
     },
     {
@@ -3004,7 +3171,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5184,
+      "importance_score": 0.5137,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3025,7 +3192,7 @@
         "TechRadar"
       ],
       "source_count": 1,
-      "importance_score": 0.5182,
+      "importance_score": 0.5135,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3039,6 +3206,29 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_d7f5dc5e0aa3",
+      "title": "埃隆·马斯克承诺的 Grok 版《奥德赛》在哪里？ / Where is the Grok version of 'The Odyssey' that Elon Musk promised?",
+      "url": "https://www.businessinsider.com/elon-musk-promised-full-length-ai-version-the-odyssey-2026-12",
+      "primary_url": "https://www.businessinsider.com/elon-musk-promised-full-length-ai-version-the-odyssey-2026-12",
+      "source": "Business Insider",
+      "source_names": [
+        "Business Insider"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5135,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T12:00:27Z",
+      "latest_at": "2026-12-30T12:00:27Z",
+      "company_topics": [
+        "xai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_b01d9056aa33",
       "title": "据 The Information 报道，博通将向甲骨文提供 15.7B 美元贷款用于购买 OpenAI 芯片 / Broadcom to lend Oracle $15.7B for OpenAI’s chips, The Information reports",
       "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
@@ -3048,7 +3238,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.5181,
+      "importance_score": 0.5134,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3071,7 +3261,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.5179,
+      "importance_score": 0.5132,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3096,7 +3286,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.5179,
+      "importance_score": 0.5132,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3117,7 +3307,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.5179,
+      "importance_score": 0.5132,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3138,7 +3328,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.5174,
+      "importance_score": 0.5127,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3159,7 +3349,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5173,
+      "importance_score": 0.5126,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3180,7 +3370,7 @@
         "TechRadar"
       ],
       "source_count": 1,
-      "importance_score": 0.5172,
+      "importance_score": 0.5125,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3203,7 +3393,7 @@
         "Wired"
       ],
       "source_count": 1,
-      "importance_score": 0.517,
+      "importance_score": 0.5123,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3211,6 +3401,27 @@
       ],
       "earliest_at": "2026-12-30T11:30:00Z",
       "latest_at": "2026-12-30T11:30:00Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_eb57d1000b26",
+      "title": "'I'm not being a doomer for the sake of it': Mustafa Suleyman joins the prediction party with his best guesses for AI in 2027",
+      "url": "https://www.businessinsider.com/microsoft-ai-chief-mustafa-suleyman-ai-predictions-2027-2026-12",
+      "primary_url": "https://www.businessinsider.com/microsoft-ai-chief-mustafa-suleyman-ai-predictions-2027-2026-12",
+      "source": "Business Insider",
+      "source_names": [
+        "Business Insider"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5121,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T11:25:01Z",
+      "latest_at": "2026-12-30T11:25:01Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -3224,7 +3435,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5168,
+      "importance_score": 0.5121,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3238,27 +3449,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_eb57d1000b26",
-      "title": "'I'm not being a doomer for the sake of it': Mustafa Suleyman joins the prediction party with his best guesses for AI in 2027",
-      "url": "https://www.businessinsider.com/microsoft-ai-chief-mustafa-suleyman-ai-predictions-2027-2026-12",
-      "primary_url": "https://www.businessinsider.com/microsoft-ai-chief-mustafa-suleyman-ai-predictions-2027-2026-12",
-      "source": "Business Insider",
-      "source_names": [
-        "Business Insider"
-      ],
-      "source_count": 1,
-      "importance_score": 0.5167,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-30T11:25:01Z",
-      "latest_at": "2026-12-30T11:25:01Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_3cc5943fbdf9",
       "title": "[分享创造] GAI v0.3.0：用 Godot 4.8 写的开源 AI 编程 Agent，现在能自己操作 Windows 桌面了",
       "url": "https://www.v2ex.com/t/1268858",
@@ -3268,7 +3458,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5166,
+      "importance_score": 0.512,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3291,7 +3481,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.5157,
+      "importance_score": 0.511,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3312,7 +3502,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.5157,
+      "importance_score": 0.511,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3335,7 +3525,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5155,
+      "importance_score": 0.5108,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3356,7 +3546,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.5153,
+      "importance_score": 0.5106,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3377,7 +3567,7 @@
         "Mashable"
       ],
       "source_count": 1,
-      "importance_score": 0.5148,
+      "importance_score": 0.5102,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3400,7 +3590,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5144,
+      "importance_score": 0.5098,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3423,7 +3613,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.5143,
+      "importance_score": 0.5097,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3444,7 +3634,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5139,
+      "importance_score": 0.5093,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3470,7 +3660,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.5138,
+      "importance_score": 0.5092,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3491,7 +3681,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5138,
+      "importance_score": 0.5092,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3512,7 +3702,7 @@
         "TechRadar"
       ],
       "source_count": 1,
-      "importance_score": 0.5134,
+      "importance_score": 0.5088,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3533,7 +3723,7 @@
         "TechRadar"
       ],
       "source_count": 1,
-      "importance_score": 0.5132,
+      "importance_score": 0.5086,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3556,7 +3746,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5127,
+      "importance_score": 0.5082,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3577,7 +3767,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5121,
+      "importance_score": 0.5076,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3598,7 +3788,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.5118,
+      "importance_score": 0.5073,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3619,7 +3809,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.5118,
+      "importance_score": 0.5073,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3640,7 +3830,7 @@
         "juejin"
       ],
       "source_count": 1,
-      "importance_score": 0.5118,
+      "importance_score": 0.5073,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3665,7 +3855,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5116,
+      "importance_score": 0.5071,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3692,7 +3882,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5115,
+      "importance_score": 0.507,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3713,7 +3903,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5111,
+      "importance_score": 0.5066,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3734,7 +3924,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5108,
+      "importance_score": 0.5063,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3755,7 +3945,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.5107,
+      "importance_score": 0.5062,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3776,7 +3966,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5103,
+      "importance_score": 0.5058,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3799,7 +3989,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.51,
+      "importance_score": 0.5055,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3823,7 +4013,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5099,
+      "importance_score": 0.5054,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3844,7 +4034,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5095,
+      "importance_score": 0.505,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3867,7 +4057,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5088,
+      "importance_score": 0.5043,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3890,7 +4080,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5085,
+      "importance_score": 0.504,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3911,7 +4101,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5084,
+      "importance_score": 0.5039,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3925,29 +4115,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_ffb02e8661cb",
-      "title": "[分享创造] 做了个本地 AI 创意 Agent：用自然语言在 Blender 里搭可编辑的场景，求体验",
-      "url": "https://www.v2ex.com/t/1268810",
-      "primary_url": "https://www.v2ex.com/t/1268810",
-      "source": "V2EX (创意工作者社区)",
-      "source_names": [
-        "V2EX (创意工作者社区)"
-      ],
-      "source_count": 1,
-      "importance_score": 0.5078,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-30T07:47:43Z",
-      "latest_at": "2026-12-30T07:47:43Z",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_55617f0c04d6",
       "title": "[OpenAI] GPT 额度大幅下降",
       "url": "https://www.v2ex.com/t/1268809",
@@ -3957,7 +4124,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5077,
+      "importance_score": 0.5033,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -3971,6 +4138,29 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_ffb02e8661cb",
+      "title": "[分享创造] 做了个本地 AI 创意 Agent：用自然语言在 Blender 里搭可编辑的场景，求体验",
+      "url": "https://www.v2ex.com/t/1268810",
+      "primary_url": "https://www.v2ex.com/t/1268810",
+      "source": "V2EX (创意工作者社区)",
+      "source_names": [
+        "V2EX (创意工作者社区)"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5033,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T07:47:43Z",
+      "latest_at": "2026-12-30T07:47:43Z",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_d95cef513132",
       "title": "Show HN: Trapman——专为 ARTEX 等 AI 攻击代理打造的无尽蜜罐迷宫",
       "url": "https://github.com/colombo-77/trapman",
@@ -3980,7 +4170,7 @@
         "github.com"
       ],
       "source_count": 1,
-      "importance_score": 0.5076,
+      "importance_score": 0.5032,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4001,7 +4191,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5076,
+      "importance_score": 0.5032,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4024,7 +4214,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5071,
+      "importance_score": 0.5027,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4047,7 +4237,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5065,
+      "importance_score": 0.5021,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4072,7 +4262,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5065,
+      "importance_score": 0.5021,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4093,7 +4283,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5063,
+      "importance_score": 0.5019,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4114,7 +4304,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5059,
+      "importance_score": 0.5015,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4137,7 +4327,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5055,
+      "importance_score": 0.5011,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4160,7 +4350,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5053,
+      "importance_score": 0.5009,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4168,27 +4358,6 @@
       ],
       "earliest_at": "2026-12-30T06:45:01Z",
       "latest_at": "2026-12-30T06:45:01Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_e2c91be26845",
-      "title": "韩国向雇用年轻员工从事人工智能工作的公司提供 4 万美元奖金 / South Korea is offering $40,000 bonuses to firms hiring young workers for AI jobs",
-      "url": "https://www.businessinsider.com/south-korea-offering-money-young-people-first-ai-job-2026-12",
-      "primary_url": "https://www.businessinsider.com/south-korea-offering-money-young-people-first-ai-job-2026-12",
-      "source": "Business Insider",
-      "source_names": [
-        "Business Insider"
-      ],
-      "source_count": 1,
-      "importance_score": 0.5042,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-30T06:16:46Z",
-      "latest_at": "2026-12-30T06:16:46Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -4202,7 +4371,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5042,
+      "importance_score": 0.4999,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4218,26 +4387,24 @@
       ]
     },
     {
-      "story_id": "story_049537f23e79",
-      "title": "[分享发现] 中国的大模型被限制了芯片，但是 Gemini 给送了年货吗",
-      "url": "https://www.v2ex.com/t/1268762",
-      "primary_url": "https://www.v2ex.com/t/1268762",
-      "source": "V2EX (创意工作者社区)",
+      "story_id": "story_e2c91be26845",
+      "title": "韩国向雇用年轻员工从事人工智能工作的公司提供 4 万美元奖金 / South Korea is offering $40,000 bonuses to firms hiring young workers for AI jobs",
+      "url": "https://www.businessinsider.com/south-korea-offering-money-young-people-first-ai-job-2026-12",
+      "primary_url": "https://www.businessinsider.com/south-korea-offering-money-young-people-first-ai-job-2026-12",
+      "source": "Business Insider",
       "source_names": [
-        "V2EX (创意工作者社区)"
+        "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.504,
+      "importance_score": 0.4998,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
         "recent_ai_signal"
       ],
-      "earliest_at": "2026-12-30T06:12:13Z",
-      "latest_at": "2026-12-30T06:12:13Z",
-      "company_topics": [
-        "google-gemini"
-      ],
+      "earliest_at": "2026-12-30T06:16:46Z",
+      "latest_at": "2026-12-30T06:16:46Z",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -4250,7 +4417,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.504,
+      "importance_score": 0.4997,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4271,7 +4438,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5039,
+      "importance_score": 0.4996,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4285,6 +4452,29 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_049537f23e79",
+      "title": "[分享发现] 中国的大模型被限制了芯片，但是 Gemini 给送了年货吗",
+      "url": "https://www.v2ex.com/t/1268762",
+      "primary_url": "https://www.v2ex.com/t/1268762",
+      "source": "V2EX (创意工作者社区)",
+      "source_names": [
+        "V2EX (创意工作者社区)"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4996,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T06:12:13Z",
+      "latest_at": "2026-12-30T06:12:13Z",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_04d71790cfac",
       "title": "Anthropic 拒绝向 AI 研究人员退款 10 万美元 / Anthropic refused $100k refund to AI researcher",
       "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
@@ -4294,7 +4484,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.5033,
+      "importance_score": 0.499,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4317,7 +4507,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5033,
+      "importance_score": 0.499,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4331,6 +4521,27 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_ada1fe6aaa1b",
+      "title": "[远程工作] 全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS）",
+      "url": "https://www.v2ex.com/t/1268630",
+      "primary_url": "https://www.v2ex.com/t/1268630",
+      "source": "V2EX (创意工作者社区)",
+      "source_names": [
+        "V2EX (创意工作者社区)"
+      ],
+      "source_count": 2,
+      "importance_score": 0.4989,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T17:57:55Z",
+      "latest_at": "2026-12-29T17:57:55Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_e5159c6bed2a",
       "title": "[问与答] 之前订阅过 18 个月 gemini 的谷歌账号出现这种情况要怎么处理？",
       "url": "https://www.v2ex.com/t/1268752",
@@ -4340,7 +4551,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5028,
+      "importance_score": 0.4985,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4356,27 +4567,6 @@
       ]
     },
     {
-      "story_id": "story_ada1fe6aaa1b",
-      "title": "[远程工作] 全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS）",
-      "url": "https://www.v2ex.com/t/1268630",
-      "primary_url": "https://www.v2ex.com/t/1268630",
-      "source": "V2EX (创意工作者社区)",
-      "source_names": [
-        "V2EX (创意工作者社区)"
-      ],
-      "source_count": 2,
-      "importance_score": 0.5025,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T17:57:55Z",
-      "latest_at": "2026-12-29T17:57:55Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_7288d5bde59d",
       "title": "[分享创造] 同时开 4 个 Claude Code / Codex 会话切窗口太崩了，我做了个刘海审批器",
       "url": "https://www.v2ex.com/t/1268750",
@@ -4386,7 +4576,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5024,
+      "importance_score": 0.4981,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4409,7 +4599,7 @@
         "HN Algolia · AI 24h"
       ],
       "source_count": 1,
-      "importance_score": 0.5021,
+      "importance_score": 0.4978,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4432,7 +4622,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5008,
+      "importance_score": 0.4965,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4455,7 +4645,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5004,
+      "importance_score": 0.4962,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4479,7 +4669,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5002,
+      "importance_score": 0.496,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4500,7 +4690,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.5,
+      "importance_score": 0.4958,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4523,7 +4713,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4998,
+      "importance_score": 0.4956,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4546,7 +4736,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4997,
+      "importance_score": 0.4955,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4571,7 +4761,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4997,
+      "importance_score": 0.4955,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4594,7 +4784,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4991,
+      "importance_score": 0.4949,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4617,7 +4807,7 @@
         "juejin"
       ],
       "source_count": 1,
-      "importance_score": 0.4987,
+      "importance_score": 0.4946,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4638,7 +4828,7 @@
         "Slashdot"
       ],
       "source_count": 1,
-      "importance_score": 0.4977,
+      "importance_score": 0.4936,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4661,7 +4851,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4968,
+      "importance_score": 0.4927,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4682,7 +4872,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4964,
+      "importance_score": 0.4923,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4703,7 +4893,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4963,
+      "importance_score": 0.4922,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4724,7 +4914,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4962,
+      "importance_score": 0.4921,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4745,7 +4935,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4959,
+      "importance_score": 0.4918,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4768,7 +4958,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4958,
+      "importance_score": 0.4917,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4791,7 +4981,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4957,
+      "importance_score": 0.4916,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4812,7 +5002,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4956,
+      "importance_score": 0.4915,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4835,7 +5025,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4955,
+      "importance_score": 0.4914,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4856,7 +5046,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4949,
+      "importance_score": 0.4908,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4879,7 +5069,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4943,
+      "importance_score": 0.4902,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4900,7 +5090,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4943,
+      "importance_score": 0.4902,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4923,7 +5113,7 @@
         "juejin"
       ],
       "source_count": 1,
-      "importance_score": 0.4941,
+      "importance_score": 0.49,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4937,6 +5127,29 @@
       ]
     },
     {
+      "story_id": "story_ea0a36f34cd3",
+      "title": "[DeepSeek] 对于主副模型的运用",
+      "url": "https://www.v2ex.com/t/1268662",
+      "primary_url": "https://www.v2ex.com/t/1268662",
+      "source": "V2EX (创意工作者社区)",
+      "source_names": [
+        "V2EX (创意工作者社区)"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4898,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T01:45:00Z",
+      "latest_at": "2026-12-30T01:45:00Z",
+      "company_topics": [
+        "deepseek"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_c31ffaa36cfa",
       "title": "[问与答] AI 把我 8 小时的活压到 4 小时，然后呢",
       "url": "https://www.v2ex.com/t/1268663",
@@ -4946,7 +5159,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4939,
+      "importance_score": 0.4898,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4954,6 +5167,27 @@
       ],
       "earliest_at": "2026-12-30T01:45:59Z",
       "latest_at": "2026-12-30T01:45:59Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_9cf70f31c194",
+      "title": "[职场话题] 老板真是把 AI 用的淋漓尽致啊",
+      "url": "https://www.v2ex.com/t/1268657",
+      "primary_url": "https://www.v2ex.com/t/1268657",
+      "source": "V2EX (创意工作者社区)",
+      "source_names": [
+        "V2EX (创意工作者社区)"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4897,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T01:42:52Z",
+      "latest_at": "2026-12-30T01:42:52Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -4967,7 +5201,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4938,
+      "importance_score": 0.4897,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4990,7 +5224,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4938,
+      "importance_score": 0.4897,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -4998,50 +5232,6 @@
       ],
       "earliest_at": "2026-12-30T01:44:27Z",
       "latest_at": "2026-12-30T01:44:27Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_ea0a36f34cd3",
-      "title": "[DeepSeek] 对于主副模型的运用",
-      "url": "https://www.v2ex.com/t/1268662",
-      "primary_url": "https://www.v2ex.com/t/1268662",
-      "source": "V2EX (创意工作者社区)",
-      "source_names": [
-        "V2EX (创意工作者社区)"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4938,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-30T01:45:00Z",
-      "latest_at": "2026-12-30T01:45:00Z",
-      "company_topics": [
-        "deepseek"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_9cf70f31c194",
-      "title": "[职场话题] 老板真是把 AI 用的淋漓尽致啊",
-      "url": "https://www.v2ex.com/t/1268657",
-      "primary_url": "https://www.v2ex.com/t/1268657",
-      "source": "V2EX (创意工作者社区)",
-      "source_names": [
-        "V2EX (创意工作者社区)"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4937,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-30T01:42:52Z",
-      "latest_at": "2026-12-30T01:42:52Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -5055,7 +5245,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4934,
+      "importance_score": 0.4894,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5080,7 +5270,7 @@
         "BBC News"
       ],
       "source_count": 1,
-      "importance_score": 0.4929,
+      "importance_score": 0.4889,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5101,7 +5291,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4925,
+      "importance_score": 0.4885,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5122,7 +5312,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4924,
+      "importance_score": 0.4883,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5143,7 +5333,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4922,
+      "importance_score": 0.4882,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5164,7 +5354,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4922,
+      "importance_score": 0.4882,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5187,7 +5377,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.4921,
+      "importance_score": 0.4881,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5208,7 +5398,7 @@
         "Mac Rumors"
       ],
       "source_count": 1,
-      "importance_score": 0.4918,
+      "importance_score": 0.4877,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5231,7 +5421,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4916,
+      "importance_score": 0.4876,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5252,7 +5442,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4902,
+      "importance_score": 0.4862,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5275,7 +5465,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4896,
+      "importance_score": 0.4857,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5298,7 +5488,7 @@
         "HN Algolia · AI 24h"
       ],
       "source_count": 1,
-      "importance_score": 0.489,
+      "importance_score": 0.4851,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5321,7 +5511,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.4886,
+      "importance_score": 0.4847,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5342,7 +5532,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.4883,
+      "importance_score": 0.4843,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5363,7 +5553,7 @@
         "Mashable"
       ],
       "source_count": 1,
-      "importance_score": 0.488,
+      "importance_score": 0.4841,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5384,7 +5574,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.4876,
+      "importance_score": 0.4837,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5407,7 +5597,7 @@
         "Engadget"
       ],
       "source_count": 1,
-      "importance_score": 0.4875,
+      "importance_score": 0.4836,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5430,7 +5620,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.4872,
+      "importance_score": 0.4833,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5453,7 +5643,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4866,
+      "importance_score": 0.4828,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5476,7 +5666,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.4865,
+      "importance_score": 0.4826,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5499,7 +5689,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4861,
+      "importance_score": 0.4822,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5520,7 +5710,7 @@
         "Android Police"
       ],
       "source_count": 1,
-      "importance_score": 0.4858,
+      "importance_score": 0.4819,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5543,7 +5733,7 @@
         "HN Algolia · AI 24h"
       ],
       "source_count": 1,
-      "importance_score": 0.4853,
+      "importance_score": 0.4815,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5567,7 +5757,7 @@
         "HN Algolia · AI 24h"
       ],
       "source_count": 1,
-      "importance_score": 0.4845,
+      "importance_score": 0.4806,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5590,7 +5780,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4842,
+      "importance_score": 0.4804,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5598,27 +5788,6 @@
       ],
       "earliest_at": "2026-12-29T21:15:04Z",
       "latest_at": "2026-12-29T21:15:04Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_f74d6d07a2b6",
-      "title": "国会传唤五位科技首席执行官就人工智能安全作证 / Congress Summons Five Tech CEOs To Testify on AI Safety",
-      "url": "https://yro.slashdot.org/story/26/12/29/2058230/congress-summons-five-tech-ceos-to-testify-on-ai-safety",
-      "primary_url": "https://yro.slashdot.org/story/26/12/29/2058230/congress-summons-five-tech-ceos-to-testify-on-ai-safety",
-      "source": "Slashdot",
-      "source_names": [
-        "Slashdot"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4837,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T21:00:00Z",
-      "latest_at": "2026-12-29T21:00:00Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -5632,7 +5801,7 @@
         "HN Algolia · AI 24h"
       ],
       "source_count": 1,
-      "importance_score": 0.4836,
+      "importance_score": 0.4799,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5646,6 +5815,27 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_f74d6d07a2b6",
+      "title": "国会传唤五位科技首席执行官就人工智能安全作证 / Congress Summons Five Tech CEOs To Testify on AI Safety",
+      "url": "https://yro.slashdot.org/story/26/12/29/2058230/congress-summons-five-tech-ceos-to-testify-on-ai-safety",
+      "primary_url": "https://yro.slashdot.org/story/26/12/29/2058230/congress-summons-five-tech-ceos-to-testify-on-ai-safety",
+      "source": "Slashdot",
+      "source_names": [
+        "Slashdot"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4799,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T21:00:00Z",
+      "latest_at": "2026-12-29T21:00:00Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_52cc959f0a66",
       "title": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
       "url": "https://www.techmeme.com/261229/p17",
@@ -5655,7 +5845,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4833,
+      "importance_score": 0.4795,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5678,7 +5868,7 @@
         "Hacker News"
       ],
       "source_count": 1,
-      "importance_score": 0.483,
+      "importance_score": 0.4792,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5701,7 +5891,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.4828,
+      "importance_score": 0.479,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5709,27 +5899,6 @@
       ],
       "earliest_at": "2026-12-29T20:34:54Z",
       "latest_at": "2026-12-29T20:34:54Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6361daf1aab7",
-      "title": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作” / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
-      "primary_url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
-      "source": "Hacker News · 24h最热",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4825,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T20:25:42Z",
-      "latest_at": "2026-12-29T20:25:42Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -5743,7 +5912,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.4824,
+      "importance_score": 0.4787,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5751,6 +5920,48 @@
       ],
       "earliest_at": "2026-12-29T20:24:02Z",
       "latest_at": "2026-12-29T20:24:02Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6361daf1aab7",
+      "title": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作” / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
+      "primary_url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
+      "source": "Hacker News · 24h最热",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4787,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T20:25:42Z",
+      "latest_at": "2026-12-29T20:25:42Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c74c50dc31a6",
+      "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
+      "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai",
+      "primary_url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai",
+      "source": "Hacker News · 24h最热",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4785,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T20:17:43Z",
+      "latest_at": "2026-12-29T20:17:43Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -5764,7 +5975,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.4818,
+      "importance_score": 0.4781,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5787,7 +5998,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4811,
+      "importance_score": 0.4774,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5808,7 +6019,7 @@
         "Mac Rumors"
       ],
       "source_count": 1,
-      "importance_score": 0.4804,
+      "importance_score": 0.4767,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5831,7 +6042,7 @@
         "TechRadar"
       ],
       "source_count": 1,
-      "importance_score": 0.4798,
+      "importance_score": 0.4761,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5854,7 +6065,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.4797,
+      "importance_score": 0.476,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5868,48 +6079,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_595696802d24",
-      "title": "为大脑中的人工智能做好准备 / Get Ready For AI In Your Brain",
-      "url": "https://tech.slashdot.org/story/26/12/29/1651236/get-ready-for-ai-in-your-brain",
-      "primary_url": "https://tech.slashdot.org/story/26/12/29/1651236/get-ready-for-ai-in-your-brain",
-      "source": "Slashdot",
-      "source_names": [
-        "Slashdot"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4796,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T19:00:00Z",
-      "latest_at": "2026-12-29T19:00:00Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_dffd37da45de",
-      "title": "从零开始构建语言模型 [视频]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "primary_url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "source": "media.ccc.de",
-      "source_names": [
-        "media.ccc.de"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4795,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T18:55:48.431000Z",
-      "latest_at": "2026-12-29T18:55:48.431000Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_94d2b9a1e1af",
       "title": "Show HN: Agent Wrapped – Spotify Wrapped for Claude Code and Codex",
       "url": "https://github.com/timasin/agent-wrapped",
@@ -5919,7 +6088,7 @@
         "HN Algolia · AI 24h"
       ],
       "source_count": 1,
-      "importance_score": 0.4795,
+      "importance_score": 0.4759,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5935,6 +6104,27 @@
       ]
     },
     {
+      "story_id": "story_595696802d24",
+      "title": "为大脑中的人工智能做好准备 / Get Ready For AI In Your Brain",
+      "url": "https://tech.slashdot.org/story/26/12/29/1651236/get-ready-for-ai-in-your-brain",
+      "primary_url": "https://tech.slashdot.org/story/26/12/29/1651236/get-ready-for-ai-in-your-brain",
+      "source": "Slashdot",
+      "source_names": [
+        "Slashdot"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4759,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T19:00:00Z",
+      "latest_at": "2026-12-29T19:00:00Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_0065886614ba",
       "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
       "url": "https://www.techmeme.com/261229/p15",
@@ -5944,7 +6134,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4794,
+      "importance_score": 0.4758,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5952,6 +6142,27 @@
       ],
       "earliest_at": "2026-12-29T18:55:01Z",
       "latest_at": "2026-12-29T18:55:01Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_dffd37da45de",
+      "title": "从零开始构建语言模型 [视频]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "primary_url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "source": "media.ccc.de",
+      "source_names": [
+        "media.ccc.de"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4758,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T18:55:48.431000Z",
+      "latest_at": "2026-12-29T18:55:48.431000Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -5965,7 +6176,7 @@
         "TIME Magazine"
       ],
       "source_count": 1,
-      "importance_score": 0.4793,
+      "importance_score": 0.4757,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -5986,7 +6197,7 @@
         "Android Police"
       ],
       "source_count": 1,
-      "importance_score": 0.4791,
+      "importance_score": 0.4754,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6009,7 +6220,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.4789,
+      "importance_score": 0.4753,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6030,7 +6241,7 @@
         "Engadget"
       ],
       "source_count": 1,
-      "importance_score": 0.4784,
+      "importance_score": 0.4748,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6053,7 +6264,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4779,
+      "importance_score": 0.4743,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6074,7 +6285,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4778,
+      "importance_score": 0.4742,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6097,7 +6308,7 @@
         "TechRadar"
       ],
       "source_count": 1,
-      "importance_score": 0.4776,
+      "importance_score": 0.474,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6120,7 +6331,7 @@
         "Slashdot"
       ],
       "source_count": 1,
-      "importance_score": 0.4776,
+      "importance_score": 0.474,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6143,7 +6354,7 @@
         "Daring Fireball"
       ],
       "source_count": 1,
-      "importance_score": 0.4776,
+      "importance_score": 0.474,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6166,7 +6377,7 @@
         "kantiai.com"
       ],
       "source_count": 1,
-      "importance_score": 0.4758,
+      "importance_score": 0.4722,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6187,7 +6398,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.4758,
+      "importance_score": 0.4722,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6208,7 +6419,7 @@
         "TechRadar"
       ],
       "source_count": 1,
-      "importance_score": 0.4758,
+      "importance_score": 0.4722,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6231,7 +6442,7 @@
         "Slashdot"
       ],
       "source_count": 1,
-      "importance_score": 0.4757,
+      "importance_score": 0.4721,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6254,7 +6465,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4753,
+      "importance_score": 0.4718,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6277,7 +6488,7 @@
         "Engadget"
       ],
       "source_count": 1,
-      "importance_score": 0.475,
+      "importance_score": 0.4715,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6285,50 +6496,6 @@
       ],
       "earliest_at": "2026-12-29T16:40:41Z",
       "latest_at": "2026-12-29T16:40:41Z",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_0eb41759f9d1",
-      "title": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调",
-      "url": "https://www.ithome.com/1/049/461.htm",
-      "primary_url": "https://www.ithome.com/1/049/461.htm",
-      "source": "IT之家",
-      "source_names": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "importance_score": 0.475,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-30T00:55:54Z",
-      "latest_at": "2026-12-30T00:55:54Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_13deaa5e02d4",
-      "title": "Anthropic 已经迷失方向",
-      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-      "primary_url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-      "source": "garymarcus.substack.com",
-      "source_names": [
-        "garymarcus.substack.com"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4748,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T16:32:07.352000Z",
-      "latest_at": "2026-12-29T16:32:07.352000Z",
       "company_topics": [
         "anthropic"
       ],
@@ -6344,7 +6511,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.4748,
+      "importance_score": 0.4713,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6367,7 +6534,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4748,
+      "importance_score": 0.4713,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6388,7 +6555,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.4747,
+      "importance_score": 0.4712,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6396,6 +6563,29 @@
       ],
       "earliest_at": "2026-12-29T16:30:54Z",
       "latest_at": "2026-12-29T16:30:54Z",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_13deaa5e02d4",
+      "title": "Anthropic 已经迷失方向",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "primary_url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "source": "garymarcus.substack.com",
+      "source_names": [
+        "garymarcus.substack.com"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4712,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T16:32:07.352000Z",
+      "latest_at": "2026-12-29T16:32:07.352000Z",
       "company_topics": [
         "anthropic"
       ],
@@ -6411,7 +6601,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4745,
+      "importance_score": 0.471,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6425,23 +6615,44 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_7f664f6742cb",
-      "title": "一款拥有 1300 万用户的药物应用程序正在转向语音 AI，以减少漏服的情况 / A medication app with 13 million users is turning to voice AI to cut down on missed doses",
-      "url": "https://www.businessinsider.com/medisafe-is-using-ai-to-help-people-take-their-medications-2026-12",
-      "primary_url": "https://www.businessinsider.com/medisafe-is-using-ai-to-help-people-take-their-medications-2026-12",
-      "source": "Business Insider",
+      "story_id": "story_0eb41759f9d1",
+      "title": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调",
+      "url": "https://www.ithome.com/1/049/461.htm",
+      "primary_url": "https://www.ithome.com/1/049/461.htm",
+      "source": "IT之家",
       "source_names": [
-        "Business Insider"
+        "IT之家"
       ],
       "source_count": 1,
-      "importance_score": 0.4739,
+      "importance_score": 0.471,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
         "recent_ai_signal"
       ],
-      "earliest_at": "2026-12-29T16:04:41Z",
-      "latest_at": "2026-12-29T16:04:41Z",
+      "earliest_at": "2026-12-30T00:55:54Z",
+      "latest_at": "2026-12-30T00:55:54Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_333cfa663278",
+      "title": "Wyoming cyber attacks prompt state of emergency",
+      "url": "https://www.usatoday.com/story/news/nation/2026/12/28/wyoming-cyber-attacks-prompt-state-of-emergency-governor/93399524007",
+      "primary_url": "https://www.usatoday.com/story/news/nation/2026/12/28/wyoming-cyber-attacks-prompt-state-of-emergency-governor/93399524007",
+      "source": "Hacker News · 24h最热",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4706,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T16:12:22Z",
+      "latest_at": "2026-12-29T16:12:22Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -6455,7 +6666,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4738,
+      "importance_score": 0.4703,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6476,7 +6687,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4738,
+      "importance_score": 0.4703,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6485,6 +6696,50 @@
       "earliest_at": "2026-12-29T16:03:37Z",
       "latest_at": "2026-12-29T16:03:37Z",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_7f664f6742cb",
+      "title": "一款拥有 1300 万用户的药物应用程序正在转向语音 AI，以减少漏服的情况 / A medication app with 13 million users is turning to voice AI to cut down on missed doses",
+      "url": "https://www.businessinsider.com/medisafe-is-using-ai-to-help-people-take-their-medications-2026-12",
+      "primary_url": "https://www.businessinsider.com/medisafe-is-using-ai-to-help-people-take-their-medications-2026-12",
+      "source": "Business Insider",
+      "source_names": [
+        "Business Insider"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4703,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T16:04:41Z",
+      "latest_at": "2026-12-29T16:04:41Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_8176ab21e7d5",
+      "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "primary_url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "twitter.com",
+      "source_names": [
+        "twitter.com"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4702,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T15:59:51.365000Z",
+      "latest_at": "2026-12-29T15:59:51.365000Z",
+      "company_topics": [
+        "anthropic"
+      ],
       "lens_topics": []
     },
     {
@@ -6497,7 +6752,7 @@
         "Slashdot"
       ],
       "source_count": 1,
-      "importance_score": 0.4737,
+      "importance_score": 0.4702,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6518,7 +6773,7 @@
         "Android Police"
       ],
       "source_count": 1,
-      "importance_score": 0.4737,
+      "importance_score": 0.4702,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6542,7 +6797,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4735,
+      "importance_score": 0.47,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6563,7 +6818,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4734,
+      "importance_score": 0.4699,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6577,27 +6832,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e9e8223b1b71",
-      "title": "美国芯片法将仿制中国人工智能模型列入公开名单 / US chip law will put copied Chinese AI models on a public list",
-      "url": "https://thenextweb.com/news/us-chip-law-china-open-weight-ai-models-distillation-list",
-      "primary_url": "https://thenextweb.com/news/us-chip-law-china-open-weight-ai-models-distillation-list",
-      "source": "The Next Web",
-      "source_names": [
-        "The Next Web"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4733,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T15:45:43Z",
-      "latest_at": "2026-12-29T15:45:43Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_819f8998d0b7",
       "title": "[OpenAI] 引用回答的一段话进行提问时，经常提示:codex-annotation",
       "url": "https://www.v2ex.com/t/1268622",
@@ -6607,7 +6841,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4733,
+      "importance_score": 0.4698,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6621,6 +6855,27 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_e9e8223b1b71",
+      "title": "美国芯片法将仿制中国人工智能模型列入公开名单 / US chip law will put copied Chinese AI models on a public list",
+      "url": "https://thenextweb.com/news/us-chip-law-china-open-weight-ai-models-distillation-list",
+      "primary_url": "https://thenextweb.com/news/us-chip-law-china-open-weight-ai-models-distillation-list",
+      "source": "The Next Web",
+      "source_names": [
+        "The Next Web"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4697,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T15:45:43Z",
+      "latest_at": "2026-12-29T15:45:43Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_2c57fe5541a0",
       "title": "谷歌表示其两个人工智能模型的代码在圣诞节黑客攻击中被盗 / Google says code from two of its AI models was stolen in Christmas hack",
       "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
@@ -6630,7 +6885,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.473,
+      "importance_score": 0.4695,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6651,7 +6906,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.473,
+      "importance_score": 0.4695,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6672,7 +6927,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4726,
+      "importance_score": 0.4691,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6693,7 +6948,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4723,
+      "importance_score": 0.4688,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6717,7 +6972,7 @@
         "Daring Fireball"
       ],
       "source_count": 1,
-      "importance_score": 0.4723,
+      "importance_score": 0.4688,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6740,7 +6995,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4722,
+      "importance_score": 0.4687,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6763,7 +7018,7 @@
         "New York Times"
       ],
       "source_count": 1,
-      "importance_score": 0.4719,
+      "importance_score": 0.4684,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6784,7 +7039,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4719,
+      "importance_score": 0.4684,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6807,7 +7062,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4717,
+      "importance_score": 0.4682,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6828,7 +7083,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4717,
+      "importance_score": 0.4682,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6837,6 +7092,29 @@
       "earliest_at": "2026-12-29T14:55:21Z",
       "latest_at": "2026-12-29T14:55:21Z",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6f19967bef2d",
+      "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "source": "blog.google",
+      "source_names": [
+        "blog.google"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4682,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-29T14:55:56.744000Z",
+      "latest_at": "2026-12-29T14:55:56.744000Z",
+      "company_topics": [
+        "google-gemini"
+      ],
       "lens_topics": []
     },
     {
@@ -6849,7 +7127,7 @@
         "www.benzinga.com"
       ],
       "source_count": 1,
-      "importance_score": 0.4717,
+      "importance_score": 0.4682,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6870,7 +7148,7 @@
         "V2EX (创意工作者社区)"
       ],
       "source_count": 1,
-      "importance_score": 0.4716,
+      "importance_score": 0.4681,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6891,7 +7169,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4716,
+      "importance_score": 0.4681,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -6905,227 +7183,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_26ca65b0433b",
-      "title": "怀俄明州在人工智能辅助网络攻击后宣布进入紧急状态 / Wyoming declares a state of emergency after AI-assisted cyberattacks",
-      "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard",
-      "primary_url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard",
-      "source": "The Next Web",
-      "source_names": [
-        "The Next Web"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4714,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T14:45:40Z",
-      "latest_at": "2026-12-29T14:45:40Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_24935c2ee1d2",
-      "title": "Gemini 的 Ask Maps 和 Ask Music 创建了我的终极公路旅行播放列表 / Gemini's Ask Maps and Ask Music created my ultimate road trip playlist",
-      "url": "https://www.androidpolice.com/google-youtube-gemini-ask-maps-music-create-road-trip-playlist",
-      "primary_url": "https://www.androidpolice.com/google-youtube-gemini-ask-maps-music-create-road-trip-playlist",
-      "source": "Android Police",
-      "source_names": [
-        "Android Police"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4709,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T14:30:17Z",
-      "latest_at": "2026-12-29T14:30:17Z",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c51ddb121048",
-      "title": "问 HN：有了廉价的破解LLM——越狱“免费增值”服务会蓬勃发展吗？ / Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
-      "url": "https://news.ycombinator.com/item?id=51104172",
-      "primary_url": "https://news.ycombinator.com/item?id=51104172",
-      "source": "hackernews",
-      "source_names": [
-        "hackernews"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4708,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T14:28:09Z",
-      "latest_at": "2026-12-29T14:28:09Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_b600b4a0a8d3",
-      "title": "MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed \"penetration speed far exceeding expectations\" (Minxiao Chang/South China Morning Post)",
-      "url": "https://www.techmeme.com/261229/p6",
-      "primary_url": "https://www.techmeme.com/261229/p6",
-      "source": "Techmeme",
-      "source_names": [
-        "Techmeme"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4706,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T14:21:01Z",
-      "latest_at": "2026-12-29T14:21:01Z",
-      "company_topics": [
-        "minimax"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_dca51414bc32",
-      "title": "[推广] 代购美区苹果礼品卡、ChatGPT 礼品卡",
-      "url": "https://www.v2ex.com/t/1268602",
-      "primary_url": "https://www.v2ex.com/t/1268602",
-      "source": "V2EX (创意工作者社区)",
-      "source_names": [
-        "V2EX (创意工作者社区)"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4701,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T14:06:07Z",
-      "latest_at": "2026-12-29T14:06:07Z",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7a75c31670eb",
-      "title": "几个月后，PlayStation 告诉玩家，它可以根据他们的数据训练人工智能 / PlayStation tells players months later that it can train AI on their data",
-      "url": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
-      "primary_url": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
-      "source": "The Next Web",
-      "source_names": [
-        "The Next Web"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4697,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T13:53:11Z",
-      "latest_at": "2026-12-29T13:53:11Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_508e6535dd9b",
-      "title": "文件显示，研究人员表示 OpenAI 和 Anthropic 降低了安全标准 / Researchers say OpenAI and Anthropic lowered safety standards, filings show",
-      "url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
-      "primary_url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
-      "source": "The Next Web",
-      "source_names": [
-        "The Next Web"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4684,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T13:10:43Z",
-      "latest_at": "2026-12-29T13:10:43Z",
-      "company_topics": [
-        "openai",
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7df3b5cf7f76",
-      "title": "Reed’s boss says AI is devouring UK jobs as its graduate ads fall to 40,000",
-      "url": "https://thenextweb.com/news/ai-uk-jobs-reed-graduate-ads-fall-40000",
-      "primary_url": "https://thenextweb.com/news/ai-uk-jobs-reed-graduate-ads-fall-40000",
-      "source": "The Next Web",
-      "source_names": [
-        "The Next Web"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4684,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T13:11:44Z",
-      "latest_at": "2026-12-29T13:11:44Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d21e73a89600",
-      "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "www.theverge.com",
-      "source_names": [
-        "www.theverge.com"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4682,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T13:03:52.546000Z",
-      "latest_at": "2026-12-29T13:03:52.546000Z",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6b6178d397d1",
-      "title": "据报道，TIM 放弃了对意大利欧盟人工智能超级工厂投标的董事会审查 / TIM reportedly drops board review of Italy’s EU AI gigafactory bid",
-      "url": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped",
-      "primary_url": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped",
-      "source": "The Next Web",
-      "source_names": [
-        "The Next Web"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4681,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-29T13:00:57Z",
-      "latest_at": "2026-12-29T13:00:57Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_4ead5cae74a6",
       "title": "什么是特工安全带？它是如何工作的、成本是多少以及失败的地方 / What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
       "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness",
@@ -7135,7 +7192,7 @@
         "MarkTechPost Research"
       ],
       "source_count": 1,
-      "importance_score": 0.4652,
+      "importance_score": 0.4606,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -7158,7 +7215,7 @@
         "IT之家"
       ],
       "source_count": 1,
-      "importance_score": 0.4632,
+      "importance_score": 0.459,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -7179,7 +7236,7 @@
         "MarkTechPost Research"
       ],
       "source_count": 1,
-      "importance_score": 0.4364,
+      "importance_score": 0.4325,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -7187,6 +7244,27 @@
       ],
       "earliest_at": "2026-12-29T22:26:25Z",
       "latest_at": "2026-12-29T22:26:25Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2799d9c2257a",
+      "title": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
+      "url": "https://www.techmeme.com/261230/p18",
+      "primary_url": "https://www.techmeme.com/261230/p18",
+      "source": "Techmeme",
+      "source_names": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "importance_score": 0.3941,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-30T12:15:00Z",
+      "latest_at": "2026-12-30T12:15:00Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -7200,7 +7278,7 @@
         "TechRadar"
       ],
       "source_count": 1,
-      "importance_score": 0.3713,
+      "importance_score": 0.3673,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
