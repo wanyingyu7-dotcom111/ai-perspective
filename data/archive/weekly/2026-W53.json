@@ -4,17 +4,17 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-30T04:13:45.445030Z",
+  "generated_at": "2026-12-30T05:06:04.699383Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30"
   ],
-  "story_count": 1578,
-  "unique_story_count": 1443,
+  "story_count": 1579,
+  "unique_story_count": 1451,
   "counts": {
     "by_company_topic": {
-      "anthropic": 272,
+      "anthropic": 273,
       "apple": 4,
       "cursor": 5,
       "deepseek": 49,
@@ -27,16 +27,16 @@
       "microsoft": 10,
       "minimax": 10,
       "nvidia": 20,
-      "openai": 238,
+      "openai": 239,
       "openrouter": 16,
       "perplexity": 5,
-      "qwen": 11,
+      "qwen": 12,
       "xai": 19,
       "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 239,
-      "monetization": 42,
+      "agent-ecosystem": 240,
+      "monetization": 43,
       "product-entry": 15,
       "workplace": 36
     },
@@ -44,11 +44,11 @@
       "值得关注": 1379,
       "多源热议": 40,
       "官方更新": 46,
-      "行业动态": 113
+      "行业动态": 114
     },
     "by_source_count_bucket": {
-      "1": 1487,
-      "2": 50,
+      "1": 1486,
+      "2": 52,
       "3+": 41
     }
   },
@@ -83,7 +83,7 @@
       "story_id": "story_50f5383f1562",
       "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "importance_score": 0.8399,
+      "importance_score": 0.838,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-30",
@@ -233,19 +233,6 @@
       ]
     },
     {
-      "story_id": "story_43d80ba6688a",
-      "title": "工程领导者应提出 5 个问题以提高投资回报率 / 5 Questions Engineering Leaders Should Ask to Drive ROI",
-      "url": "https://www.langchain.com/blog/engineering-leaders-roi",
-      "importance_score": 0.8149,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_6669eece13a0",
       "title": "阿里云Kafka推出流代理：消息一到AI就开始工作 / Alibaba Cloud Kafka Launches Streaming Agent: AI Gets to Work as Soon as Messages Arrive",
       "url": "https://www.alibabacloud.com/blog/alibaba-cloud-kafka-launches-streaming-agent-ai-gets-to-work-as-soon-as-messages-arrive_603938",
@@ -259,10 +246,23 @@
       ]
     },
     {
+      "story_id": "story_43d80ba6688a",
+      "title": "工程领导者应提出 5 个问题以提高投资回报率 / 5 Questions Engineering Leaders Should Ask to Drive ROI",
+      "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+      "importance_score": 0.813,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_bb28ca6ef473",
       "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "importance_score": 0.8127,
+      "importance_score": 0.8108,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -275,7 +275,7 @@
       "story_id": "story_6160ee37d4d1",
       "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "importance_score": 0.8127,
+      "importance_score": 0.8108,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -368,19 +368,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_9add8ce65080",
-      "title": "谷歌 AI 芯片产量明年或将追平英伟达，Meta 已同意大笔 TPU 算力订单",
-      "url": "https://www.ithome.com/1/049/442.htm",
-      "importance_score": 0.7887,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "nvidia"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_a2bf34387538",
       "title": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
       "url": "https://www.ithome.com/1/048/329.htm",
@@ -401,6 +388,32 @@
       "archive_date": "2026-12-28",
       "company_topics": [
         "doubao"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_9add8ce65080",
+      "title": "谷歌 AI 芯片产量明年或将追平英伟达，Meta 已同意大笔 TPU 算力订单",
+      "url": "https://www.ithome.com/1/049/442.htm",
+      "importance_score": 0.7866,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "nvidia"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_467b17205757",
+      "title": "阿里发布 Qwen-Audio-4 系列语音模型，TTS 登顶 Artificial Analysis 双榜",
+      "url": "https://www.ithome.com/1/049/656.htm",
+      "importance_score": 0.7846,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "qwen"
       ],
       "lens_topics": []
     },
@@ -480,7 +493,7 @@
       "story_id": "story_933cb6b0ea96",
       "title": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
       "url": "https://www.aibase.com/news/43186",
-      "importance_score": 0.7676,
+      "importance_score": 0.7653,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -493,7 +506,7 @@
       "story_id": "story_8b5f2c61ed3b",
       "title": "甲骨文拟向博通借款至多157亿美元采购OpenAI定制推理芯片",
       "url": "https://www.aibase.com/news/43183",
-      "importance_score": 0.7676,
+      "importance_score": 0.7653,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -506,7 +519,7 @@
       "story_id": "story_1d5fc49b76b6",
       "title": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
       "url": "https://www.aibase.com/news/43184",
-      "importance_score": 0.7676,
+      "importance_score": 0.7653,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -519,7 +532,7 @@
       "story_id": "story_13a0b25453c4",
       "title": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
       "url": "https://www.aibase.com/news/43185",
-      "importance_score": 0.7676,
+      "importance_score": 0.7653,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -532,7 +545,7 @@
       "story_id": "story_d2e62ff9ec46",
       "title": "Meta AI 负责人私人活动录音曝光：称人类“愚蠢”并预测后 AI 社会",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "importance_score": 0.7669,
+      "importance_score": 0.7648,
       "importance_label": "行业动态",
       "source_count": 2,
       "archive_date": "2026-12-30",
@@ -542,27 +555,16 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_9031ea6de3ff",
-      "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "importance_score": 0.7662,
-      "importance_label": "多源热议",
-      "source_count": 3,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_efd9fed26d8b",
-      "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
-      "url": "https://www.aibase.com/news/43182",
-      "importance_score": 0.7647,
+      "story_id": "story_fce7baf21e35",
+      "title": "投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值",
+      "url": "https://www.ithome.com/1/048/825.htm",
+      "importance_score": 0.7645,
       "importance_label": "行业动态",
       "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [],
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "openai"
+      ],
       "lens_topics": []
     }
   ]
