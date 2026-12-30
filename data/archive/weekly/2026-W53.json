@@ -4,30 +4,30 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-30T03:07:04.089574Z",
+  "generated_at": "2026-12-30T04:13:45.445030Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30"
   ],
-  "story_count": 1580,
-  "unique_story_count": 1427,
+  "story_count": 1578,
+  "unique_story_count": 1443,
   "counts": {
     "by_company_topic": {
-      "anthropic": 271,
+      "anthropic": 272,
       "apple": 4,
       "cursor": 5,
-      "deepseek": 50,
-      "doubao": 11,
-      "google-gemini": 116,
+      "deepseek": 49,
+      "doubao": 12,
+      "google-gemini": 114,
       "huggingface": 13,
       "hunyuan": 12,
       "kimi": 12,
-      "meta-llama": 4,
+      "meta-llama": 6,
       "microsoft": 10,
       "minimax": 10,
       "nvidia": 20,
-      "openai": 236,
+      "openai": 238,
       "openrouter": 16,
       "perplexity": 5,
       "qwen": 11,
@@ -35,21 +35,21 @@
       "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 241,
-      "monetization": 41,
-      "product-entry": 16,
+      "agent-ecosystem": 239,
+      "monetization": 42,
+      "product-entry": 15,
       "workplace": 36
     },
     "by_importance_label": {
-      "值得关注": 1382,
-      "多源热议": 39,
-      "官方更新": 48,
-      "行业动态": 111
+      "值得关注": 1379,
+      "多源热议": 40,
+      "官方更新": 46,
+      "行业动态": 113
     },
     "by_source_count_bucket": {
-      "1": 1489,
-      "2": 51,
-      "3+": 40
+      "1": 1487,
+      "2": 50,
+      "3+": 41
     }
   },
   "top_stories": [
@@ -67,19 +67,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_50f5383f1562",
-      "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "importance_score": 0.8423,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-30",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_a341374d4c72",
       "title": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除 / Anthropic engineer argues Claude should have conditional lethal authority",
       "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
@@ -91,6 +78,19 @@
         "anthropic"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_50f5383f1562",
+      "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "importance_score": 0.8399,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-30",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_9f8930b105fd",
@@ -174,19 +174,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_43d80ba6688a",
-      "title": "工程领导者应提出 5 个问题以提高投资回报率 / 5 Questions Engineering Leaders Should Ask to Drive ROI",
-      "url": "https://www.langchain.com/blog/engineering-leaders-roi",
-      "importance_score": 0.8173,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_c7a32d2b4779",
       "title": "Anthropic 移除 Claude Desktop 中静默扫描设备的 Umber Finch 模块 / Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
@@ -246,30 +233,17 @@
       ]
     },
     {
-      "story_id": "story_bb28ca6ef473",
-      "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "importance_score": 0.8151,
+      "story_id": "story_43d80ba6688a",
+      "title": "工程领导者应提出 5 个问题以提高投资回报率 / 5 Questions Engineering Leaders Should Ask to Drive ROI",
+      "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+      "importance_score": 0.8149,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-30",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6160ee37d4d1",
-      "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "importance_score": 0.8151,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_6669eece13a0",
@@ -283,6 +257,32 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_bb28ca6ef473",
+      "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "importance_score": 0.8127,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6160ee37d4d1",
+      "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "importance_score": 0.8127,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_e2c7b8e43c17",
@@ -355,19 +355,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_9add8ce65080",
-      "title": "谷歌 AI 芯片产量明年或将追平英伟达，Meta 已同意大笔 TPU 算力订单",
-      "url": "https://www.ithome.com/1/049/442.htm",
-      "importance_score": 0.7914,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "nvidia"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_ff1b10efb280",
       "title": "面对AI攻击如何排查与止损？火山引擎三项AI安全服务免费体验！",
       "url": "https://mp.weixin.qq.com/s/5NlRl3nltz6ek4YnP4hH4Q",
@@ -377,6 +364,19 @@
       "archive_date": "2026-12-29",
       "company_topics": [
         "doubao"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_9add8ce65080",
+      "title": "谷歌 AI 芯片产量明年或将追平英伟达，Meta 已同意大笔 TPU 算力订单",
+      "url": "https://www.ithome.com/1/049/442.htm",
+      "importance_score": 0.7887,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "nvidia"
       ],
       "lens_topics": []
     },
@@ -464,19 +464,6 @@
       ]
     },
     {
-      "story_id": "story_d2e62ff9ec46",
-      "title": "Meta AI 负责人私人活动录音曝光：称人类“愚蠢”并预测后 AI 社会",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "importance_score": 0.7696,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "meta-llama"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_62ace855bc18",
       "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
       "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
@@ -490,10 +477,75 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_933cb6b0ea96",
+      "title": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
+      "url": "https://www.aibase.com/news/43186",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "kimi"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_8b5f2c61ed3b",
+      "title": "甲骨文拟向博通借款至多157亿美元采购OpenAI定制推理芯片",
+      "url": "https://www.aibase.com/news/43183",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_1d5fc49b76b6",
+      "title": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
+      "url": "https://www.aibase.com/news/43184",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_13a0b25453c4",
+      "title": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+      "url": "https://www.aibase.com/news/43185",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "doubao"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d2e62ff9ec46",
+      "title": "Meta AI 负责人私人活动录音曝光：称人类“愚蠢”并预测后 AI 社会",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "importance_score": 0.7669,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "meta-llama"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_9031ea6de3ff",
       "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "importance_score": 0.7685,
+      "importance_score": 0.7662,
       "importance_label": "多源热议",
       "source_count": 3,
       "archive_date": "2026-12-30",
@@ -506,56 +558,7 @@
       "story_id": "story_efd9fed26d8b",
       "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
       "url": "https://www.aibase.com/news/43182",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d1f9b7f9c90f",
-      "title": "OpenAI冲刺2027年上半年 IPO，转向以总营收与算力效率为核心",
-      "url": "https://www.aibase.com/news/43179",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_3a0d3065d2ab",
-      "title": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
-      "url": "https://www.aibase.com/news/43180",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "openai",
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_0d19ab13c400",
-      "title": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
-      "url": "https://www.aibase.com/news/43181",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c595f6d4c035",
-      "title": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
-      "url": "https://www.aibase.com/news/43175",
-      "importance_score": 0.7653,
+      "importance_score": 0.7647,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-30",
