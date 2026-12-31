@@ -3,14 +3,30 @@
   "name": "NVIDIA",
   "description": "英伟达的 AI 芯片与生态：GPU 新品、CUDA、NIM、机器人与算力市场。",
   "group": "company",
-  "item_count": 1005,
-  "listed_count": 1005,
-  "recent_item_count": 700,
-  "latest_title": "Issue 118 2026-10-23 BestBlogs.dev Issue #118: Agents Are Waiting for Us BestBlogs Weekly 2026-10-23 Hey there! Welcome to BestBlogs.dev Issue #118. This week, one pattern stayed with me: agents are waiting for us. Models can do more and produce faster, while reading, judgment, coordination and acceptance still take human time. As generation gets easier, the harder question is how to turn that output into something useful for the person who needs it. dujian.net remains in beta testing this week. You are welcome to try it and share problems or suggestions with me. Feedback from actual use will help me see what makes reading smoother and which parts of the experience still need work. Here are 10 highlights worth your attention this week: 🧠 Human attention is constraining agent output. Anthropic reports that interactive agent hours reached six times employee hours by August, yet about 80% of session time was spent waiting for human input. Kuaishou found that widespread adoption did not automatically speed up delivery. Jellyfish's analysis of roughly 50,000 engineers at 447 companies adds people, skills and work environment to the picture. The samples and metrics differ, but the shared question is whether organizations can absorb all this output. 🤝 Work assistants are targeting the waiting between tasks. Tmall puts a digital employee in requirement groups to preserve shared context, track changes and route decisions to the right person. Claude Duet uses proactive briefs and follow-up to reduce omissions and context switching. Both change when people need to participate. The limits matter too: Tmall's more autonomous stage is still exploratory, while Duet launched as a research preview for US Pro and Max users. 🧩 Agent boundaries need not mirror an org chart. Anthropic's single-loop guide recommends folding together routing, planning and domain work that share substantial context. Another Managed Agents talk demonstrates orchestration at much larger scale. Together, they suggest a testable distinction: independent work benefits from separate context, while continuous reasoning needs information to remain intact. Evaluations and task boundaries should determine how far to split. 🔍 Delivery needs outcomes a user can verify. In WorkOS's demo, an app reports success but can lose the data after a refresh. Before launch, an AWS sales agent turned $410.08 into $410.08 million while monitoring stayed green. Taobao's campaign workflow adds business constraints: attractive pages must connect real products to rendering protocols. Persistence checks, continuous evaluation and business rules give completion a firmer basis than an agent's own report. 🧪 Autonomous research needs a way to correct errors. Meituan evolved AutoResearch from a serial loop into graph exploration: separate hypotheses, independent experiments and centralized comparison. Two projects reportedly reduced task time by about 85% and 83%. Frozen evaluation, code-enforced constraints, state recovery and reviewed knowledge promotion are the more reusable lessons. The approach fits measurable, affordable, reversible experiments; two cases do not establish gains for every research setting. ⚡ Cheaper models still need an efficient serving layer. MiniMax reports a 70% reduction in overall agent-task costs for M3.1 Flash, with input and output priced at RMB 1 and RMB 4 per million tokens. DeepSeek opens DeepInfer and a token codec aligned with its official API processing. One offers a new model option; the other exposes infrastructure the community can optimize for throughput and latency. The economics of a completed task matter more than a call's headline price. 📉 Cost savings deserve a quality audit. NVIDIA's Nemotron 3.5 release measures retrieval quality alongside total agent token use, showing how better evidence can reduce wasted searches. Cloudflare cut average code-review cost from $2.43 to $0.77, a 68% reduction, but also found that some medium-effort settings missed more genuine issues. Cache behavior, call counts and model choice are useful optimization targets only when detection quality is checked alongside them. 🏭 Compute delivery now spans the whole factory. NVIDIA's GTC Berlin announcements connect integration, power, cooling, security and industry tools. Modular DSX POD systems move some installation and testing into factories; NVIDIA says on-site deployment can take as little as 14 days once supporting infrastructure is ready. That excludes site preparation. For investors and technical leaders, the questions are how soon equipment can work and how many useful tasks each unit of electricity supports. 🎯 Intent often precedes a clear instruction. Karpo founder Leah discusses recognizing an uncertain wish for an evening, weekend or trip before coordinating real services. OpenAI's conversational advertising system faces a related problem: goals evolve across turns, and acting too early can misread them. A founder interview and an official engineering account offer different evidence, but both ask product teams to understand how needs form, alongside executing tasks that are already explicit. 💡 People still define the problem and the standard. Emmanuel Ameisen's interpretability interview distinguishes training a model from understanding it: explanations need tests through internal intervention. Yuan Xiaohui and Ren Xin bring the question back to customers and acceptance criteria: find what someone will pay for before deciding what to productize. Lower production barriers leave substantial work in understanding, verification and defining value. Hope this issue sparks some new ideas. Stay curious, and see you next week! 2026-10-23 Read →",
-  "latest_published_at": "2026-12-31T16:54:58.546073Z",
+  "item_count": 1000,
+  "listed_count": 1000,
+  "recent_item_count": 691,
+  "latest_title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+  "latest_published_at": "2026-12-31T20:10:01Z",
   "items_url": "data/topics/nvidia.json",
-  "generated_at": "2026-12-31T18:02:38.980597Z",
+  "generated_at": "2026-12-31T20:50:27.834485Z",
   "items": [
+    {
+      "id": "892a8ea7ba43daf4134b8f0645a4be68057ecaf4",
+      "story_id": null,
+      "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://www.techmeme.com/261231/p19",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "Techmeme",
+      "source_name": "Techmeme",
+      "site_id": "techurls",
+      "published_at": "2026-12-31T20:10:01Z",
+      "source_count": 1,
+      "curated": false
+    },
     {
       "id": "story_672b6aed52fa",
       "story_id": "story_672b6aed52fa",
@@ -57,7 +73,7 @@
       "site_id": "aibase",
       "published_at": "2026-12-31T08:59:41.538853Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
       "id": "story_ce8292e7112a",
@@ -13036,38 +13052,6 @@
       "curated": false
     },
     {
-      "id": "1c806de3e6dacab80729391acd55e6532f88ef31",
-      "story_id": null,
-      "title": "Nvidia agrees to pay $290M to settle 2018 crypto mining investor lawsuit",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://thenextweb.com/news/nvidia-settlement-290m-crypto-mining-shareholder-lawsuit",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "The Next Web",
-      "source_name": "The Next Web",
-      "site_id": "techurls",
-      "published_at": "2026-11-26T16:50:37Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
-      "id": "c7c4db8611e9d0505c15cf2dcb3ba8b16880e5ee",
-      "story_id": null,
-      "title": "Thousands of Nvidia B300s reportedly go up for sale after US chip rule",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://thenextweb.com/news/nvidia-b300-resale-us-remote-access-rule-shenzhen",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "The Next Web",
-      "source_name": "The Next Web",
-      "site_id": "techurls",
-      "published_at": "2026-11-26T16:34:09Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
       "id": "6a50edc61bc69c7afd38440001d6e9b342c7a254",
       "story_id": null,
       "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
@@ -13196,22 +13180,6 @@
       "curated": false
     },
     {
-      "id": "1cc9d2e1173123e9ba5960ea0ad0a8d543ef6c28",
-      "story_id": null,
-      "title": "SpaceX 下调 Blackwell 芯片租金最高 35%，Anthropic 退还的 H200 被低价转租",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://www.aibase.com/news/32536",
-      "summary": "半导体研究公司 SemiAnalysis 本周在发给机构客户的报告中披露了两项变化：SpaceX 降低了小型 Nvidia Blackwell GPU 集群的租赁价格，AI 大型模型公司 Anthropic 决定不再续租一批 SpaceX H200 芯片。根据 SemiAnalysis 的报告，SpaceX 已将小型 Blackwell 集群的租赁价格从每个 GPU 每小时约 15 至 15.5 美元下调至 10 至 12 美元，降幅达 20% 至……",
-      "recommend_reason_zh": null,
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "site_id": "aibase",
-      "published_at": "2026-11-26T03:09:54.583529Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
       "id": "2cf675965226cb0d87796a5c364378e2150561c5",
       "story_id": null,
       "title": "Nvidia Replaces Enron On S&P 500 (2001)",
@@ -13224,22 +13192,6 @@
       "source_name": "Hacker News · 24h最热",
       "site_id": "zeli",
       "published_at": "2026-11-26T01:13:36Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
-      "id": "c13eca7627bd18aa8b6af9677345cc76116207da",
-      "story_id": null,
-      "title": "S&P warns Nvidia's board may be compromised",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://www.reuters.com/technology/us-finds-no-evidence-china-directed-executive-spy-nvidia-ceo-wsj-reports-2026-11-25",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "Hacker News · 24h最热",
-      "source_name": "Hacker News · 24h最热",
-      "site_id": "zeli",
-      "published_at": "2026-11-25T23:03:16Z",
       "source_count": 1,
       "curated": false
     },
@@ -13402,22 +13354,6 @@
       "published_at": "2026-11-25T13:00:00Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "67a71d4dc7ce5734ff15598ae1293ccf5e88dfaf",
-      "story_id": null,
-      "title": "Is Nvidia's Legal Trouble Over - Or Just Beginning?",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://hardware.slashdot.org/story/26/11/25/0923237/is-nvidias-legal-trouble-over---or-just-beginning",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "Slashdot",
-      "source_name": "Slashdot",
-      "site_id": "techurls",
-      "published_at": "2026-11-25T11:00:00Z",
-      "source_count": 1,
-      "curated": false
     },
     {
       "id": "094be8fdd1b7d999f2af027b25ee8d59a7cd16a7",
@@ -13930,22 +13866,6 @@
       "published_at": "2026-11-19T22:02:30Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "d2d03e6ddde887c4aae998a2f322fb47f3285a01",
-      "story_id": null,
-      "title": "Nvidia 股价近期波动复盘：财报强劲但股价较 10 月高点跌近 40%",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings",
-      "summary": "The Verge 梳理 Nvidia 近期股价波动：第三季度营收同比翻倍至 1158 亿美元，数据中心业务增长 110%，Vera Rubin 平台贡献近 200 亿美元收入；但受芯片股整体抛售、前 CEO 黄仁勋辞职及公司治理调查等因素影响，股价一度报约 150 美元，较 10 月 6 日历史高点跌近 40%，周四收于 145.98 美元，创 52 周新低。",
-      "recommend_reason_zh": null,
-      "source": "The Verge：AI（RSS）",
-      "source_name": "The Verge：AI（RSS）",
-      "site_id": "aihot",
-      "published_at": "2026-11-19T21:59:35Z",
-      "source_count": 1,
-      "curated": true
     },
     {
       "id": "e3fd3cfefe3995c5227d35b33d4ba97862cd6263",

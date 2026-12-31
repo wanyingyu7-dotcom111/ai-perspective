@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T18:02:38.980597Z",
+  "generated_at": "2026-12-31T20:50:27.834485Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
@@ -12,11 +12,11 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "story_count": 2154,
-  "unique_story_count": 1899,
+  "story_count": 2144,
+  "unique_story_count": 1917,
   "counts": {
     "by_company_topic": {
-      "anthropic": 416,
+      "anthropic": 410,
       "apple": 5,
       "cursor": 8,
       "deepseek": 61,
@@ -25,15 +25,15 @@
       "huggingface": 18,
       "hunyuan": 15,
       "kimi": 14,
-      "meta-llama": 12,
+      "meta-llama": 11,
       "microsoft": 20,
       "minimax": 11,
       "nvidia": 30,
-      "openai": 319,
+      "openai": 320,
       "openrouter": 16,
       "perplexity": 8,
       "qwen": 35,
-      "xai": 43,
+      "xai": 42,
       "zhipu": 7
     },
     "by_lens_topic": {
@@ -43,15 +43,15 @@
       "workplace": 54
     },
     "by_importance_label": {
-      "值得关注": 1871,
-      "多源热议": 56,
-      "官方更新": 55,
+      "值得关注": 1858,
+      "多源热议": 58,
+      "官方更新": 56,
       "行业动态": 172
     },
     "by_source_count_bucket": {
-      "1": 2025,
-      "2": 72,
-      "3+": 57
+      "1": 2015,
+      "2": 70,
+      "3+": 59
     }
   },
   "top_stories": [
@@ -345,6 +345,19 @@
       ]
     },
     {
+      "story_id": "story_62da2cebb37e",
+      "title": "Introducing Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "importance_score": 0.8052,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2027-01-01",
+      "company_topics": [
+        "xai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_3b91b1b21585",
       "title": "“偶尔变慢”——一条模糊的线，AIDBS DAS 代理自行运行整个 DBA 调查 / 'Occasional Slowdowns' — One Vague Line, and the AIDBS DAS Agent Runs the Whole DBA Investigation Itself",
       "url": "https://www.alibabacloud.com/blog/occasional-slowdowns-%E2%80%94-one-vague-line-and-the-aidbs-das-agent-runs-the-whole-dba-investigation-itself_603952",
@@ -474,28 +487,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_9160b70eeb0a",
-      "title": "用AI拍出你眼中的宿迁｜情义宿迁·深Ai之城 AI短视频创作大赛开启征集",
-      "url": "https://mp.weixin.qq.com/s/i5V-eyU5YFePoPuJIm-HwQ",
-      "importance_score": 0.7836,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2027-01-01",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_36026676d01b",
-      "title": "百度千帆大模型平台通过信通院《专有模型服务能力要求》检验",
-      "url": "https://mp.weixin.qq.com/s/n6M5XYbleslEMXeCU18hhA",
-      "importance_score": 0.7811,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2027-01-01",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_54e5085114e8",
       "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
       "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
@@ -507,6 +498,17 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_9160b70eeb0a",
+      "title": "用AI拍出你眼中的宿迁｜情义宿迁·深Ai之城 AI短视频创作大赛开启征集",
+      "url": "https://mp.weixin.qq.com/s/i5V-eyU5YFePoPuJIm-HwQ",
+      "importance_score": 0.7771,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2027-01-01",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_6db0dfd99e1d",
@@ -522,6 +524,33 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_4a79728f4fe3",
+      "title": "TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生 / AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "importance_score": 0.7761,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2027-01-01",
+      "company_topics": [
+        "openai",
+        "anthropic"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_36026676d01b",
+      "title": "百度千帆大模型平台通过信通院《专有模型服务能力要求》检验",
+      "url": "https://mp.weixin.qq.com/s/n6M5XYbleslEMXeCU18hhA",
+      "importance_score": 0.7748,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2027-01-01",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_22dcb7ca2404",
       "title": "FBI 调查 Google Gemini 模型代码被盗事件 / Google’s Gemini AI code breach is being investigated by the FBI",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
@@ -533,39 +562,6 @@
         "google-gemini"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_9a3f6c12e9ec",
-      "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅",
-      "url": "https://www.ithome.com/1/049/362.htm",
-      "importance_score": 0.7717,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "doubao",
-        "hunyuan"
-      ],
-      "lens_topics": [
-        "product-entry",
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_d05475cc8a14",
-      "title": "Hypa 发布： 拓展物理世界智能体",
-      "url": "https://mp.weixin.qq.com/s/s5HZjvWWwB4-uIbErd4d7Q",
-      "importance_score": 0.7705,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "hunyuan"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     }
   ]
 }
