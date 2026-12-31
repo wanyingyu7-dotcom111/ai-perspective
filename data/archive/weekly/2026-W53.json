@@ -4,70 +4,56 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T03:07:27.252046Z",
+  "generated_at": "2026-12-31T04:12:19.728709Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
   ],
-  "story_count": 1861,
-  "unique_story_count": 1716,
+  "story_count": 1872,
+  "unique_story_count": 1734,
   "counts": {
     "by_company_topic": {
       "anthropic": 328,
       "apple": 3,
       "cursor": 10,
-      "deepseek": 44,
+      "deepseek": 47,
       "doubao": 22,
-      "google-gemini": 134,
+      "google-gemini": 133,
       "huggingface": 20,
-      "hunyuan": 11,
+      "hunyuan": 12,
       "kimi": 13,
-      "meta-llama": 14,
+      "meta-llama": 12,
       "microsoft": 15,
       "minimax": 9,
       "nvidia": 29,
-      "openai": 268,
+      "openai": 270,
       "openrouter": 16,
       "perplexity": 6,
-      "qwen": 40,
+      "qwen": 41,
       "xai": 34,
-      "zhipu": 3
+      "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 280,
-      "monetization": 54,
+      "agent-ecosystem": 282,
+      "monetization": 55,
       "product-entry": 14,
-      "workplace": 42
+      "workplace": 44
     },
     "by_importance_label": {
-      "值得关注": 1631,
-      "多源热议": 43,
+      "值得关注": 1640,
+      "多源热议": 44,
       "官方更新": 48,
-      "行业动态": 139
+      "行业动态": 140
     },
     "by_source_count_bucket": {
-      "1": 1755,
-      "2": 62,
-      "3+": 44
+      "1": 1766,
+      "2": 61,
+      "3+": 45
     }
   },
   "top_stories": [
-    {
-      "story_id": "story_e471d3e215e5",
-      "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
-      "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
-      "importance_score": 0.8487,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "anthropic",
-        "perplexity"
-      ],
-      "lens_topics": []
-    },
     {
       "story_id": "story_e829d3f7d9d4",
       "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
@@ -78,6 +64,20 @@
       "archive_date": "2026-12-28",
       "company_topics": [
         "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e471d3e215e5",
+      "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
+      "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
+      "importance_score": 0.8461,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic",
+        "perplexity"
       ],
       "lens_topics": []
     },
@@ -202,19 +202,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_f534e18353bb",
-      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "importance_score": 0.8173,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_c7a32d2b4779",
       "title": "Anthropic 移除 Claude Desktop 中静默扫描设备的 Umber Finch 模块 / Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
@@ -268,6 +255,19 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_f534e18353bb",
+      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "importance_score": 0.8149,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
@@ -433,6 +433,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_f3740f320405",
+      "title": "千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款",
+      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
+      "importance_score": 0.78,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_54e5085114e8",
       "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
       "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
@@ -505,19 +518,6 @@
       ]
     },
     {
-      "story_id": "story_a8950916e499",
-      "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型 / Qwen-Image-3.5: From Generation to the 100th Edit",
-      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-      "importance_score": 0.7702,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_62ace855bc18",
       "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
       "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
@@ -559,17 +559,17 @@
       ]
     },
     {
-      "story_id": "story_86dbde5e68a4",
-      "title": "回怼 AI 办公套件只是“玩具”，微软守住 Office 护城河",
-      "url": "https://www.aibase.com/news/43205",
-      "importance_score": 0.7676,
+      "story_id": "story_a8950916e499",
+      "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型 / Qwen-Image-3.5: From Generation to the 100th Edit",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "importance_score": 0.768,
       "importance_label": "行业动态",
-      "source_count": 1,
+      "source_count": 2,
       "archive_date": "2026-12-31",
-      "company_topics": [],
-      "lens_topics": [
-        "workplace"
-      ]
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
     }
   ]
 }
