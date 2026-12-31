@@ -5,11 +5,11 @@
   "group": "company",
   "item_count": 271,
   "listed_count": 271,
-  "recent_item_count": 176,
+  "recent_item_count": 177,
   "latest_title": "Qwen-Audio-4 API上线：“听”“说”再进阶，“聊”“办”两不误",
   "latest_published_at": "2026-12-31T03:12:24Z",
   "items_url": "data/topics/qwen.json",
-  "generated_at": "2026-12-31T05:01:21.873618Z",
+  "generated_at": "2026-12-31T06:25:03.117894Z",
   "items": [
     {
       "id": "story_aa3bd68354cf",
@@ -236,10 +236,10 @@
       "curated": true
     },
     {
-      "id": "story_bd42a0e299d7",
-      "story_id": "story_bd42a0e299d7",
+      "id": "6de12caf06686655a6a7976dd1f6cec57ee18aa4",
+      "story_id": null,
       "title": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
-      "title_zh": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
+      "title_zh": null,
       "title_en": null,
       "url": "https://www.aibase.com/news/43187",
       "summary": "12月30日，阿里巴巴发布了Qwen-Audio-4系列三款语音模型，涵盖实时交互（Live）、文本转语音（TTS）和自动语音识别（ASR）。所有这些现在都可以通过 Qwen AI 平台上的 API 获取，直播费用低至每分钟 0.18 元人民币。从“边听边说”到语音编程 Live 是一种原生的全双工实时模型，可以根据上下文、语气和停顿来判断何时收听或响应。",
@@ -296,6 +296,22 @@
       "source_name": "Alibaba Cloud Blog",
       "site_id": "official_ai",
       "published_at": "2026-12-30T00:00:00Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
+      "id": "d5d500b8f9f9878e65e698829a44de80b42c33b7",
+      "story_id": null,
+      "title": "蚂蚁 inclusionAI 发布 SingGuard-RSI-4B 安全护栏模型",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://huggingface.co/inclusionAI/SingGuard-RSI-4B",
+      "summary": "蚂蚁集团 inclusionAI 发布基于 Qwen3.5-4B 的 SingGuard-RSI-4B，将智能体行为安全与内容安全统一在单个 checkpoint 中，支持运行时动态策略切换。模型在七项智能体安全基准上取得 79.68% Acc，单次策略检查中位延迟 181.96 ms，以 Apache-2.0 许可开放。",
+      "recommend_reason_zh": null,
+      "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+      "source_name": "蚂蚁 inclusionAI：HuggingFace 新模型",
+      "site_id": "aihot",
+      "published_at": "2026-12-29T08:07:30Z",
       "source_count": 1,
       "curated": true
     },
@@ -3191,22 +3207,6 @@
       "source": "Hacker News · 24h最热",
       "source_name": "Hacker News · 24h最热",
       "site_id": "zeli",
-      "published_at": "2026-11-25T22:57:04Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
-      "id": "1ce338b13f449743e239e02172b9db8beeb37ace",
-      "story_id": null,
-      "title": "Jev is probably Qwen3.5-35B-A3B",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://news.ycombinator.com/item?id=50648823",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "hackernews",
-      "source_name": "hackernews",
-      "site_id": "newsnow",
       "published_at": "2026-11-25T22:57:04Z",
       "source_count": 1,
       "curated": false

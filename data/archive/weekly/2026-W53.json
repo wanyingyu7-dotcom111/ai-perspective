@@ -4,23 +4,23 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T05:01:21.873618Z",
+  "generated_at": "2026-12-31T06:25:03.117894Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
   ],
-  "story_count": 1870,
-  "unique_story_count": 1747,
+  "story_count": 1868,
+  "unique_story_count": 1758,
   "counts": {
     "by_company_topic": {
-      "anthropic": 328,
+      "anthropic": 327,
       "apple": 3,
       "cursor": 10,
-      "deepseek": 47,
+      "deepseek": 49,
       "doubao": 21,
-      "google-gemini": 133,
+      "google-gemini": 131,
       "huggingface": 20,
       "hunyuan": 12,
       "kimi": 12,
@@ -28,29 +28,29 @@
       "microsoft": 14,
       "minimax": 9,
       "nvidia": 29,
-      "openai": 269,
+      "openai": 268,
       "openrouter": 16,
       "perplexity": 6,
-      "qwen": 40,
+      "qwen": 39,
       "xai": 34,
-      "zhipu": 4
+      "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 280,
+      "agent-ecosystem": 279,
       "monetization": 54,
       "product-entry": 14,
       "workplace": 43
     },
     "by_importance_label": {
       "值得关注": 1639,
-      "多源热议": 43,
+      "多源热议": 44,
       "官方更新": 49,
-      "行业动态": 139
+      "行业动态": 136
     },
     "by_source_count_bucket": {
-      "1": 1765,
-      "2": 61,
-      "3+": 44
+      "1": 1761,
+      "2": 62,
+      "3+": 45
     }
   },
   "top_stories": [
@@ -58,7 +58,7 @@
       "story_id": "story_aa3bd68354cf",
       "title": "Qwen-Audio-4 API上线：“听”“说”再进阶，“聊”“办”两不误",
       "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
-      "importance_score": 0.8543,
+      "importance_score": 0.8508,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-31",
@@ -81,20 +81,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e471d3e215e5",
-      "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
-      "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
-      "importance_score": 0.8442,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "anthropic",
-        "perplexity"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_a341374d4c72",
       "title": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除 / Anthropic engineer argues Claude should have conditional lethal authority",
       "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
@@ -104,6 +90,20 @@
       "archive_date": "2026-12-28",
       "company_topics": [
         "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e471d3e215e5",
+      "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
+      "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
+      "importance_score": 0.8409,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic",
+        "perplexity"
       ],
       "lens_topics": []
     },
@@ -316,7 +316,7 @@
       "story_id": "story_f534e18353bb",
       "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "importance_score": 0.8131,
+      "importance_score": 0.8102,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-31",
@@ -559,16 +559,14 @@
       ]
     },
     {
-      "story_id": "story_d2e62ff9ec46",
-      "title": "Meta AI 负责人私人活动录音曝光：称人类“愚蠢”并预测后 AI 社会",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "importance_score": 0.7675,
-      "importance_label": "多源热议",
-      "source_count": 3,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "meta-llama"
-      ],
+      "story_id": "story_84f2e1807aa7",
+      "title": "腾讯总办发全员邮件:Hy模型日调用破100T，核心业务全面转向AI创业",
+      "url": "https://www.aibase.com/news/43208",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [],
       "lens_topics": []
     }
   ]
