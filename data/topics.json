@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:55:35.604134Z",
+  "generated_at": "2026-12-31T18:02:38.980597Z",
   "config_version": 1,
   "matching": {
     "method": "keyword_alias_heuristic",
@@ -177,7 +177,7 @@
       "group": "company",
       "item_count": 3016,
       "listed_count": 3016,
-      "recent_item_count": 1387,
+      "recent_item_count": 1386,
       "latest_title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
       "latest_published_at": "2026-12-31T17:17:41.615000Z",
       "items_url": "data/topics/openai.json"
@@ -225,7 +225,7 @@
       "group": "company",
       "item_count": 180,
       "listed_count": 180,
-      "recent_item_count": 141,
+      "recent_item_count": 138,
       "latest_title": "《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5",
       "latest_published_at": "2026-12-31T12:15:18.263000Z",
       "items_url": "data/topics/xai.json"
@@ -271,9 +271,9 @@
       "name": "NVIDIA",
       "description": "英伟达的 AI 芯片与生态：GPU 新品、CUDA、NIM、机器人与算力市场。",
       "group": "company",
-      "item_count": 1004,
-      "listed_count": 1004,
-      "recent_item_count": 699,
+      "item_count": 1005,
+      "listed_count": 1005,
+      "recent_item_count": 700,
       "latest_title": "Issue 118 2026-10-23 BestBlogs.dev Issue #118: Agents Are Waiting for Us BestBlogs Weekly 2026-10-23 Hey there! Welcome to BestBlogs.dev Issue #118. This week, one pattern stayed with me: agents are waiting for us. Models can do more and produce faster, while reading, judgment, coordination and acceptance still take human time. As generation gets easier, the harder question is how to turn that output into something useful for the person who needs it. dujian.net remains in beta testing this week. You are welcome to try it and share problems or suggestions with me. Feedback from actual use will help me see what makes reading smoother and which parts of the experience still need work. Here are 10 highlights worth your attention this week: 🧠 Human attention is constraining agent output. Anthropic reports that interactive agent hours reached six times employee hours by August, yet about 80% of session time was spent waiting for human input. Kuaishou found that widespread adoption did not automatically speed up delivery. Jellyfish's analysis of roughly 50,000 engineers at 447 companies adds people, skills and work environment to the picture. The samples and metrics differ, but the shared question is whether organizations can absorb all this output. 🤝 Work assistants are targeting the waiting between tasks. Tmall puts a digital employee in requirement groups to preserve shared context, track changes and route decisions to the right person. Claude Duet uses proactive briefs and follow-up to reduce omissions and context switching. Both change when people need to participate. The limits matter too: Tmall's more autonomous stage is still exploratory, while Duet launched as a research preview for US Pro and Max users. 🧩 Agent boundaries need not mirror an org chart. Anthropic's single-loop guide recommends folding together routing, planning and domain work that share substantial context. Another Managed Agents talk demonstrates orchestration at much larger scale. Together, they suggest a testable distinction: independent work benefits from separate context, while continuous reasoning needs information to remain intact. Evaluations and task boundaries should determine how far to split. 🔍 Delivery needs outcomes a user can verify. In WorkOS's demo, an app reports success but can lose the data after a refresh. Before launch, an AWS sales agent turned $410.08 into $410.08 million while monitoring stayed green. Taobao's campaign workflow adds business constraints: attractive pages must connect real products to rendering protocols. Persistence checks, continuous evaluation and business rules give completion a firmer basis than an agent's own report. 🧪 Autonomous research needs a way to correct errors. Meituan evolved AutoResearch from a serial loop into graph exploration: separate hypotheses, independent experiments and centralized comparison. Two projects reportedly reduced task time by about 85% and 83%. Frozen evaluation, code-enforced constraints, state recovery and reviewed knowledge promotion are the more reusable lessons. The approach fits measurable, affordable, reversible experiments; two cases do not establish gains for every research setting. ⚡ Cheaper models still need an efficient serving layer. MiniMax reports a 70% reduction in overall agent-task costs for M3.1 Flash, with input and output priced at RMB 1 and RMB 4 per million tokens. DeepSeek opens DeepInfer and a token codec aligned with its official API processing. One offers a new model option; the other exposes infrastructure the community can optimize for throughput and latency. The economics of a completed task matter more than a call's headline price. 📉 Cost savings deserve a quality audit. NVIDIA's Nemotron 3.5 release measures retrieval quality alongside total agent token use, showing how better evidence can reduce wasted searches. Cloudflare cut average code-review cost from $2.43 to $0.77, a 68% reduction, but also found that some medium-effort settings missed more genuine issues. Cache behavior, call counts and model choice are useful optimization targets only when detection quality is checked alongside them. 🏭 Compute delivery now spans the whole factory. NVIDIA's GTC Berlin announcements connect integration, power, cooling, security and industry tools. Modular DSX POD systems move some installation and testing into factories; NVIDIA says on-site deployment can take as little as 14 days once supporting infrastructure is ready. That excludes site preparation. For investors and technical leaders, the questions are how soon equipment can work and how many useful tasks each unit of electricity supports. 🎯 Intent often precedes a clear instruction. Karpo founder Leah discusses recognizing an uncertain wish for an evening, weekend or trip before coordinating real services. OpenAI's conversational advertising system faces a related problem: goals evolve across turns, and acting too early can misread them. A founder interview and an official engineering account offer different evidence, but both ask product teams to understand how needs form, alongside executing tasks that are already explicit. 💡 People still define the problem and the standard. Emmanuel Ameisen's interpretability interview distinguishes training a model from understanding it: explanations need tests through internal intervention. Yuan Xiaohui and Ren Xin bring the question back to customers and acceptance criteria: find what someone will pay for before deciding what to productize. Lower production barriers leave substantial work in understanding, verification and defining value. Hope this issue sparks some new ideas. Stay curious, and see you next week! 2026-10-23 Read →",
       "latest_published_at": "2026-12-31T16:54:58.546073Z",
       "items_url": "data/topics/nvidia.json"
