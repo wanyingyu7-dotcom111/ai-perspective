@@ -4,51 +4,51 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T13:02:59.387665Z",
+  "generated_at": "2026-12-31T15:11:40.737728Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
   ],
-  "story_count": 1865,
-  "unique_story_count": 1853,
+  "story_count": 1868,
+  "unique_story_count": 1868,
   "counts": {
     "by_company_topic": {
-      "anthropic": 336,
+      "anthropic": 340,
       "apple": 4,
       "cursor": 8,
-      "deepseek": 49,
-      "doubao": 18,
-      "google-gemini": 128,
-      "huggingface": 16,
+      "deepseek": 48,
+      "doubao": 17,
+      "google-gemini": 126,
+      "huggingface": 17,
       "hunyuan": 12,
-      "kimi": 12,
+      "kimi": 11,
       "meta-llama": 10,
       "microsoft": 14,
-      "minimax": 8,
-      "nvidia": 27,
-      "openai": 272,
+      "minimax": 7,
+      "nvidia": 26,
+      "openai": 273,
       "openrouter": 16,
       "perplexity": 6,
       "qwen": 29,
       "xai": 34,
-      "zhipu": 5
+      "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 281,
+      "agent-ecosystem": 283,
       "monetization": 54,
       "product-entry": 15,
       "workplace": 43
     },
     "by_importance_label": {
-      "值得关注": 1626,
+      "值得关注": 1631,
       "多源热议": 47,
       "官方更新": 50,
-      "行业动态": 142
+      "行业动态": 140
     },
     "by_source_count_bucket": {
-      "1": 1756,
+      "1": 1759,
       "2": 61,
       "3+": 48
     }
@@ -81,19 +81,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_aa3bd68354cf",
-      "title": "Qwen-Audio-4 API上线：“听”“说”再进阶，“聊”“办”两不误",
-      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
-      "importance_score": 0.8351,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_68a31889d742",
       "title": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
       "url": "https://qwen.ai/blog?id=qwen-image-3.5",
@@ -107,16 +94,15 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e471d3e215e5",
-      "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
-      "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
-      "importance_score": 0.8262,
+      "story_id": "story_aa3bd68354cf",
+      "title": "Qwen-Audio-4 API上线：“听”“说”再进阶，“聊”“办”两不误",
+      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
+      "importance_score": 0.8304,
       "importance_label": "官方更新",
-      "source_count": 1,
+      "source_count": 2,
       "archive_date": "2026-12-31",
       "company_topics": [
-        "anthropic",
-        "perplexity"
+        "qwen"
       ],
       "lens_topics": []
     },
@@ -132,6 +118,20 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_e471d3e215e5",
+      "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
+      "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
+      "importance_score": 0.8218,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic",
+        "perplexity"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_7328426ecb35",
@@ -347,7 +347,7 @@
       "story_id": "story_3b91b1b21585",
       "title": "“偶尔变慢”——一条模糊的线，AIDBS DAS 代理自行运行整个 DBA 调查 / 'Occasional Slowdowns' — One Vague Line, and the AIDBS DAS Agent Runs the Whole DBA Investigation Itself",
       "url": "https://www.alibabacloud.com/blog/occasional-slowdowns-%E2%80%94-one-vague-line-and-the-aidbs-das-agent-runs-the-whole-dba-investigation-itself_603952",
-      "importance_score": 0.8081,
+      "importance_score": 0.8035,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-31",
@@ -360,7 +360,7 @@
       "story_id": "story_f534e18353bb",
       "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "importance_score": 0.7968,
+      "importance_score": 0.7928,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-31",
@@ -435,20 +435,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_c8685a0e2c4f",
-      "title": "《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5",
-      "url": "https://www.ithome.com/1/050/634.htm",
-      "importance_score": 0.7895,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "anthropic",
-        "xai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_a2bf34387538",
       "title": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
       "url": "https://www.ithome.com/1/048/329.htm",
@@ -469,6 +455,20 @@
       "archive_date": "2026-12-28",
       "company_topics": [
         "doubao"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c8685a0e2c4f",
+      "title": "《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5",
+      "url": "https://www.ithome.com/1/050/634.htm",
+      "importance_score": 0.7841,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic",
+        "xai"
       ],
       "lens_topics": []
     },
