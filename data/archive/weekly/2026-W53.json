@@ -4,31 +4,31 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T09:28:03.447592Z",
+  "generated_at": "2026-12-31T10:27:25.702854Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
   ],
-  "story_count": 1876,
-  "unique_story_count": 1808,
+  "story_count": 1872,
+  "unique_story_count": 1818,
   "counts": {
     "by_company_topic": {
-      "anthropic": 333,
+      "anthropic": 331,
       "apple": 3,
-      "cursor": 9,
+      "cursor": 8,
       "deepseek": 50,
       "doubao": 18,
-      "google-gemini": 128,
+      "google-gemini": 129,
       "huggingface": 17,
       "hunyuan": 12,
       "kimi": 12,
-      "meta-llama": 11,
-      "microsoft": 14,
+      "meta-llama": 10,
+      "microsoft": 15,
       "minimax": 8,
       "nvidia": 28,
-      "openai": 268,
+      "openai": 272,
       "openrouter": 16,
       "perplexity": 6,
       "qwen": 33,
@@ -37,19 +37,19 @@
     },
     "by_lens_topic": {
       "agent-ecosystem": 284,
-      "monetization": 54,
+      "monetization": 53,
       "product-entry": 15,
       "workplace": 44
     },
     "by_importance_label": {
-      "值得关注": 1646,
+      "值得关注": 1641,
       "多源热议": 45,
-      "官方更新": 49,
+      "官方更新": 50,
       "行业动态": 136
     },
     "by_source_count_bucket": {
-      "1": 1770,
-      "2": 60,
+      "1": 1764,
+      "2": 62,
       "3+": 46
     }
   },
@@ -68,19 +68,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_aa3bd68354cf",
-      "title": "Qwen-Audio-4 API上线：“听”“说”再进阶，“聊”“办”两不误",
-      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
-      "importance_score": 0.8434,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_a341374d4c72",
       "title": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除 / Anthropic engineer argues Claude should have conditional lethal authority",
       "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
@@ -94,16 +81,15 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e471d3e215e5",
-      "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
-      "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
-      "importance_score": 0.834,
+      "story_id": "story_aa3bd68354cf",
+      "title": "Qwen-Audio-4 API上线：“听”“说”再进阶，“聊”“办”两不误",
+      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
+      "importance_score": 0.8411,
       "importance_label": "官方更新",
-      "source_count": 1,
+      "source_count": 2,
       "archive_date": "2026-12-31",
       "company_topics": [
-        "anthropic",
-        "perplexity"
+        "qwen"
       ],
       "lens_topics": []
     },
@@ -117,6 +103,20 @@
       "archive_date": "2026-12-30",
       "company_topics": [
         "qwen"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e471d3e215e5",
+      "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
+      "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
+      "importance_score": 0.8318,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic",
+        "perplexity"
       ],
       "lens_topics": []
     },
@@ -347,7 +347,7 @@
       "story_id": "story_f534e18353bb",
       "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "importance_score": 0.8039,
+      "importance_score": 0.8019,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-31",
@@ -420,6 +420,19 @@
         "doubao"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_3b91b1b21585",
+      "title": "“偶尔变慢”——一条模糊的线，AIDBS DAS 代理自行运行整个 DBA 调查 / 'Occasional Slowdowns' — One Vague Line, and the AIDBS DAS Agent Runs the Whole DBA Investigation Itself",
+      "url": "https://www.alibabacloud.com/blog/occasional-slowdowns-%E2%80%94-one-vague-line-and-the-aidbs-das-agent-runs-the-whole-dba-investigation-itself_603952",
+      "importance_score": 0.7888,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_a2bf34387538",
@@ -557,19 +570,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_d2e62ff9ec46",
-      "title": "Meta AI 负责人私人活动录音曝光：称人类“愚蠢”并预测后 AI 社会",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "importance_score": 0.7675,
-      "importance_label": "多源热议",
-      "source_count": 3,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "meta-llama"
-      ],
-      "lens_topics": []
     }
   ]
 }
