@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T16:54:58.546073Z",
+  "generated_at": "2026-12-31T17:55:35.604134Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
@@ -12,11 +12,11 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "story_count": 2158,
-  "unique_story_count": 1893,
+  "story_count": 2156,
+  "unique_story_count": 1899,
   "counts": {
     "by_company_topic": {
-      "anthropic": 415,
+      "anthropic": 416,
       "apple": 5,
       "cursor": 8,
       "deepseek": 61,
@@ -25,7 +25,7 @@
       "huggingface": 18,
       "hunyuan": 15,
       "kimi": 14,
-      "meta-llama": 13,
+      "meta-llama": 12,
       "microsoft": 20,
       "minimax": 11,
       "nvidia": 30,
@@ -33,25 +33,25 @@
       "openrouter": 16,
       "perplexity": 8,
       "qwen": 35,
-      "xai": 44,
+      "xai": 43,
       "zhipu": 7
     },
     "by_lens_topic": {
-      "agent-ecosystem": 324,
+      "agent-ecosystem": 326,
       "monetization": 63,
       "product-entry": 17,
       "workplace": 54
     },
     "by_importance_label": {
-      "值得关注": 1877,
-      "多源热议": 55,
-      "官方更新": 53,
-      "行业动态": 173
+      "值得关注": 1873,
+      "多源热议": 56,
+      "官方更新": 55,
+      "行业动态": 172
     },
     "by_source_count_bucket": {
-      "1": 2031,
-      "2": 71,
-      "3+": 56
+      "1": 2027,
+      "2": 72,
+      "3+": 57
     }
   },
   "top_stories": [
@@ -474,6 +474,28 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_9160b70eeb0a",
+      "title": "用AI拍出你眼中的宿迁｜情义宿迁·深Ai之城 AI短视频创作大赛开启征集",
+      "url": "https://mp.weixin.qq.com/s/i5V-eyU5YFePoPuJIm-HwQ",
+      "importance_score": 0.7839,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2027-01-01",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_36026676d01b",
+      "title": "百度千帆大模型平台通过信通院《专有模型服务能力要求》检验",
+      "url": "https://mp.weixin.qq.com/s/n6M5XYbleslEMXeCU18hhA",
+      "importance_score": 0.7814,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2027-01-01",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_54e5085114e8",
       "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
       "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
@@ -544,32 +566,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_62ace855bc18",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "importance_score": 0.7695,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d41144780e3a",
-      "title": "Qwen-Image-3.5 以 1481 分进入 Image Edit Arena，助力 Alibaba 升至总榜第 2 实验室",
-      "url": "https://x.com/Alibaba_Qwen/status/2138191457811054765",
-      "importance_score": 0.7691,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
     }
   ]
 }

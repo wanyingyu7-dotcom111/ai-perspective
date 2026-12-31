@@ -3,13 +3,13 @@
   "name": "Google / Gemini",
   "description": "Google 与 DeepMind 的 AI 动态：Gemini、Veo、Gemma、Imagen 与研究发布。",
   "group": "company",
-  "item_count": 994,
-  "listed_count": 994,
-  "recent_item_count": 725,
+  "item_count": 991,
+  "listed_count": 991,
+  "recent_item_count": 720,
   "latest_title": "Issue 121 2026-11-13 BestBlogs.dev Issue #121: How to Run for the Long Haul BestBlogs Weekly 2026-11-13 Hey there! Welcome to BestBlogs.dev Issue #121. A purchase order sits waiting for approval for three days. By the time the manager signs off, the supplier has changed the price. Kiran Prakash uses this example to show what happens when agents take on work that spans days and teams. A system needs to remember where it left off and decide whether yesterday's decision still holds. This week's issue, How to Run for the Long Haul, follows that order into four questions: how work resumes, how experience carries forward, when people step in, and how to choose models and infrastructure you can afford to keep running. We spent this week working on Dujian, including support for local payments in China and WeChat QR-code sign-in. When it comes to reading for the long haul, I like starting with a question I keep coming back to. I'll read a little today, then come back in a few days to see what else there is to learn. If you've got a question like that, come browse dujian.net and see if you find a piece that makes you want to keep reading. I'd love to hear how it goes. Here are 10 highlights worth your attention this week: 🏃 An approval is still pending when the worker restarts. Writing on martinfowler.com, Kiran Prakash uses stock replenishment to explain durable execution . Record the results of completed steps, replay the workflow on recovery, and give the purchase order a key the supplier can use to detect duplicates. Modal co-founder Erik Bernhardsson adds a runtime pattern: keep the controller alive and start or retire isolated sandboxes as needed. The two pieces show how recovery and isolation can be designed independently. 🛠️ What does it take to delegate a job for six weeks? OpenAI's Codex case breaks continuous integration work into investigating failures, validating fixes, and escalating when needed. In a complementary talk, Anthropic's Lydia Hallie shows how she would supervise multiple Claude Code sessions with permissions, sandboxes, and tests at points where the risks warrant them. One talk helps you decide what to hand off. The other helps you decide what to check. 🧠 What should survive a session? Anthropic's agent memory research separates raw transcripts, notes, organized knowledge, and preloaded context. It also experiments with having agents review their work between sessions and distill findings worth using again. The decomposition makes memory something engineers can test component by component and helps them ask when past experience still applies. 🔁 Make prompt tuning an experiment you can review. Alibaba's engineering blog surveys four recursive self-improvement frameworks that tackle how to screen changes, test generalization, and carry useful lessons forward. Tencent's input-method team puts the idea to work in a coherence-labeling task. In one run on 611 evaluation examples , its problem-detection F1 rose from 82.78% to 89.89% . Read the evaluation setup and failure cases alongside the headline gain. 🤝 Once individuals can produce work faster, how does the team keep up? Tencent Video feeds verified lessons from operations, coding, and on-call back into shared knowledge. An Alibaba case brings requirements, debugging, and verification into the same workspace. And Tmall engineer Shumu sketches a digital colleague that aligns context and routes work . Together they show what a team needs for work to survive a handoff. 📏 How do you tell whether the effort improved delivery? Salesforce describes replaying historical tasks to test new models and asking agents to validate changes with positive and negative test cases. Tencent Research Institute's Wang Qiang widens the frame to time saved and business results . Read them together for ways to evaluate everything from a code change to a business process. ⚙️ One workflow can call for different models. Google uses Gemini 4 Hydrogen to show how Antigravity can split everyday execution and deeper reasoning. Anthropic's Claude Fable 5.2 and Mythos 5.2 launch reports internal experiments on demanding software and research tasks and explains the different access arrangements. Look at workload difficulty, cost, and access limits as separate parts of a model choice. 🎨 The first image is often followed by rounds of revisions. Seedream 5.5 emphasizes keeping unedited details stable and producing transparent assets. Ifanr tests the open-weight MiniMax H3 Image with exploded diagrams, small print, and multiple reference images. Both pieces suggest tests a design team can run with its own material to see whether a result holds up through editing, compositing, and delivery. 🏗️ Control over a deployment comes with a bill. Arthur Mensch tells 20VC how model supply chains and compute constraints shape what enterprises can run themselves. On a16z, Mike Volpi draws on the fiber buildout to discuss GPU depreciation and data-center networking. Their two vantage points offer ways to think about costs that outlast a single model cycle. 🧭 When answers are everywhere, who gets to decide what comes next? Facebook's Your Algorithm brings preferences written in everyday language into its recommendations. On the Zhi Xing Xiao Jiu Guan podcast, host Yubai and flomo co-founder Shaonan talk about using specific questions and personal notes to decide what deserves attention. Both make a fitting end to the issue: start with a question you'll want to keep asking. Hope this issue sparks some new ideas. Stay curious, and see you next week! 2026-11-13 Read →",
   "latest_published_at": "2026-12-31T16:54:58.546073Z",
   "items_url": "data/topics/google-gemini.json",
-  "generated_at": "2026-12-31T16:54:58.546073Z",
+  "generated_at": "2026-12-31T17:55:35.604134Z",
   "items": [
     {
       "id": "story_8465b8c3fd68",
@@ -12572,6 +12572,22 @@
       "curated": false
     },
     {
+      "id": "49117a1841e3ead0553e05f2c5913c5b1226b22d",
+      "story_id": null,
+      "title": "AI 代理现在控制 DeepMind Gemini 实验的部分计算",
+      "title_zh": "AI 代理现在控制 DeepMind Gemini 实验的部分计算",
+      "title_en": "AI agents now control part of DeepMind's compute for Gemini experiments",
+      "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant",
+      "summary": "Google Deepmind 使用人工智能代理为即将推出的 Gemini 模型自行运行实验。研究负责人科雷·卡武克措格鲁 (Koray Kavukcuoglu) 表示，实验室距离递归自我完善还很远。为了进行监督，Deepmind 故意让代理的内部思维链未经训练，以便对其进行审查。",
+      "recommend_reason_zh": null,
+      "source": "Hacker News · 24h最热",
+      "source_name": "Hacker News · 24h最热",
+      "site_id": "zeli",
+      "published_at": "2026-11-27T00:03:18Z",
+      "source_count": 1,
+      "curated": false
+    },
+    {
       "id": "79e08575461284dcb9cf11d7a8bf9d62e0e54d8d",
       "story_id": null,
       "title": "AI 代理现在控制 DeepMind Gemini 实验的部分计算",
@@ -12700,22 +12716,6 @@
       "curated": false
     },
     {
-      "id": "f506166643dab3203dc8c28ce54b5f76815803de",
-      "story_id": null,
-      "title": "当我告诉 Gemini Live 不要同意我的观点的那一天，Android Auto 变得更有趣了",
-      "title_zh": "当我告诉 Gemini Live 不要同意我的观点的那一天，Android Auto 变得更有趣了",
-      "title_en": "Android Auto got a lot more fun the day I told Gemini Live to stop agreeing with me",
-      "url": "https://www.androidpolice.com/android-auto-gemini-live-debate",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "Android Police",
-      "source_name": "Android Police",
-      "site_id": "techurls",
-      "published_at": "2026-11-25T23:01:10Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
       "id": "6d7372ab96532569a89c6a7425afbf405e2b085f",
       "story_id": null,
       "title": "Gemini Live 的 Guided Vision 实时视觉辅助现已登陆 iOS",
@@ -12746,38 +12746,6 @@
       "published_at": "2026-11-25T19:05:55Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "311f201ba118f7a41638f217a38030d6c5e49a68",
-      "story_id": null,
-      "title": "Gemini再次伟大！Antigravity从0到1使用教程！",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://waytoagi.feishu.cn/wiki/AEUFwLGLXiWGfxkzVx4c6eo5nzD?from=from_copylink",
-      "summary": "想上手Gemini 4 Neon的开发者，这篇Antigravity新版实测不容错过。作者不仅列出了完整的安装配置步骤，可视化浏览器子代理直观可控，还分享了模型编排、蜂群并发、固定工作流三个高阶技巧。",
-      "recommend_reason_zh": null,
-      "source": "社区更新 · 2026-11-25",
-      "source_name": "社区更新 · 2026-11-25",
-      "site_id": "waytoagi",
-      "published_at": "2026-11-25T17:36:45.632089Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
-      "id": "9db9675596d6e1f5f371db2dcd3ddd9bf83d6c00",
-      "story_id": null,
-      "title": "$99.99 开通 Google AI Pro：Gemini 4 与 Antigravity 实测避坑笔记",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://waytoagi.feishu.cn/wiki/NcESwbr80i6DvckB6pacqOcTno0?from=from_copylink",
-      "summary": "老金这份指南可以帮你稳妥拿下黑五99.99美元一年的Google AI Pro，解锁Gemini 4 Neon与Antigravity。",
-      "recommend_reason_zh": null,
-      "source": "社区更新 · 2026-11-25",
-      "source_name": "社区更新 · 2026-11-25",
-      "site_id": "waytoagi",
-      "published_at": "2026-11-25T17:36:45.632089Z",
-      "source_count": 1,
-      "curated": false
     },
     {
       "id": "8de12ee487854a44681b3030eec9d2e7b5d4f216",
@@ -12842,22 +12810,6 @@
       "published_at": "2026-11-25T15:51:08Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "0e527973650eb5613e81b48f629bb18580734cd0",
-      "story_id": null,
-      "title": "AI 代理现在控制 Deepmind Gemini 实验的部分计算，但递归自我改进仍然遥远",
-      "title_zh": "AI 代理现在控制 Deepmind Gemini 实验的部分计算，但递归自我改进仍然遥远",
-      "title_en": "AI agents now control part of Deepmind's compute for Gemini experiments, but recursive self-improvement remains distant",
-      "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant",
-      "summary": "Google Deepmind 使用人工智能代理为即将推出的 Gemini 模型自行运行实验。研究负责人科雷·卡武克措格鲁 (Koray Kavukcuoglu) 表示，实验室距离递归自我完善还很远。为了进行监督，Deepmind 故意让代理的内部思维链未经训练，以便对其进行审查。",
-      "recommend_reason_zh": null,
-      "source": "The Decoder AI News",
-      "source_name": "The Decoder AI News",
-      "site_id": "curated_media",
-      "published_at": "2026-11-25T13:23:36Z",
-      "source_count": 1,
-      "curated": true
     },
     {
       "id": "a864c62afe63146749d3ae7956c615a3f02354ce",
