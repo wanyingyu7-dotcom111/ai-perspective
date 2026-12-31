@@ -3,14 +3,46 @@
   "name": "Google / Gemini",
   "description": "Google 与 DeepMind 的 AI 动态：Gemini、Veo、Gemma、Imagen 与研究发布。",
   "group": "company",
-  "item_count": 1007,
-  "listed_count": 1007,
-  "recent_item_count": 727,
-  "latest_title": "谷歌刚丢代码，Anthropic 也拦下多起 AI 入侵企图",
-  "latest_published_at": "2026-12-31T02:13:09.471260Z",
+  "item_count": 1009,
+  "listed_count": 1009,
+  "recent_item_count": 729,
+  "latest_title": "[问与答] 自费开的 Google AI Ultra，用 Sub2API 反代一天就被封了",
+  "latest_published_at": "2026-12-31T02:59:44Z",
   "items_url": "data/topics/google-gemini.json",
-  "generated_at": "2026-12-31T02:13:09.471260Z",
+  "generated_at": "2026-12-31T03:07:27.252046Z",
   "items": [
+    {
+      "id": "story_120cb70b568e",
+      "story_id": "story_120cb70b568e",
+      "title": "[问与答] 自费开的 Google AI Ultra，用 Sub2API 反代一天就被封了",
+      "title_zh": "[问与答] 自费开的 Google AI Ultra，用 Sub2API 反代一天就被封了",
+      "title_en": null,
+      "url": "https://www.v2ex.com/t/1268994",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "V2EX (创意工作者社区)",
+      "source_name": "Info Flow",
+      "site_id": "iris",
+      "published_at": "2026-12-31T02:59:44Z",
+      "source_count": 1,
+      "curated": false
+    },
+    {
+      "id": "story_1fb3caaa52b4",
+      "story_id": "story_1fb3caaa52b4",
+      "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
+      "title_zh": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
+      "title_en": null,
+      "url": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "InfoQ CN",
+      "source_name": "OPML RSS",
+      "site_id": "opmlrss",
+      "published_at": "2026-12-31T02:40:21Z",
+      "source_count": 1,
+      "curated": false
+    },
     {
       "id": "story_98c314065d67",
       "story_id": "story_98c314065d67",
@@ -18,14 +50,14 @@
       "title_zh": "谷歌刚丢代码，Anthropic 也拦下多起 AI 入侵企图",
       "title_en": null,
       "url": "https://www.aibase.com/news/43201",
-      "summary": "On December 31, according to Reuters, citing people familiar with the matter, after Google disclosed the theft of model code, Anthropic also discovered and thwarted multiple similar intrusion attempts. Following an investigation, its source code, customer and employee data, and…",
+      "summary": "12月31日，据路透社援引知情人士消息称，在谷歌披露模型代码被盗事件后，Anthropic也发现并挫败了多起类似的入侵企图。经过调查，其源代码、客户和员工数据以及模型权重均未受到影响，尚未发现任何内容被盗。谷歌Gemini 4代码被盗引发震动 12月29日，谷歌发文称，攻击者窃取了部分软件代码……",
       "recommend_reason_zh": null,
       "source": "AIbase",
       "source_name": "AIbase",
       "site_id": "aibase",
       "published_at": "2026-12-31T02:13:09.471260Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
       "id": "story_7c8a2842e3ad",
@@ -57,7 +89,7 @@
       "site_id": "aibase",
       "published_at": "2026-12-31T01:00:43.764764Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
       "id": "story_7f08dd32534f",
@@ -348,10 +380,10 @@
       "curated": true
     },
     {
-      "id": "story_00762baafab0",
-      "story_id": "story_00762baafab0",
+      "id": "2994ed0968a820773478fd9041edc71a55624b91",
+      "story_id": null,
       "title": "两款最强 Gemini 4 模型疑遭窃取，谷歌称未影响业务但 FBI 已介入",
-      "title_zh": "两款最强 Gemini 4 模型疑遭窃取，谷歌称未影响业务但 FBI 已介入",
+      "title_zh": null,
       "title_en": null,
       "url": "https://www.aibase.com/news/43176",
       "summary": "谷歌最近披露，黑客闯入了部署 Gemini 模型的云测试环境，并窃取了部分模型代码的副本。受此消息影响，谷歌股价当地时间29日在纽约市场下跌1.6%。凭证漏洞成切入点，两大模式受影响根据谷歌的声明，攻击者利用与员工登录凭证相关的漏洞渗透系统，窃取代码副本，用于……",

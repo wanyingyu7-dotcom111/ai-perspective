@@ -4,53 +4,53 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T02:13:09.471260Z",
+  "generated_at": "2026-12-31T03:07:27.252046Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
   ],
-  "story_count": 1863,
-  "unique_story_count": 1696,
+  "story_count": 1861,
+  "unique_story_count": 1716,
   "counts": {
     "by_company_topic": {
-      "anthropic": 332,
+      "anthropic": 328,
       "apple": 3,
       "cursor": 10,
       "deepseek": 44,
-      "doubao": 21,
-      "google-gemini": 133,
-      "huggingface": 19,
+      "doubao": 22,
+      "google-gemini": 134,
+      "huggingface": 20,
       "hunyuan": 11,
       "kimi": 13,
-      "meta-llama": 13,
+      "meta-llama": 14,
       "microsoft": 15,
       "minimax": 9,
-      "nvidia": 28,
-      "openai": 271,
+      "nvidia": 29,
+      "openai": 268,
       "openrouter": 16,
       "perplexity": 6,
       "qwen": 40,
-      "xai": 33,
+      "xai": 34,
       "zhipu": 3
     },
     "by_lens_topic": {
-      "agent-ecosystem": 281,
-      "monetization": 53,
+      "agent-ecosystem": 280,
+      "monetization": 54,
       "product-entry": 14,
-      "workplace": 40
+      "workplace": 42
     },
     "by_importance_label": {
-      "值得关注": 1636,
-      "多源热议": 44,
+      "值得关注": 1631,
+      "多源热议": 43,
       "官方更新": 48,
-      "行业动态": 135
+      "行业动态": 139
     },
     "by_source_count_bucket": {
-      "1": 1757,
-      "2": 61,
-      "3+": 45
+      "1": 1755,
+      "2": 62,
+      "3+": 44
     }
   },
   "top_stories": [
@@ -58,7 +58,7 @@
       "story_id": "story_e471d3e215e5",
       "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
       "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
-      "importance_score": 0.851,
+      "importance_score": 0.8487,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-31",
@@ -156,19 +156,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_f534e18353bb",
-      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "importance_score": 0.8193,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_9ab8bc00db78",
       "title": "最佳人工智能图像组合器：将两张或更多照片合并为一张 / Best AI Image Combiners: Merge Two or More Photos Into One",
       "url": "https://lumalabs.ai/news/ai-image-combiners",
@@ -213,6 +200,19 @@
       "archive_date": "2026-12-28",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_f534e18353bb",
+      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "importance_score": 0.8173,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_c7a32d2b4779",
@@ -472,19 +472,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_a8950916e499",
-      "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型 / Qwen-Image-3.5: From Generation to the 100th Edit",
-      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-      "importance_score": 0.772,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_9a3f6c12e9ec",
       "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅",
       "url": "https://www.ithome.com/1/049/362.htm",
@@ -516,6 +503,19 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_a8950916e499",
+      "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型 / Qwen-Image-3.5: From Generation to the 100th Edit",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "importance_score": 0.7702,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_62ace855bc18",
@@ -559,15 +559,17 @@
       ]
     },
     {
-      "story_id": "story_d48917d58933",
-      "title": "韩国发布紧急指南，允许公务员在特定情况下挂断AI代理电话",
-      "url": "https://www.aibase.com/news/43202",
+      "story_id": "story_86dbde5e68a4",
+      "title": "回怼 AI 办公套件只是“玩具”，微软守住 Office 护城河",
+      "url": "https://www.aibase.com/news/43205",
       "importance_score": 0.7676,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-31",
       "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "workplace"
+      ]
     }
   ]
 }
