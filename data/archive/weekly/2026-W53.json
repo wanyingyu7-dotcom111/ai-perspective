@@ -4,69 +4,56 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T06:25:03.117894Z",
+  "generated_at": "2026-12-31T07:50:35.761064Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
   ],
-  "story_count": 1868,
-  "unique_story_count": 1758,
+  "story_count": 1877,
+  "unique_story_count": 1784,
   "counts": {
     "by_company_topic": {
-      "anthropic": 327,
+      "anthropic": 328,
       "apple": 3,
       "cursor": 10,
-      "deepseek": 49,
-      "doubao": 21,
-      "google-gemini": 131,
-      "huggingface": 20,
+      "deepseek": 50,
+      "doubao": 20,
+      "google-gemini": 132,
+      "huggingface": 19,
       "hunyuan": 12,
       "kimi": 12,
       "meta-llama": 12,
       "microsoft": 14,
       "minimax": 9,
-      "nvidia": 29,
-      "openai": 268,
+      "nvidia": 28,
+      "openai": 269,
       "openrouter": 16,
       "perplexity": 6,
-      "qwen": 39,
+      "qwen": 38,
       "xai": 34,
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 279,
+      "agent-ecosystem": 287,
       "monetization": 54,
-      "product-entry": 14,
-      "workplace": 43
+      "product-entry": 15,
+      "workplace": 44
     },
     "by_importance_label": {
-      "值得关注": 1639,
-      "多源热议": 44,
+      "值得关注": 1649,
+      "多源热议": 45,
       "官方更新": 49,
-      "行业动态": 136
+      "行业动态": 134
     },
     "by_source_count_bucket": {
-      "1": 1761,
-      "2": 62,
-      "3+": 45
+      "1": 1770,
+      "2": 61,
+      "3+": 46
     }
   },
   "top_stories": [
-    {
-      "story_id": "story_aa3bd68354cf",
-      "title": "Qwen-Audio-4 API上线：“听”“说”再进阶，“聊”“办”两不误",
-      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
-      "importance_score": 0.8508,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
     {
       "story_id": "story_e829d3f7d9d4",
       "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
@@ -77,6 +64,19 @@
       "archive_date": "2026-12-28",
       "company_topics": [
         "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_aa3bd68354cf",
+      "title": "Qwen-Audio-4 API上线：“听”“说”再进阶，“聊”“办”两不误",
+      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
+      "importance_score": 0.8473,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "qwen"
       ],
       "lens_topics": []
     },
@@ -97,7 +97,7 @@
       "story_id": "story_e471d3e215e5",
       "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
       "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
-      "importance_score": 0.8409,
+      "importance_score": 0.8376,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-31",
@@ -313,19 +313,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_f534e18353bb",
-      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "importance_score": 0.8102,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_e2c7b8e43c17",
       "title": "千问办公客户端更新：千问办公 2.9.4",
       "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月29日-2",
@@ -354,6 +341,19 @@
       "lens_topics": [
         "product-entry",
         "workplace"
+      ]
+    },
+    {
+      "story_id": "story_f534e18353bb",
+      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "importance_score": 0.8072,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
       ]
     },
     {
@@ -559,15 +559,18 @@
       ]
     },
     {
-      "story_id": "story_84f2e1807aa7",
-      "title": "腾讯总办发全员邮件:Hy模型日调用破100T，核心业务全面转向AI创业",
-      "url": "https://www.aibase.com/news/43208",
+      "story_id": "story_ce017e441e47",
+      "title": "三款大模型集体限免，腾讯 WorkBuddy 加码抢占办公入口",
+      "url": "https://www.aibase.com/news/43212",
       "importance_score": 0.7676,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-31",
       "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "product-entry",
+        "workplace"
+      ]
     }
   ]
 }
