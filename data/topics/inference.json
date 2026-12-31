@@ -3,13 +3,13 @@
   "name": "部署工程",
   "description": "把模型跑起来：推理优化、显存与成本、Serving 与基础设施。",
   "group": "tech",
-  "item_count": 3,
-  "listed_count": 3,
-  "recent_item_count": 3,
+  "item_count": 2,
+  "listed_count": 2,
+  "recent_item_count": 2,
   "latest_title": "老金手把手带你做企业级AI源码部署，拿着就能变现！",
   "latest_published_at": "2026-12-30T16:54:25.604473Z",
   "items_url": "data/topics/inference.json",
-  "generated_at": "2026-12-31T04:12:19.728709Z",
+  "generated_at": "2026-12-31T05:01:21.873618Z",
   "items": [
     {
       "id": "story_ccfe013684b6",
@@ -42,22 +42,6 @@
       "published_at": "2026-12-30T09:48:54Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_0771543a2798",
-      "story_id": "story_0771543a2798",
-      "title": "16GB 内存就能跑：Unsloth 量化阿里 Qwen4 AI 大模型，单张 RTX 5090 每秒狂飙 450 词元",
-      "title_zh": "16GB 内存就能跑：Unsloth 量化阿里 Qwen4 AI 大模型，单张 RTX 5090 每秒狂飙 450 词元",
-      "title_en": null,
-      "url": "https://www.ithome.com/1/049/661.htm",
-      "summary": "IT之家 12 月 30 日消息，科技媒体 Wccftech 昨日（12 月 29 日）发布博文，报道称 Unsloth 发布了新的 Dynamic v3.5（UD3.5）量化算法，并首发应用于 Qwen4-35B-A3B 的 GGUF 本地模型，16GB 内存设备也能本地跑通。 IT之家注：官方推文显示为 16GB RAM，在官方支持文档中并未明确说明是内存还是显存，这里以推文的 RAM 内存翻译。 相比较其它量化方案，UD3.5 的推理长度减少 10% 至 20%，更接近原版 FP8 模型，准确率和恢复率也更高。",
-      "recommend_reason_zh": null,
-      "source": "IT之家",
-      "source_name": "Curated Media",
-      "site_id": "curated_media",
-      "published_at": "2026-12-30T04:57:54Z",
-      "source_count": 1,
-      "curated": true
     }
   ]
 }

@@ -4,56 +4,69 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T04:12:19.728709Z",
+  "generated_at": "2026-12-31T05:01:21.873618Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
   ],
-  "story_count": 1872,
-  "unique_story_count": 1734,
+  "story_count": 1870,
+  "unique_story_count": 1747,
   "counts": {
     "by_company_topic": {
       "anthropic": 328,
       "apple": 3,
       "cursor": 10,
       "deepseek": 47,
-      "doubao": 22,
+      "doubao": 21,
       "google-gemini": 133,
       "huggingface": 20,
       "hunyuan": 12,
-      "kimi": 13,
+      "kimi": 12,
       "meta-llama": 12,
-      "microsoft": 15,
+      "microsoft": 14,
       "minimax": 9,
       "nvidia": 29,
-      "openai": 270,
+      "openai": 269,
       "openrouter": 16,
       "perplexity": 6,
-      "qwen": 41,
+      "qwen": 40,
       "xai": 34,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 282,
-      "monetization": 55,
+      "agent-ecosystem": 280,
+      "monetization": 54,
       "product-entry": 14,
-      "workplace": 44
+      "workplace": 43
     },
     "by_importance_label": {
-      "值得关注": 1640,
-      "多源热议": 44,
-      "官方更新": 48,
-      "行业动态": 140
+      "值得关注": 1639,
+      "多源热议": 43,
+      "官方更新": 49,
+      "行业动态": 139
     },
     "by_source_count_bucket": {
-      "1": 1766,
+      "1": 1765,
       "2": 61,
-      "3+": 45
+      "3+": 44
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_aa3bd68354cf",
+      "title": "Qwen-Audio-4 API上线：“听”“说”再进阶，“聊”“办”两不误",
+      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
+      "importance_score": 0.8543,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
+    },
     {
       "story_id": "story_e829d3f7d9d4",
       "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
@@ -71,7 +84,7 @@
       "story_id": "story_e471d3e215e5",
       "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
       "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
-      "importance_score": 0.8461,
+      "importance_score": 0.8442,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-31",
@@ -261,19 +274,6 @@
       ]
     },
     {
-      "story_id": "story_f534e18353bb",
-      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "importance_score": 0.8149,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_6669eece13a0",
       "title": "阿里云Kafka推出流代理：消息一到AI就开始工作 / Alibaba Cloud Kafka Launches Streaming Agent: AI Gets to Work as Soon as Messages Arrive",
       "url": "https://www.alibabacloud.com/blog/alibaba-cloud-kafka-launches-streaming-agent-ai-gets-to-work-as-soon-as-messages-arrive_603938",
@@ -311,6 +311,19 @@
         "qwen"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_f534e18353bb",
+      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "importance_score": 0.8131,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_e2c7b8e43c17",
@@ -433,19 +446,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_f3740f320405",
-      "title": "千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款",
-      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
-      "importance_score": 0.78,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_54e5085114e8",
       "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
       "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
@@ -559,15 +559,15 @@
       ]
     },
     {
-      "story_id": "story_a8950916e499",
-      "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型 / Qwen-Image-3.5: From Generation to the 100th Edit",
-      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-      "importance_score": 0.768,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-31",
+      "story_id": "story_d2e62ff9ec46",
+      "title": "Meta AI 负责人私人活动录音曝光：称人类“愚蠢”并预测后 AI 社会",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "importance_score": 0.7675,
+      "importance_label": "多源热议",
+      "source_count": 3,
+      "archive_date": "2026-12-30",
       "company_topics": [
-        "qwen"
+        "meta-llama"
       ],
       "lens_topics": []
     }
