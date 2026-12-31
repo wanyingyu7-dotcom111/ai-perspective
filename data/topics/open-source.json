@@ -6,11 +6,27 @@
   "item_count": 18,
   "listed_count": 18,
   "recent_item_count": 18,
-  "latest_title": "Google Cloud 开源 SpannerCG：供编码 Agent 查询的共享代码图",
-  "latest_published_at": "2026-12-30T18:15:29Z",
+  "latest_title": "耶鲁与Google论文：LLM隐藏状态能预测自身错误",
+  "latest_published_at": "2026-12-31T01:45:00Z",
   "items_url": "data/topics/open-source.json",
-  "generated_at": "2026-12-31T01:00:43.764764Z",
+  "generated_at": "2026-12-31T02:13:09.471260Z",
   "items": [
+    {
+      "id": "story_dcc1970a3042",
+      "story_id": "story_dcc1970a3042",
+      "title": "耶鲁与Google论文：LLM隐藏状态能预测自身错误",
+      "title_zh": "耶鲁与Google论文：LLM隐藏状态能预测自身错误",
+      "title_en": "New Yale and Google paper finds that LLMs internally know far more about their own mistakes than they can say during multi-turn chats.",
+      "url": "https://x.com/rohanpaul_ai/status/2138451322227540145",
+      "summary": "耶鲁大学与Google的一篇新论文发现，LLM在多轮对话中内部掌握的错误信息远多于其口头表达。 研究让5个开源模型每轮做8类自我判断，并探测其隐藏状态：模型自述的自我判断从第一轮起就很弱，而隐藏状态探测预测同一结果的AUROC最高达0.96，还能在失败回复出现前提前识别失败，AUROC最高0.93。 作者建议不要轻信模型在长对话中自述的置信度，可考虑按领域使用内部探测提前标记失败。",
+      "recommend_reason_zh": null,
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-31T01:45:00Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_4e06455018a6",
       "story_id": "story_4e06455018a6",
@@ -153,7 +169,7 @@
       "site_id": "aibase",
       "published_at": "2026-12-30T10:24:31.024351Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
       "id": "story_e88d3855b624",
@@ -280,22 +296,6 @@
       "source_name": "Info Flow",
       "site_id": "iris",
       "published_at": "2026-12-30T02:36:48Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
-      "id": "story_63b242406899",
-      "story_id": "story_63b242406899",
-      "title": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
-      "title_zh": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
-      "title_en": null,
-      "url": "https://www.aibase.com/news/43174",
-      "summary": "在初创公司Thoughtful Lab推出的黑客基准测试Cyber​​WarBench中，12月14日在MIT许可下开源的DeepSeek模型DeepSeek-V4.1-Flash-1214以33.43分（满分100分）位居攻击排行榜第一，领先于阿里巴巴的Qwen4Max（28.22分）。在模拟企业网络渗透运行中，该模型仅花费 23 美分就完成了遍历，五次尝试成功了 3 次（总共 2.54 美元，每次成功约 0.85 美元；另一次运行持续……",
-      "recommend_reason_zh": null,
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "site_id": "aibase",
-      "published_at": "2026-12-30T01:06:53.785323Z",
       "source_count": 1,
       "curated": false
     }

@@ -4,22 +4,22 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T01:00:43.764764Z",
+  "generated_at": "2026-12-31T02:13:09.471260Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
   ],
-  "story_count": 1872,
-  "unique_story_count": 1678,
+  "story_count": 1863,
+  "unique_story_count": 1696,
   "counts": {
     "by_company_topic": {
-      "anthropic": 329,
+      "anthropic": 332,
       "apple": 3,
       "cursor": 10,
-      "deepseek": 46,
-      "doubao": 22,
+      "deepseek": 44,
+      "doubao": 21,
       "google-gemini": 133,
       "huggingface": 19,
       "hunyuan": 11,
@@ -28,29 +28,29 @@
       "microsoft": 15,
       "minimax": 9,
       "nvidia": 28,
-      "openai": 274,
+      "openai": 271,
       "openrouter": 16,
       "perplexity": 6,
       "qwen": 40,
-      "xai": 32,
+      "xai": 33,
       "zhipu": 3
     },
     "by_lens_topic": {
-      "agent-ecosystem": 282,
-      "monetization": 54,
+      "agent-ecosystem": 281,
+      "monetization": 53,
       "product-entry": 14,
       "workplace": 40
     },
     "by_importance_label": {
-      "值得关注": 1645,
-      "多源热议": 45,
+      "值得关注": 1636,
+      "多源热议": 44,
       "官方更新": 48,
-      "行业动态": 134
+      "行业动态": 135
     },
     "by_source_count_bucket": {
-      "1": 1763,
-      "2": 63,
-      "3+": 46
+      "1": 1757,
+      "2": 61,
+      "3+": 45
     }
   },
   "top_stories": [
@@ -58,7 +58,7 @@
       "story_id": "story_e471d3e215e5",
       "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
       "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
-      "importance_score": 0.854,
+      "importance_score": 0.851,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-31",
@@ -121,19 +121,6 @@
       ]
     },
     {
-      "story_id": "story_f534e18353bb",
-      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "importance_score": 0.822,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_7328426ecb35",
       "title": "恢复旧照片的最佳人工智能工具 / Best AI Tools to Restore Old Photos",
       "url": "https://lumalabs.ai/news/ai-tools-restore-old-photos",
@@ -167,6 +154,19 @@
       "archive_date": "2026-12-28",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_f534e18353bb",
+      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "importance_score": 0.8193,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_9ab8bc00db78",
@@ -475,7 +475,7 @@
       "story_id": "story_a8950916e499",
       "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型 / Qwen-Image-3.5: From Generation to the 100th Edit",
       "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-      "importance_score": 0.7744,
+      "importance_score": 0.772,
       "importance_label": "行业动态",
       "source_count": 2,
       "archive_date": "2026-12-31",
@@ -518,20 +518,6 @@
       ]
     },
     {
-      "story_id": "story_add12d9266d2",
-      "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作 / Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
-      "importance_score": 0.7703,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "anthropic",
-        "xai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_62ace855bc18",
       "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
       "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
@@ -571,6 +557,17 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_d48917d58933",
+      "title": "韩国发布紧急指南，允许公务员在特定情况下挂断AI代理电话",
+      "url": "https://www.aibase.com/news/43202",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [],
+      "lens_topics": []
     }
   ]
 }
