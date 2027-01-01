@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T23:54:32.960861Z",
+  "generated_at": "2027-01-01T01:14:21.655645Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
@@ -12,24 +12,24 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "story_count": 2134,
-  "unique_story_count": 1935,
+  "story_count": 2129,
+  "unique_story_count": 1945,
   "counts": {
     "by_company_topic": {
       "anthropic": 412,
       "apple": 5,
       "cursor": 8,
       "deepseek": 61,
-      "doubao": 20,
-      "google-gemini": 147,
+      "doubao": 19,
+      "google-gemini": 148,
       "huggingface": 18,
       "hunyuan": 15,
       "kimi": 14,
       "meta-llama": 10,
       "microsoft": 19,
       "minimax": 11,
-      "nvidia": 30,
-      "openai": 322,
+      "nvidia": 29,
+      "openai": 323,
       "openrouter": 16,
       "perplexity": 7,
       "qwen": 36,
@@ -37,21 +37,21 @@
       "zhipu": 7
     },
     "by_lens_topic": {
-      "agent-ecosystem": 324,
+      "agent-ecosystem": 322,
       "monetization": 63,
       "product-entry": 16,
-      "workplace": 53
+      "workplace": 52
     },
     "by_importance_label": {
-      "值得关注": 1860,
-      "多源热议": 59,
-      "官方更新": 55,
-      "行业动态": 160
+      "值得关注": 1858,
+      "多源热议": 61,
+      "官方更新": 53,
+      "行业动态": 157
     },
     "by_source_count_bucket": {
-      "1": 2002,
-      "2": 72,
-      "3+": 60
+      "1": 1999,
+      "2": 68,
+      "3+": 62
     }
   },
   "top_stories": [
@@ -104,19 +104,6 @@
       "archive_date": "2026-12-31",
       "company_topics": [
         "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_62da2cebb37e",
-      "title": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作 / Introducing Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "importance_score": 0.8244,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2027-01-01",
-      "company_topics": [
-        "xai"
       ],
       "lens_topics": []
     },
@@ -559,14 +546,29 @@
       ]
     },
     {
-      "story_id": "story_9160b70eeb0a",
-      "title": "用AI拍出你眼中的宿迁｜情义宿迁·深Ai之城 AI短视频创作大赛开启征集",
-      "url": "https://mp.weixin.qq.com/s/i5V-eyU5YFePoPuJIm-HwQ",
-      "importance_score": 0.7703,
+      "story_id": "story_62ace855bc18",
+      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "importance_score": 0.7695,
       "importance_label": "官方更新",
       "source_count": 1,
-      "archive_date": "2027-01-01",
-      "company_topics": [],
+      "archive_date": "2026-12-28",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d41144780e3a",
+      "title": "Qwen-Image-3.5 以 1481 分进入 Image Edit Arena，助力 Alibaba 升至总榜第 2 实验室",
+      "url": "https://x.com/Alibaba_Qwen/status/2138191457811054765",
+      "importance_score": 0.7691,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "qwen"
+      ],
       "lens_topics": []
     }
   ]
