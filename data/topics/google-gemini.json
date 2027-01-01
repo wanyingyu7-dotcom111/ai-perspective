@@ -3,13 +3,13 @@
   "name": "Google / Gemini",
   "description": "Google 与 DeepMind 的 AI 动态：Gemini、Veo、Gemma、Imagen 与研究发布。",
   "group": "company",
-  "item_count": 987,
-  "listed_count": 987,
+  "item_count": 985,
+  "listed_count": 985,
   "recent_item_count": 700,
   "latest_title": "Issue 127 2026-12-25 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly 2026-12-25 Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 2026-12-25 Read →",
   "latest_published_at": "2027-01-01T15:09:47.634303Z",
   "items_url": "data/topics/google-gemini.json",
-  "generated_at": "2027-01-01T15:09:47.634303Z",
+  "generated_at": "2027-01-01T16:52:36.542750Z",
   "items": [
     {
       "id": "story_273940322d18",
@@ -156,15 +156,15 @@
       "curated": false
     },
     {
-      "id": "story_2cb2b75ec5e0",
-      "story_id": "story_2cb2b75ec5e0",
+      "id": "story_6d811ced2f41",
+      "story_id": "story_6d811ced2f41",
       "title": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
       "title_zh": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
-      "title_en": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI m...",
+      "title_en": null,
       "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
       "summary": "Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。",
       "recommend_reason_zh": null,
-      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "source": "Artificial Analysis",
       "source_name": "AI HOT",
       "site_id": "aihot",
       "published_at": "2026-12-31T20:55:58Z",
@@ -492,17 +492,17 @@
       "curated": true
     },
     {
-      "id": "ccba6e8c4daadc8aed996beaa072ae8a102806da",
+      "id": "97b68189dab8304d7f6a8c79886dfa87243f41de",
       "story_id": null,
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "title": "FBI 调查 Google Gemini 模型代码被盗事件",
       "title_zh": null,
       "title_en": null,
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "summary": "据报道，美国联邦调查局正在调查针对谷歌的网络攻击，该攻击使黑客能够从最近发布的两个 Gemini AI 模型中窃取代码。英国《金融时报》援引“一位知情人士”的话说，谷歌正在与该机构合作解决这一事件，尽管从 Gemini 4 中被盗的东西的程度 […]",
+      "summary": "FBI 正在调查针对 Google 的网络攻击，黑客利用员工凭证窃取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个模型的代码。Google 称攻击发生在 12 月 24 日至 25 日，并已阻断对测试环境的访问，未发现模型被篡改或客户、用户及训练数据遭未授权访问。被盗内容的具体范围尚未确认，外界猜测可能涉及模型权重。",
       "recommend_reason_zh": null,
-      "source": "The Verge",
-      "source_name": "The Verge",
-      "site_id": "curated_media",
+      "source": "The Verge：AI（RSS）",
+      "source_name": "The Verge：AI（RSS）",
+      "site_id": "aihot",
       "published_at": "2026-12-30T14:28:47Z",
       "source_count": 1,
       "curated": true
@@ -1068,7 +1068,7 @@
       "curated": false
     },
     {
-      "id": "aa1f710ef70eb8b7f3e7cd29badc5b98f05b275f",
+      "id": "3bde3b84a244004933fd7ac90ce5976a3d7a270c",
       "story_id": null,
       "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码",
       "title_zh": null,
@@ -1076,8 +1076,8 @@
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
       "summary": "谷歌官方披露，2026年12月24日至25日其托管 Gemini 模型的独立云端测试环境遭网络入侵，攻击者利用涉及员工凭据的漏洞获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已公开模型的代码副本。",
       "recommend_reason_zh": null,
-      "source": "Google Blog：AI（RSS）",
-      "source_name": "Google Blog：AI（RSS）",
+      "source": "Google Blog：AI",
+      "source_name": "Google Blog：AI",
       "site_id": "aihot",
       "published_at": "2026-12-29T14:00:00Z",
       "source_count": 1,
@@ -1404,7 +1404,7 @@
       "curated": false
     },
     {
-      "id": "d9a3bb27f6a59aa8b2507aadf5fc67c244bae067",
+      "id": "4165eb83238fb39a87cf0618e3cc68b2707dfa2a",
       "story_id": null,
       "title": "Musk 转发网友整理的 LeCun AI 预测反例网站，逐条列出 18 个例证",
       "title_zh": null,
@@ -1412,8 +1412,8 @@
       "url": "https://x.com/elonmusk/status/2137530157770404248",
       "summary": "Musk 转发并配文 lol，引用了网友对 LeCun 预测争议的梳理：一位网友 Mikhail Samin 专门建立网站，翻查过去十年的演讲、采访、论文和推文，逐项验证 LeCun 的公开判断，最初列出 11 个反例，当天增至 18 个，覆盖 GPT-4、DeepSeek-V3.2、Toolformer、o1、Gemini 1.5 Pro、AlphaEvolve 等案例，并附原始出处和实验数据；网站同时保留三条作者认为至今仍成立的判断，如 LLM 仍会产生幻觉。",
       "recommend_reason_zh": null,
-      "source": "X：Elon Musk (@elonmusk, xAI)",
-      "source_name": "X：Elon Musk (@elonmusk, xAI)",
+      "source": "Elon Musk",
+      "source_name": "Elon Musk",
       "site_id": "aihot",
       "published_at": "2026-12-28T12:44:37Z",
       "source_count": 1,
@@ -12732,22 +12732,6 @@
       "curated": false
     },
     {
-      "id": "aad1fe36ecbc45b476ba05791f3285f586487c7d",
-      "story_id": null,
-      "title": "因为 Gemini，我从三星日历切换到 Google 日历",
-      "title_zh": "因为 Gemini，我从三星日历切换到 Google 日历",
-      "title_en": "I switched from Samsung Calendar to Google Calendar because of Gemini",
-      "url": "https://www.androidpolice.com/replaced-samsung-calendar-with-google-calendar-gemini-works-better",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "Android Police",
-      "source_name": "Android Police",
-      "site_id": "techurls",
-      "published_at": "2026-11-26T22:05:10Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
       "id": "ca1a347deb6a891f2a5566f742ba3180798e92b9",
       "story_id": null,
       "title": "Google 真的用 Gemini 4 烹制了美食。带他们去 Replit 体验一下吧！ https://t.co/RqvuIxh3lZ",
@@ -13128,22 +13112,6 @@
       "source_name": "X：Google (@Google)",
       "site_id": "aihot",
       "published_at": "2026-11-20T17:08:35Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "d4d4c3828285e66cff269c693fce46bff18c67ec",
-      "story_id": null,
-      "title": "Gemini 支持用 Gemini Omni 1.2 Flash 直接生成 GIF",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://x.com/GeminiApp/status/2123813017855103449",
-      "summary": "Gemini 官方宣布 Gemini 内可直接创建 GIF，无需再去搜索现成的 GIF，可用于循环照片效果和搞笑表情包等场景。生成由最新视频模型 Gemini Omni 1.2 Flash 驱动，官方称动作流畅且每一帧质量稳定。",
-      "recommend_reason_zh": null,
-      "source": "X：Gemini (@GeminiApp)",
-      "source_name": "X：Gemini (@GeminiApp)",
-      "site_id": "aihot",
-      "published_at": "2026-11-20T16:17:36Z",
       "source_count": 1,
       "curated": true
     },
@@ -14076,7 +14044,7 @@
       "curated": true
     },
     {
-      "id": "f6e477ced73c4d2931cb1aa49deae0a673ccf494",
+      "id": "91711bfbf8b179980ea6f01f69286b62401a9b2e",
       "story_id": null,
       "title": "Gemini 4 Argon 用于机器人",
       "title_zh": "Gemini 4 Argon 用于机器人",
@@ -14084,15 +14052,15 @@
       "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics",
       "summary": "",
       "recommend_reason_zh": null,
-      "source": "Google DeepMind",
-      "source_name": "Google DeepMind",
-      "site_id": "official_ai",
+      "source": "Google DeepMind Blog",
+      "source_name": "Google DeepMind Blog",
+      "site_id": "opmlrss",
       "published_at": "2026-10-13T16:01:58Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
-      "id": "adfcde71ef65c73a6072e36a83540cad58a773f6",
+      "id": "9d4ebe9ef9daa4dfaba6d06ad65cf689683e08d9",
       "story_id": null,
       "title": "Gemini 4 Argon: Built to solve your hardest problems",
       "title_zh": null,
@@ -14100,15 +14068,15 @@
       "url": "https://deepmind.google/blog/introducing-gemini-4-argon",
       "summary": "",
       "recommend_reason_zh": null,
-      "source": "Google DeepMind",
-      "source_name": "Google DeepMind",
-      "site_id": "official_ai",
+      "source": "Google DeepMind Blog",
+      "source_name": "Google DeepMind Blog",
+      "site_id": "opmlrss",
       "published_at": "2026-10-13T16:01:52Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
-      "id": "373cf49b91ed75fb644ccf052521c55f368114c9",
+      "id": "624e701c89e201c13adb964540e66481f59bc702",
       "story_id": null,
       "title": "Gemini 4 Argon: Built to solve your hardest problems",
       "title_zh": null,
@@ -14118,10 +14086,10 @@
       "recommend_reason_zh": null,
       "source": "Google AI Blog",
       "source_name": "Google AI Blog",
-      "site_id": "official_ai",
+      "site_id": "opmlrss",
       "published_at": "2026-10-13T16:00:00Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
       "id": "3b654dc0df07dc6494eaa2c5deb2efa5d10d1470",
