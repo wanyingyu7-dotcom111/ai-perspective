@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2027-01-01T16:52:36.542750Z",
+  "generated_at": "2027-01-01T17:55:47.726101Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
@@ -13,46 +13,46 @@
     "2027-01-01",
     "2027-01-02"
   ],
-  "story_count": 2290,
-  "unique_story_count": 2090,
+  "story_count": 2285,
+  "unique_story_count": 2101,
   "counts": {
     "by_company_topic": {
-      "anthropic": 462,
+      "anthropic": 454,
       "apple": 4,
       "cursor": 12,
-      "deepseek": 66,
-      "doubao": 21,
-      "google-gemini": 161,
+      "deepseek": 60,
+      "doubao": 20,
+      "google-gemini": 155,
       "huggingface": 19,
-      "hunyuan": 16,
-      "kimi": 20,
+      "hunyuan": 14,
+      "kimi": 17,
       "meta-llama": 10,
-      "microsoft": 22,
-      "minimax": 17,
-      "nvidia": 32,
-      "openai": 353,
+      "microsoft": 18,
+      "minimax": 13,
+      "nvidia": 31,
+      "openai": 344,
       "openrouter": 16,
-      "perplexity": 8,
-      "qwen": 41,
+      "perplexity": 7,
+      "qwen": 38,
       "xai": 79,
-      "zhipu": 6
+      "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 366,
-      "monetization": 70,
+      "agent-ecosystem": 356,
+      "monetization": 69,
       "product-entry": 17,
-      "workplace": 56
+      "workplace": 52
     },
     "by_importance_label": {
-      "值得关注": 2012,
-      "多源热议": 62,
+      "值得关注": 2006,
+      "多源热议": 63,
       "官方更新": 50,
       "行业动态": 166
     },
     "by_source_count_bucket": {
-      "1": 2141,
-      "2": 86,
-      "3+": 63
+      "1": 2133,
+      "2": 88,
+      "3+": 64
     }
   },
   "top_stories": [
@@ -542,21 +542,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_87b0cc982657",
-      "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
-      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
-      "importance_score": 0.7738,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2027-01-02",
-      "company_topics": [
-        "openai",
-        "anthropic",
-        "xai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_9a3f6c12e9ec",
       "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅",
       "url": "https://www.ithome.com/1/049/362.htm",
@@ -573,6 +558,21 @@
         "agent-ecosystem",
         "workplace"
       ]
+    },
+    {
+      "story_id": "story_87b0cc982657",
+      "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
+      "importance_score": 0.7712,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2027-01-02",
+      "company_topics": [
+        "openai",
+        "anthropic",
+        "xai"
+      ],
+      "lens_topics": []
     }
   ]
 }
