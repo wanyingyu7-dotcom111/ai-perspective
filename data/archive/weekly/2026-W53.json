@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2027-01-01T09:01:36.852046Z",
+  "generated_at": "2027-01-01T09:29:35.701444Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
@@ -12,8 +12,8 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "story_count": 2080,
-  "unique_story_count": 2012,
+  "story_count": 2083,
+  "unique_story_count": 2021,
   "counts": {
     "by_company_topic": {
       "anthropic": 402,
@@ -21,7 +21,7 @@
       "cursor": 10,
       "deepseek": 55,
       "doubao": 18,
-      "google-gemini": 143,
+      "google-gemini": 145,
       "huggingface": 18,
       "hunyuan": 14,
       "kimi": 14,
@@ -29,7 +29,7 @@
       "microsoft": 19,
       "minimax": 11,
       "nvidia": 27,
-      "openai": 310,
+      "openai": 312,
       "openrouter": 16,
       "perplexity": 7,
       "qwen": 34,
@@ -43,14 +43,14 @@
       "workplace": 49
     },
     "by_importance_label": {
-      "值得关注": 1824,
+      "值得关注": 1826,
       "多源热议": 58,
       "官方更新": 52,
-      "行业动态": 146
+      "行业动态": 147
     },
     "by_source_count_bucket": {
-      "1": 1947,
-      "2": 74,
+      "1": 1951,
+      "2": 73,
       "3+": 59
     }
   },
@@ -358,6 +358,19 @@
       ]
     },
     {
+      "story_id": "story_788b071586b2",
+      "title": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能 / OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+      "importance_score": 0.7934,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2027-01-01",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_f534e18353bb",
       "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
@@ -555,19 +568,6 @@
       "archive_date": "2026-12-28",
       "company_topics": [
         "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d41144780e3a",
-      "title": "Qwen-Image-3.5 以 1481 分进入 Image Edit Arena，助力 Alibaba 升至总榜第 2 实验室",
-      "url": "https://x.com/Alibaba_Qwen/status/2138191457811054765",
-      "importance_score": 0.7691,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "qwen"
       ],
       "lens_topics": []
     }
