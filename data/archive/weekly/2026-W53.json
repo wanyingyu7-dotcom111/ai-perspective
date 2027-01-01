@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2027-01-01T09:29:35.701444Z",
+  "generated_at": "2027-01-01T10:27:46.370631Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
@@ -13,23 +13,23 @@
     "2027-01-01"
   ],
   "story_count": 2083,
-  "unique_story_count": 2021,
+  "unique_story_count": 2029,
   "counts": {
     "by_company_topic": {
-      "anthropic": 402,
+      "anthropic": 401,
       "apple": 4,
       "cursor": 10,
-      "deepseek": 55,
+      "deepseek": 56,
       "doubao": 18,
-      "google-gemini": 145,
+      "google-gemini": 142,
       "huggingface": 18,
       "hunyuan": 14,
       "kimi": 14,
       "meta-llama": 10,
-      "microsoft": 19,
+      "microsoft": 18,
       "minimax": 11,
       "nvidia": 27,
-      "openai": 312,
+      "openai": 308,
       "openrouter": 16,
       "perplexity": 7,
       "qwen": 34,
@@ -37,20 +37,20 @@
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 320,
-      "monetization": 60,
+      "agent-ecosystem": 323,
+      "monetization": 61,
       "product-entry": 16,
       "workplace": 49
     },
     "by_importance_label": {
-      "值得关注": 1826,
+      "值得关注": 1829,
       "多源热议": 58,
-      "官方更新": 52,
-      "行业动态": 147
+      "官方更新": 51,
+      "行业动态": 145
     },
     "by_source_count_bucket": {
-      "1": 1951,
-      "2": 73,
+      "1": 1950,
+      "2": 74,
       "3+": 59
     }
   },
@@ -358,19 +358,6 @@
       ]
     },
     {
-      "story_id": "story_788b071586b2",
-      "title": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能 / OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
-      "importance_score": 0.7934,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2027-01-01",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_f534e18353bb",
       "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
@@ -434,6 +421,19 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_788b071586b2",
+      "title": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能 / OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+      "importance_score": 0.7909,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2027-01-01",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_ff1b10efb280",
