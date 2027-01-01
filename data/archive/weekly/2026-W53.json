@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2027-01-01T13:02:41.995304Z",
+  "generated_at": "2027-01-01T15:09:47.634303Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
@@ -12,46 +12,46 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "story_count": 2079,
-  "unique_story_count": 2057,
+  "story_count": 2080,
+  "unique_story_count": 2073,
   "counts": {
     "by_company_topic": {
-      "anthropic": 400,
+      "anthropic": 401,
       "apple": 4,
       "cursor": 10,
-      "deepseek": 56,
+      "deepseek": 57,
       "doubao": 19,
-      "google-gemini": 141,
-      "huggingface": 19,
+      "google-gemini": 143,
+      "huggingface": 18,
       "hunyuan": 14,
-      "kimi": 14,
+      "kimi": 15,
       "meta-llama": 10,
       "microsoft": 18,
-      "minimax": 11,
-      "nvidia": 28,
-      "openai": 310,
+      "minimax": 12,
+      "nvidia": 29,
+      "openai": 313,
       "openrouter": 16,
       "perplexity": 7,
       "qwen": 35,
-      "xai": 52,
+      "xai": 55,
       "zhipu": 5
     },
     "by_lens_topic": {
       "agent-ecosystem": 323,
-      "monetization": 60,
+      "monetization": 62,
       "product-entry": 16,
       "workplace": 49
     },
     "by_importance_label": {
       "值得关注": 1823,
-      "多源热议": 58,
+      "多源热议": 55,
       "官方更新": 50,
-      "行业动态": 148
+      "行业动态": 152
     },
     "by_source_count_bucket": {
-      "1": 1948,
-      "2": 72,
-      "3+": 59
+      "1": 1951,
+      "2": 73,
+      "3+": 56
     }
   },
   "top_stories": [
@@ -460,19 +460,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_788b071586b2",
-      "title": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能 / OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
-      "importance_score": 0.7845,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2027-01-01",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_c8685a0e2c4f",
       "title": "《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5",
       "url": "https://www.ithome.com/1/050/634.htm",
@@ -483,6 +470,19 @@
       "company_topics": [
         "anthropic",
         "xai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_788b071586b2",
+      "title": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能 / OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+      "importance_score": 0.7793,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2027-01-01",
+      "company_topics": [
+        "openai"
       ],
       "lens_topics": []
     },
@@ -498,6 +498,21 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_2159227dd28f",
+      "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距 / SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
+      "importance_score": 0.7781,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2027-01-01",
+      "company_topics": [
+        "openai",
+        "anthropic",
+        "xai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_6db0dfd99e1d",
@@ -557,19 +572,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_62ace855bc18",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "importance_score": 0.7695,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
     }
   ]
 }
