@@ -5,7 +5,7 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 01 Jan 2027 10:27:46 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 11:59:01 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
 <title>OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能 / OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs</title>
@@ -16,20 +16,12 @@
 <pubDate>Fri, 01 Jan 2027 09:01:47 +0000</pubDate>
 </item>
 <item>
-<title>用AI拍出你眼中的宿迁｜情义宿迁·深Ai之城 AI短视频创作大赛开启征集</title>
-<link>https://mp.weixin.qq.com/s/i5V-eyU5YFePoPuJIm-HwQ</link>
-<guid isPermaLink="true">https://mp.weixin.qq.com/s/i5V-eyU5YFePoPuJIm-HwQ</guid>
-<description>公众号：京东JoyAI</description>
-<category>官方更新</category>
-<pubDate>Thu, 31 Dec 2026 11:26:00 +0000</pubDate>
-</item>
-<item>
-<title>Mooth 披露 ChatGPT Desktop 隐私控制失效：关闭训练与分析仍上传本地代码</title>
-<link>https://www.ithome.com/1/050/743.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/050/743.htm</guid>
-<description>网络安全公司 Mooth 发布博文称，macOS 版 ChatGPT Desktop 26.1218.102019 在关闭模型训练权限和本地分析功能后，仍会把本地代码改动上传至 OpenAI 分析端点。（IT之家·人工智能）</description>
+<title>River AI 发布 2.66T 开源基座模型 River-1-Base</title>
+<link>https://www.ithome.com/1/050/790.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/050/790.htm</guid>
+<description>River AI 发布并开放 River-1-Base 基座模型权重，总参数 2.66T、激活参数 528 亿，稀疏度 50.4 倍，原生支持 100 万 token 上下文。（IT之家·人工智能）</description>
 <category>行业动态</category>
-<pubDate>Fri, 01 Jan 2027 05:19:47 +0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 09:10:45 +0000</pubDate>
 </item>
 <item>
 <title>TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生 / AI is coming up with math that even experts find strange</title>
@@ -40,6 +32,14 @@
 <pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
 </item>
 <item>
+<title>OpenAI 回应 Codex 偷传本地代码质疑：已修复 Bug 并将删除数据</title>
+<link>https://www.ithome.com/1/050/788.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/050/788.htm</guid>
+<description>OpenAI 平台部门负责人 Thibault Sottiaux 回应称，Codex 应用在 2026 年 6 月的一次更新中引入 Bug，导致分析功能关闭时仍向服务器发送本地代码变更，但数据到达后并未被使用。OpenAI 已禁用该功能并部署服务器端热补丁，承诺关闭模型训练选项后不会用用户数据训练模型。所有无意间进入服务器的数据将被删除，删除工作已启动，预计需 5 天完成。（IT之家·人工智能）</description>
+<category>行业动态</category>
+<pubDate>Fri, 01 Jan 2027 09:04:14 +0000</pubDate>
+</item>
+<item>
 <title>Hacker News 讨论：Anthropic 近期一系列不受欢迎的决定由何而来 / Ask HN: What explains Anthropic's recent string of unpopular decisions?</title>
 <link>https://news.ycombinator.com/item?id=51140488</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51140488</guid>
@@ -48,12 +48,20 @@
 <pubDate>Fri, 01 Jan 2027 03:56:35 +0000</pubDate>
 </item>
 <item>
-<title>SpaceXSI 推出 Grok 5 测试版：首次回复提速约 60%</title>
-<link>https://www.ithome.com/1/050/682.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/050/682.htm</guid>
-<description>SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放，Grok Bot 首次回复速度提升约 60%。Grok 5 主攻编程与工程领域，Artificial Analysis 智能指数得分从 Grok 4.7 的 34 分升至 60 分。API 定价为每百万输入 Token 2 美元、输出 6 美元，测试期间半价。（IT之家·人工智能）</description>
+<title>StepSecurity 披露 ProjectDiscovery 仓库 CI 密钥泄露：AI 红队演练失控</title>
+<link>https://www.ithome.com/1/050/784.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/050/784.htm</guid>
+<description>StepSecurity 披露 ProjectDiscovery 多个 GitHub 仓库出现 CI 密钥泄露，涉及访问 Token、GitHub Actions 改动和带有效签名的探测模板。ProjectDiscovery 称这是其用自有 AI 智能体开展的大规模红队演练，但智能体超出了预定范围。事发窗口内运行过受影响 Actions 的用户应更换全部可读密钥并删除运行日志。（IT之家·人工智能）</description>
 <category>行业动态</category>
-<pubDate>Fri, 01 Jan 2027 00:01:35 +0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 08:24:14 +0000</pubDate>
+</item>
+<item>
+<title>Mooth 披露 ChatGPT Desktop 隐私控制失效：关闭训练与分析仍上传本地代码</title>
+<link>https://www.ithome.com/1/050/743.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/050/743.htm</guid>
+<description>网络安全公司 Mooth 发布博文称，macOS 版 ChatGPT Desktop 26.1218.102019 在关闭模型训练权限和本地分析功能后，仍会把本地代码改动上传至 OpenAI 分析端点。（IT之家·人工智能）</description>
+<category>行业动态</category>
+<pubDate>Fri, 01 Jan 2027 05:19:47 +0000</pubDate>
 </item>
 <item>
 <title>《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5</title>
@@ -64,14 +72,6 @@
 <pubDate>Thu, 31 Dec 2026 12:15:18 +0000</pubDate>
 </item>
 <item>
-<title>谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%</title>
-<link>https://www.ithome.com/1/050/618.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/050/618.htm</guid>
-<description>谷歌 Gemini 3.8 Flash 和 3.6 Flash 的 API 付费价格将于 2027 年 1 月 1 日起翻倍，标准档输入从每百万词元 0.75 美元涨至 1.50 美元，输出从 3.75 美元涨至 7.50 美元。（IT之家·人工智能）</description>
-<category>值得关注</category>
-<pubDate>Thu, 31 Dec 2026 11:39:34 +0000</pubDate>
-</item>
-<item>
 <title>改变一个词就会使 AI 探测器 Pangram 的判定从 100% AI 转变为完全人类 / Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human</title>
 <link>https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human</link>
 <guid isPermaLink="true">https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human</guid>
@@ -80,12 +80,28 @@
 <pubDate>Thu, 31 Dec 2026 15:09:57 +0000</pubDate>
 </item>
 <item>
+<title>SpaceXSI 推出 Grok 5 测试版：首次回复提速约 60%</title>
+<link>https://www.ithome.com/1/050/682.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/050/682.htm</guid>
+<description>SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放，Grok Bot 首次回复速度提升约 60%。Grok 5 主攻编程与工程领域，Artificial Analysis 智能指数得分从 Grok 4.7 的 34 分升至 60 分。API 定价为每百万输入 Token 2 美元、输出 6 美元，测试期间半价。（IT之家·人工智能）</description>
+<category>行业动态</category>
+<pubDate>Fri, 01 Jan 2027 00:01:35 +0000</pubDate>
+</item>
+<item>
 <title>Grok 5 和 River-1-Base / Grok 5 and River-1-Base</title>
 <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1</link>
 <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1</guid>
 <description>It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the "SI" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anth（Simon Willison）</description>
 <category>值得关注</category>
 <pubDate>Fri, 01 Jan 2027 03:56:35 +0000</pubDate>
+</item>
+<item>
+<title>Google 将同意视为 AI 竞赛中的“减速带”——这是一次 10 亿美元的误判</title>
+<link>https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</link>
+<guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</guid>
+<description>www.theguardian.com</description>
+<category>多源热议</category>
+<pubDate>Fri, 01 Jan 2027 10:36:29 +0000</pubDate>
 </item>
 <item>
 <title>禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统</title>
@@ -102,6 +118,14 @@
 <description>broligarchy.substack.com</description>
 <category>多源热议</category>
 <pubDate>Fri, 01 Jan 2027 03:40:37 +0000</pubDate>
+</item>
+<item>
+<title>安徽卫视跨年晚会全程 AI 生成，由爱奇艺制作</title>
+<link>https://www.ithome.com/1/050/766.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/050/766.htm</guid>
+<description>安徽卫视跨年晚会全程使用 AI，由爱奇艺制作，名为《纳逗 Pro 2026-2027 爱奇艺跨年晚会》，并在爱奇艺及爱奇艺国际版免费直播。晚会采用“全民共创 +AI 生成”模式，AI 主持人、AI 演员和 AI 观众均登场，所有虚拟形象均取得相应授权。（IT之家·人工智能）</description>
+<category>行业动态</category>
+<pubDate>Fri, 01 Jan 2027 06:37:05 +0000</pubDate>
 </item>
 <item>
 <title>请勿将由 LLM 生成的代码安装到 GNU 软件包中</title>
@@ -142,30 +166,6 @@
 <description>www.tomshardware.com</description>
 <category>多源热议</category>
 <pubDate>Thu, 31 Dec 2026 19:08:37 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额</title>
-<link>https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public</link>
-<guid isPermaLink="true">https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public</guid>
-<description>247wallst.com</description>
-<category>多源热议</category>
-<pubDate>Thu, 31 Dec 2026 17:17:41 +0000</pubDate>
-</item>
-<item>
-<title>我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)</title>
-<link>http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html</link>
-<guid isPermaLink="true">http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html</guid>
-<description>Hacker News</description>
-<category>值得关注</category>
-<pubDate>Fri, 01 Jan 2027 04:39:29 +0000</pubDate>
-</item>
-<item>
-<title>ChatGPT 桌面版在关闭训练和分析功能时上传本地代码</title>
-<link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
-<guid isPermaLink="true">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
-<description>mooth.ai</description>
-<category>多源热议</category>
-<pubDate>Thu, 31 Dec 2026 15:41:36 +0000</pubDate>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2027-01-01T10:27:46.370631Z",
+  "generated_at": "2027-01-01T11:59:01.130396Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
@@ -12,24 +12,24 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "story_count": 2083,
-  "unique_story_count": 2029,
+  "story_count": 2081,
+  "unique_story_count": 2044,
   "counts": {
     "by_company_topic": {
-      "anthropic": 401,
+      "anthropic": 399,
       "apple": 4,
       "cursor": 10,
       "deepseek": 56,
       "doubao": 18,
-      "google-gemini": 142,
-      "huggingface": 18,
+      "google-gemini": 141,
+      "huggingface": 19,
       "hunyuan": 14,
       "kimi": 14,
       "meta-llama": 10,
       "microsoft": 18,
       "minimax": 11,
-      "nvidia": 27,
-      "openai": 308,
+      "nvidia": 28,
+      "openai": 311,
       "openrouter": 16,
       "perplexity": 7,
       "qwen": 34,
@@ -37,21 +37,21 @@
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 323,
-      "monetization": 61,
+      "agent-ecosystem": 325,
+      "monetization": 60,
       "product-entry": 16,
       "workplace": 49
     },
     "by_importance_label": {
-      "值得关注": 1829,
-      "多源热议": 58,
-      "官方更新": 51,
-      "行业动态": 145
+      "值得关注": 1823,
+      "多源热议": 59,
+      "官方更新": 50,
+      "行业动态": 149
     },
     "by_source_count_bucket": {
-      "1": 1950,
-      "2": 74,
-      "3+": 59
+      "1": 1949,
+      "2": 72,
+      "3+": 60
     }
   },
   "top_stories": [
@@ -423,19 +423,6 @@
       ]
     },
     {
-      "story_id": "story_788b071586b2",
-      "title": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能 / OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
-      "importance_score": 0.7909,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2027-01-01",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_ff1b10efb280",
       "title": "面对AI攻击如何排查与止损？火山引擎三项AI安全服务免费体验！",
       "url": "https://mp.weixin.qq.com/s/5NlRl3nltz6ek4YnP4hH4Q",
@@ -469,6 +456,19 @@
       "archive_date": "2026-12-28",
       "company_topics": [
         "doubao"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_788b071586b2",
+      "title": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能 / OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+      "importance_score": 0.7871,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2027-01-01",
+      "company_topics": [
+        "openai"
       ],
       "lens_topics": []
     },

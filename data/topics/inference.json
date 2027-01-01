@@ -3,13 +3,13 @@
   "name": "部署工程",
   "description": "把模型跑起来：推理优化、显存与成本、Serving 与基础设施。",
   "group": "tech",
-  "item_count": 11,
-  "listed_count": 11,
-  "recent_item_count": 11,
+  "item_count": 12,
+  "listed_count": 12,
+  "recent_item_count": 12,
   "latest_title": "[分享创造] 开源项目：了然，全栈部署在 Cloudflare Serverless 的 又一个 Agent + 看板 + To-Do App, Web, iOS, Android 多端支持",
   "latest_published_at": "2027-01-01T10:21:15Z",
   "items_url": "data/topics/inference.json",
-  "generated_at": "2027-01-01T10:27:46.370631Z",
+  "generated_at": "2027-01-01T11:59:01.130396Z",
   "items": [
     {
       "id": "story_8dfe9156b773",
@@ -26,6 +26,22 @@
       "published_at": "2027-01-01T10:21:15Z",
       "source_count": 1,
       "curated": false
+    },
+    {
+      "id": "story_323ea3069b2a",
+      "story_id": "story_323ea3069b2a",
+      "title": "OpenAI 回应 Codex 偷传本地代码质疑：已修复 Bug 并将删除数据",
+      "title_zh": "OpenAI 回应 Codex 偷传本地代码质疑：已修复 Bug 并将删除数据",
+      "title_en": null,
+      "url": "https://www.ithome.com/1/050/788.htm",
+      "summary": "OpenAI 平台部门负责人 Thibault Sottiaux 回应称，Codex 应用在 2026 年 6 月的一次更新中引入 Bug，导致分析功能关闭时仍向服务器发送本地代码变更，但数据到达后并未被使用。 OpenAI 已禁用该功能并部署服务器端热补丁，承诺关闭模型训练选项后不会用用户数据训练模型。 所有无意间进入服务器的数据将被删除，删除工作已启动，预计需 5 天完成。",
+      "recommend_reason_zh": null,
+      "source": "IT之家·人工智能",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2027-01-01T09:04:14.320000Z",
+      "source_count": 1,
+      "curated": true
     },
     {
       "id": "story_41866bbd10fb",
