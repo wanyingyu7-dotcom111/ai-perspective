@@ -3,12 +3,29 @@
   "name": "AI 视频",
   "description": "AI 视频生成与理解：文生视频、剪辑工具与影视创作。",
   "group": "tech",
-  "item_count": 0,
-  "listed_count": 0,
-  "recent_item_count": 0,
-  "latest_title": "",
-  "latest_published_at": "",
+  "item_count": 1,
+  "listed_count": 1,
+  "recent_item_count": 1,
+  "latest_title": "潜空间编程：让 AI 视频兼顾了编程的确定性和视频模型的真实感。",
+  "latest_published_at": "2027-01-02T11:53:45.930106Z",
   "items_url": "data/topics/video.json",
-  "generated_at": "2027-01-02T09:02:27.909056Z",
-  "items": []
+  "generated_at": "2027-01-02T11:53:45.930106Z",
+  "items": [
+    {
+      "id": "story_d84ee6239690",
+      "story_id": "story_d84ee6239690",
+      "title": "潜空间编程：让 AI 视频兼顾了编程的确定性和视频模型的真实感。",
+      "title_zh": "潜空间编程：让 AI 视频兼顾了编程的确定性和视频模型的真实感。",
+      "title_en": null,
+      "url": "https://waytoagi.feishu.cn/wiki/MSqzw4XMEiQBE7kpYAvcMsbgn1k",
+      "summary": "让AI生成一段接球视频，球总从手套旁边擦过去。重做一遍，球接住了，背景又变了。能不能只改球飞过的那几帧？作者把视频生成过程比作画草稿，先用代码算出球的路线，再趁画面还没定型，局部调整球和手套的位置。常为一个动作反复重做镜头的朋友，可以看看文中的接球和滑板演示。下次拆镜头时，先标出动作在哪一帧开始、在哪里落下，再看哪些细节可以留给模型发挥。",
+      "recommend_reason_zh": null,
+      "source": "社区更新 · 2027-01-01",
+      "source_name": "WaytoAGI",
+      "site_id": "waytoagi",
+      "published_at": "2027-01-02T11:53:45.930106Z",
+      "source_count": 1,
+      "curated": false
+    }
+  ]
 }
