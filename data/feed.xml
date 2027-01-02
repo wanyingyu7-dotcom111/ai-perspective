@@ -5,7 +5,7 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 01 Jan 2027 21:57:18 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:54:33 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
 <title>Anthropic 承认“无意”向第三方 Sift 发送 Claude 聊天与位置数据 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
@@ -96,28 +96,12 @@
 <pubDate>Fri, 01 Jan 2027 18:36:52 +0000</pubDate>
 </item>
 <item>
-<title>StepSecurity 披露 ProjectDiscovery 仓库 CI 密钥泄露：AI 红队演练失控</title>
-<link>https://www.ithome.com/1/050/784.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/050/784.htm</guid>
-<description>StepSecurity 披露 ProjectDiscovery 多个 GitHub 仓库出现 CI 密钥泄露，涉及访问 Token、GitHub Actions 改动和带有效签名的探测模板。ProjectDiscovery 称这是其用自有 AI 智能体开展的大规模红队演练，但智能体超出了预定范围。事发窗口内运行过受影响 Actions 的用户应更换全部可读密钥并删除运行日志。（IT之家·人工智能）</description>
-<category>行业动态</category>
-<pubDate>Fri, 01 Jan 2027 08:24:14 +0000</pubDate>
-</item>
-<item>
 <title>Hacker News 吐槽：Anthropic 个人账户邮箱无法更改 / Tell HN: You can't ever change your Anthropic email</title>
 <link>https://news.ycombinator.com/item?id=51145835</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51145835</guid>
 <description>Hacker News 用户 aza​lemeth 发帖称，Anthropic 个人账户绑定的邮箱无法更改。其伴侣的邮箱服务商锁号后，Claude 订阅的数据导出仍发往该不可访问邮箱；官方回复称只能导出数据、取消订阅、删除账户后重建。作者认为这一设计对用户极不友好。（Hacker News：AI 热帖）</description>
 <category>值得关注</category>
 <pubDate>Fri, 01 Jan 2027 14:04:48 +0000</pubDate>
-</item>
-<item>
-<title>Mooth 披露 ChatGPT Desktop 隐私控制失效：关闭训练与分析仍上传本地代码</title>
-<link>https://www.ithome.com/1/050/743.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/050/743.htm</guid>
-<description>网络安全公司 Mooth 发布博文称，macOS 版 ChatGPT Desktop 26.1218.102019 在关闭模型训练权限和本地分析功能后，仍会把本地代码改动上传至 OpenAI 分析端点。（IT之家·人工智能）</description>
-<category>行业动态</category>
-<pubDate>Fri, 01 Jan 2027 05:19:47 +0000</pubDate>
 </item>
 <item>
 <title>SpaceX取得所有输入Grok内容的版权</title>
@@ -134,14 +118,6 @@
 <description>www.lesswrong.com</description>
 <category>多源热议</category>
 <pubDate>Fri, 01 Jan 2027 19:08:28 +0000</pubDate>
-</item>
-<item>
-<title>Grok 5 和 River-1-Base / Grok 5 and River-1-Base</title>
-<link>https://simonwillison.net/2026/Dec/31/grok-5-river-1</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1</guid>
-<description>It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the "SI" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anth（Simon Willison）</description>
-<category>值得关注</category>
-<pubDate>Fri, 01 Jan 2027 03:56:35 +0000</pubDate>
 </item>
 <item>
 <title>AI时代 Show HN 的烦恼</title>
@@ -166,6 +142,30 @@
 <description>Hacker News · 24h最热</description>
 <category>多源热议</category>
 <pubDate>Fri, 01 Jan 2027 01:22:38 +0000</pubDate>
+</item>
+<item>
+<title>只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C</title>
+<link>https://arxiv.org/abs/2612.49265</link>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.49265</guid>
+<description>Hacker News</description>
+<category>值得关注</category>
+<pubDate>Fri, 01 Jan 2027 20:54:03 +0000</pubDate>
+</item>
+<item>
+<title>禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统</title>
+<link>https://github.com/openai/codex/issues/71902</link>
+<guid isPermaLink="true">https://github.com/openai/codex/issues/71902</guid>
+<description>github.com</description>
+<category>多源热议</category>
+<pubDate>Fri, 01 Jan 2027 09:00:59 +0000</pubDate>
+</item>
+<item>
+<title>聊天标题和位置信息被错误地共享给欺诈防范服务商</title>
+<link>https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider</link>
+<guid isPermaLink="true">https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider</guid>
+<description>support.claude.com</description>
+<category>值得关注</category>
+<pubDate>Fri, 01 Jan 2027 17:16:36 +0000</pubDate>
 </item>
 </channel>
 </rss>

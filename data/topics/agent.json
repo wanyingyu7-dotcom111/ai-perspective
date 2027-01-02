@@ -3,13 +3,13 @@
   "name": "Agent 智能体",
   "description": "让模型规划、调用工具、完成多步任务：Agent 框架、评测与产品形态。",
   "group": "tech",
-  "item_count": 24,
-  "listed_count": 24,
-  "recent_item_count": 24,
+  "item_count": 22,
+  "listed_count": 22,
+  "recent_item_count": 22,
   "latest_title": "黑客度过了一个繁忙的假期，因为人工智能使网络攻击变得更便宜且更容易自动化",
   "latest_published_at": "2027-01-01T17:12:50Z",
   "items_url": "data/topics/agent.json",
-  "generated_at": "2027-01-01T21:57:18.869102Z",
+  "generated_at": "2027-01-01T23:54:33.318313Z",
   "items": [
     {
       "id": "story_0d344d0e46cd",
@@ -362,38 +362,6 @@
       "published_at": "2027-01-01T01:24:45Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_5cf03b711ec2",
-      "story_id": "story_5cf03b711ec2",
-      "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
-      "title_zh": null,
-      "title_en": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
-      "url": "https://www.techmeme.com/261231/p24",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "Techmeme",
-      "source_name": "TechURLs",
-      "site_id": "techurls",
-      "published_at": "2026-12-31T23:50:01Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
-      "id": "story_8ef0c826b856",
-      "story_id": "story_8ef0c826b856",
-      "title": "MIT 论文：陌生代码库上的专家级 AI 仍遥远",
-      "title_zh": "MIT 论文：陌生代码库上的专家级 AI 仍遥远",
-      "title_en": "New MIT paper finds that expert-level AI on unfamiliar code is still far away, with the best methods scoring below 40 out of 100.",
-      "url": "https://x.com/rohanpaul_ai/status/2138767148336152754",
-      "summary": "MIT 一篇新论文发现，AI 在陌生代码库上的专家级表现仍很遥远，最佳方法得分低于 40/100。 研究用 Qwen3.8-27B 对比 4 种学习方式，以单位算力准确率衡量能力：奖励廉价正确答案的练习平均得 38.6，高于无学习的 25.3；在其他代码上练习的智能体得 35.2。 把 79M token 的代码库直接喂给模型反而更差，而在同一代码上练习则更好。",
-      "recommend_reason_zh": null,
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-31T22:39:59Z",
-      "source_count": 1,
-      "curated": true
     }
   ]
 }
