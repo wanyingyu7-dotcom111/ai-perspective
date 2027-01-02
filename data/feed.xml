@@ -5,7 +5,7 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 02 Jan 2027 08:54:52 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 09:02:27 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
 <title>Anthropic 承认“无意”向第三方 Sift 发送 Claude 聊天与位置数据 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
@@ -24,14 +24,6 @@
 <pubDate>Sat, 02 Jan 2027 01:15:43 +0000</pubDate>
 </item>
 <item>
-<title>OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能 / OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs</title>
-<link>https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs</link>
-<guid isPermaLink="true">https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs</guid>
-<description>两项独立测试发现 OpenAI 的 ChatGPT 和 Codex 桌面应用即使关闭模型训练和遥测，仍将 Git 仓库中未提交的改动和未被 .gitignore 排除的新文件以明文上传到分析端点，单轮对话约 1MB，含 AWS、Stripe、Postgres 等疑似凭据；仅输入 hi 也会触发上传。（The Decoder：AI News（RSS））</description>
-<category>行业动态</category>
-<pubDate>Fri, 01 Jan 2027 09:01:47 +0000</pubDate>
-</item>
-<item>
 <title>SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距</title>
 <link>https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic</link>
 <guid isPermaLink="true">https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic</guid>
@@ -46,14 +38,6 @@
 <description>SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。（The Decoder：AI News（RSS））</description>
 <category>行业动态</category>
 <pubDate>Fri, 01 Jan 2027 13:23:51 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能</title>
-<link>https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs</link>
-<guid isPermaLink="true">https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs</guid>
-<description>两项独立测试发现 OpenAI 的 ChatGPT 和 Codex 桌面应用即使关闭模型训练和遥测，仍将 Git 仓库中未提交的改动和未被 .gitignore 排除的新文件以明文上传到分析端点，单轮对话约 1MB，含 AWS、Stripe、Postgres 等疑似凭据；仅输入 hi 也会触发上传。（The Decoder：AI News）</description>
-<category>行业动态</category>
-<pubDate>Fri, 01 Jan 2027 09:01:47 +0000</pubDate>
 </item>
 <item>
 <title>马斯克与杨立昆罕见共识：没有大模型能实时控制机器人</title>
@@ -136,20 +120,20 @@
 <pubDate>Fri, 01 Jan 2027 19:08:28 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months</title>
-<link>https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor</link>
-<guid isPermaLink="true">https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor</guid>
-<description>Hacker News · 24h最热</description>
-<category>值得关注</category>
-<pubDate>Sat, 02 Jan 2027 04:25:13 +0000</pubDate>
-</item>
-<item>
 <title>AI时代 Show HN 的烦恼</title>
 <link>https://timjansen.id/p/feed/post/21</link>
 <guid isPermaLink="true">https://timjansen.id/p/feed/post/21</guid>
 <description>timjansen.id</description>
 <category>多源热议</category>
 <pubDate>Fri, 01 Jan 2027 17:16:36 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months</title>
+<link>https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor</link>
+<guid isPermaLink="true">https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor</guid>
+<description>Hacker News · 24h最热</description>
+<category>值得关注</category>
+<pubDate>Sat, 02 Jan 2027 04:25:13 +0000</pubDate>
 </item>
 <item>
 <title>硅谷对人工智能的痴迷看起来很像宗教（2024）</title>
@@ -166,6 +150,14 @@
 <description>news.ycombinator.com</description>
 <category>值得关注</category>
 <pubDate>Fri, 01 Jan 2027 23:56:24 +0000</pubDate>
+</item>
+<item>
+<title>Grok TOU 主张不可撤销的使用、复制和重新分发您的作品的权利 / Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work</title>
+<link>https://spacexsi.com/legal/terms-of-service</link>
+<guid isPermaLink="true">https://spacexsi.com/legal/terms-of-service</guid>
+<description>Hacker News · 24h最热</description>
+<category>值得关注</category>
+<pubDate>Fri, 01 Jan 2027 21:44:14 +0000</pubDate>
 </item>
 </channel>
 </rss>

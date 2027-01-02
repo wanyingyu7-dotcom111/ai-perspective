@@ -3,13 +3,13 @@
   "name": "AI 编码",
   "description": "AI 写代码的一切：编码助手、代码模型、Vibe Coding 与开发工作流。",
   "group": "tech",
-  "item_count": 12,
-  "listed_count": 12,
-  "recent_item_count": 12,
+  "item_count": 10,
+  "listed_count": 10,
+  "recent_item_count": 10,
   "latest_title": "[程序员] codex 额度消耗那么快吗",
   "latest_published_at": "2027-01-02T07:22:39Z",
   "items_url": "data/topics/coding.json",
-  "generated_at": "2027-01-02T08:54:52.571100Z",
+  "generated_at": "2027-01-02T09:02:27.909056Z",
   "items": [
     {
       "id": "story_04ce85b47ff1",
@@ -170,38 +170,6 @@
       "published_at": "2027-01-01T09:04:14.320000Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "story_788b071586b2",
-      "story_id": "story_788b071586b2",
-      "title": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能",
-      "title_zh": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能",
-      "title_en": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
-      "summary": "两项独立测试发现 OpenAI 的 ChatGPT 和 Codex 桌面应用即使关闭模型训练和遥测，仍将 Git 仓库中未提交的改动和未被 .gitignore 排除的新文件以明文上传到分析端点，单轮对话约 1MB，含 AWS、Stripe、Postgres 等疑似凭据；仅输入 hi 也会触发上传。",
-      "recommend_reason_zh": null,
-      "source": "The Decoder：AI News（RSS）",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2027-01-01T09:01:47Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_a16f3635d6b0",
-      "story_id": "story_a16f3635d6b0",
-      "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-      "title_zh": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-      "title_en": null,
-      "url": "https://github.com/openai/codex/issues/71902",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "site_id": "buzzing",
-      "published_at": "2027-01-01T09:00:59.493000Z",
-      "source_count": 1,
-      "curated": false
     }
   ]
 }

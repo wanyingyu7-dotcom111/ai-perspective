@@ -9,7 +9,7 @@
   "latest_title": "[OpenAI] 如果我严格按照额度用，其实重置相当于没卵用",
   "latest_published_at": "2027-01-02T07:41:58Z",
   "items_url": "data/topics/openai.json",
-  "generated_at": "2027-01-02T08:54:52.571100Z",
+  "generated_at": "2027-01-02T09:02:27.909056Z",
   "items": [
     {
       "id": "story_02fa58d048c9",
@@ -284,16 +284,16 @@
       "curated": true
     },
     {
-      "id": "story_788b071586b2",
-      "story_id": "story_788b071586b2",
+      "id": "bccd68409d9244a7adbbd9f025391c9c8a51e51a",
+      "story_id": null,
       "title": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能",
-      "title_zh": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能",
-      "title_en": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "title_zh": null,
+      "title_en": null,
       "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
       "summary": "两项独立测试发现 OpenAI 的 ChatGPT 和 Codex 桌面应用即使关闭模型训练和遥测，仍将 Git 仓库中未提交的改动和未被 .gitignore 排除的新文件以明文上传到分析端点，单轮对话约 1MB，含 AWS、Stripe、Postgres 等疑似凭据；仅输入 hi 也会触发上传。",
       "recommend_reason_zh": null,
       "source": "The Decoder：AI News（RSS）",
-      "source_name": "AI HOT",
+      "source_name": "The Decoder：AI News（RSS）",
       "site_id": "aihot",
       "published_at": "2027-01-01T09:01:47Z",
       "source_count": 1,
@@ -490,6 +490,22 @@
       "published_at": "2026-12-31T19:27:58Z",
       "source_count": 1,
       "curated": true
+    },
+    {
+      "id": "2ad3f56394aa59f6f4f957e40ad4d4783542da0e",
+      "story_id": null,
+      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "InfoQ CN",
+      "source_name": "InfoQ CN",
+      "site_id": "opmlrss",
+      "published_at": "2026-12-31T19:18:24Z",
+      "source_count": 1,
+      "curated": false
     },
     {
       "id": "3f5525b13b05d4b12b73bf67bc91e623f0e5834c",
@@ -824,22 +840,6 @@
       "source_name": "V2EX (创意工作者社区)",
       "site_id": "iris",
       "published_at": "2026-12-31T12:06:08Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
-      "id": "2ad3f56394aa59f6f4f957e40ad4d4783542da0e",
-      "story_id": null,
-      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "InfoQ CN",
-      "source_name": "InfoQ CN",
-      "site_id": "opmlrss",
-      "published_at": "2026-12-31T11:18:24Z",
       "source_count": 1,
       "curated": false
     },

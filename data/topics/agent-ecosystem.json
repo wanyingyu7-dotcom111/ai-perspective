@@ -9,7 +9,7 @@
   "latest_title": "礼貌请求比验证码更能拦住 AI 智能体",
   "latest_published_at": "2027-01-02T06:15:15.369000Z",
   "items_url": "data/topics/agent-ecosystem.json",
-  "generated_at": "2027-01-02T08:54:52.571100Z",
+  "generated_at": "2027-01-02T09:02:27.909056Z",
   "items": [
     {
       "id": "story_a13f45a413b6",
@@ -268,6 +268,22 @@
       "curated": false
     },
     {
+      "id": "story_51e117447a44",
+      "story_id": "story_51e117447a44",
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "title_zh": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "title_en": null,
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "InfoQ CN",
+      "source_name": "OPML RSS",
+      "site_id": "opmlrss",
+      "published_at": "2027-01-01T11:00:00Z",
+      "source_count": 1,
+      "curated": false
+    },
+    {
       "id": "story_8dfe9156b773",
       "story_id": "story_8dfe9156b773",
       "title": "[分享创造] 开源项目：了然，全栈部署在 Cloudflare Serverless 的 又一个 Agent + 看板 + To-Do App, Web, iOS, Android 多端支持",
@@ -312,22 +328,6 @@
       "source_name": "NewsNow",
       "site_id": "newsnow",
       "published_at": "2027-01-01T10:14:45.164000Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
-      "id": "story_b31926b579f4",
-      "story_id": "story_b31926b579f4",
-      "title": "从 LLM-as-a-Judge 到 Agent-as-a-Judge：Agent 任务的验收方法",
-      "title_zh": "从 LLM-as-a-Judge 到 Agent-as-a-Judge：Agent 任务的验收方法",
-      "title_en": null,
-      "url": "https://waytoagi.feishu.cn/wiki/MA4KwWwO4iwQKEkb91bcA0Apnjc",
-      "summary": "你是不是常遇到智能体说任务完成了，实际却没做好的情况？文中提到可以用独立的验收环节来核实，比如让专门的智能体验收员调用工具查证，像核对研究简报的引用链接是否真实有效，避免被表面的完成报告误导。这篇内容适合做智能体开发和测试的工程师看，能帮你少走“只靠智能体自报完成状态”的弯路。你可以先给手头的智能体验收环节做个小检查，看看它判断通过时依据的是不是实际查证的内容，还是只有智能体自己的总结。",
-      "recommend_reason_zh": null,
-      "source": "社区更新 · 2026-12-31",
-      "source_name": "WaytoAGI",
-      "site_id": "waytoagi",
-      "published_at": "2027-01-01T09:01:36.852046Z",
       "source_count": 1,
       "curated": false
     }
