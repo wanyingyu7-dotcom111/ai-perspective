@@ -5,7 +5,7 @@
 <link>https://wanyingyu7-dotcom111.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 02 Jan 2027 01:00:41 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 02:59:37 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://wanyingyu7-dotcom111.github.io/ai-perspective//data/feed.xml"/>
 <item>
 <title>Anthropic 承认“无意”向第三方 Sift 发送 Claude 聊天与位置数据 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
@@ -72,20 +72,28 @@
 <pubDate>Fri, 01 Jan 2027 18:36:52 +0000</pubDate>
 </item>
 <item>
-<title>OpenAI 回应 Codex 偷传本地代码质疑：已修复 Bug 并将删除数据</title>
-<link>https://www.ithome.com/1/050/788.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/050/788.htm</guid>
-<description>OpenAI 平台部门负责人 Thibault Sottiaux 回应称，Codex 应用在 2026 年 6 月的一次更新中引入 Bug，导致分析功能关闭时仍向服务器发送本地代码变更，但数据到达后并未被使用。OpenAI 已禁用该功能并部署服务器端热补丁，承诺关闭模型训练选项后不会用用户数据训练模型。所有无意间进入服务器的数据将被删除，删除工作已启动，预计需 5 天完成。（IT之家·人工智能）</description>
-<category>行业动态</category>
-<pubDate>Fri, 01 Jan 2027 09:04:14 +0000</pubDate>
-</item>
-<item>
 <title>Hacker News 吐槽：Anthropic 个人账户邮箱无法更改 / Tell HN: You can't ever change your Anthropic email</title>
 <link>https://news.ycombinator.com/item?id=51145835</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51145835</guid>
 <description>Hacker News 用户 aza​lemeth 发帖称，Anthropic 个人账户绑定的邮箱无法更改。其伴侣的邮箱服务商锁号后，Claude 订阅的数据导出仍发往该不可访问邮箱；官方回复称只能导出数据、取消订阅、删除账户后重建。作者认为这一设计对用户极不友好。（Hacker News：AI 热帖）</description>
 <category>值得关注</category>
 <pubDate>Fri, 01 Jan 2027 14:04:48 +0000</pubDate>
+</item>
+<item>
+<title>LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop</title>
+<link>https://simonwillison.net/2027/Jan/1/2026-in-llms</link>
+<guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms</guid>
+<description>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt（Simon Willison）</description>
+<category>值得关注</category>
+<pubDate>Sat, 02 Jan 2027 01:14:47 +0000</pubDate>
+</item>
+<item>
+<title>《Crusader Kings III》与 AI 的使用</title>
+<link>https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809</link>
+<guid isPermaLink="true">https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809</guid>
+<description>forum.paradoxplaza.com</description>
+<category>多源热议</category>
+<pubDate>Sat, 02 Jan 2027 01:01:40 +0000</pubDate>
 </item>
 <item>
 <title>仅用 18 KiB 的 C 代码实现无 AI 语音检测</title>
@@ -128,14 +136,6 @@
 <pubDate>Fri, 01 Jan 2027 16:28:24 +0000</pubDate>
 </item>
 <item>
-<title>Open Game Master – 带 AI DM 的自托管 D&amp;D 服务器 / Open Game Master – Self Hosted D&amp;D Server with AI DM</title>
-<link>https://opengamemaster.com</link>
-<guid isPermaLink="true">https://opengamemaster.com</guid>
-<description>Hacker News · 24h最热</description>
-<category>多源热议</category>
-<pubDate>Fri, 01 Jan 2027 01:22:38 +0000</pubDate>
-</item>
-<item>
 <title>Ask HN: 你在使用哪些工具来避免被 AI 锁定？</title>
 <link>https://news.ycombinator.com/item?id=51147014</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51147014</guid>
@@ -152,20 +152,20 @@
 <pubDate>Fri, 01 Jan 2027 09:00:59 +0000</pubDate>
 </item>
 <item>
-<title>聊天标题和位置信息被错误地共享给欺诈防范服务商</title>
-<link>https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider</link>
-<guid isPermaLink="true">https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider</guid>
-<description>support.claude.com</description>
+<title>Anthropic 表示已将 2 年的用户数据发送给外部公司 / Anthropic Says It Sent 2 Years of User Data to Outside Firm</title>
+<link>https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12</link>
+<guid isPermaLink="true">https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12</guid>
+<description>Hacker News · 24h最热</description>
 <category>值得关注</category>
-<pubDate>Fri, 01 Jan 2027 17:16:36 +0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 06:52:09 +0000</pubDate>
 </item>
 <item>
-<title>失控的不是 AI，而是它的 CEO 们</title>
-<link>https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are</link>
-<guid isPermaLink="true">https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are</guid>
-<description>broligarchy.substack.com</description>
-<category>多源热议</category>
-<pubDate>Fri, 01 Jan 2027 03:40:37 +0000</pubDate>
+<title>我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)</title>
+<link>http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html</link>
+<guid isPermaLink="true">http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html</guid>
+<description>Hacker News</description>
+<category>值得关注</category>
+<pubDate>Fri, 01 Jan 2027 04:39:29 +0000</pubDate>
 </item>
 </channel>
 </rss>
