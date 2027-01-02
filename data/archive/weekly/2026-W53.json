@@ -4,55 +4,56 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2027-01-02T12:58:17.024386Z",
+  "generated_at": "2027-01-02T17:53:22.649756Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
   ],
-  "story_count": 2236,
-  "unique_story_count": 2216,
+  "story_count": 2391,
+  "unique_story_count": 2257,
   "counts": {
     "by_company_topic": {
-      "anthropic": 432,
+      "anthropic": 457,
       "apple": 4,
       "cursor": 11,
-      "deepseek": 62,
+      "deepseek": 65,
       "doubao": 19,
-      "google-gemini": 151,
-      "huggingface": 21,
+      "google-gemini": 159,
+      "huggingface": 24,
       "hunyuan": 14,
       "kimi": 17,
       "meta-llama": 10,
-      "microsoft": 18,
-      "minimax": 13,
-      "nvidia": 31,
-      "openai": 328,
+      "microsoft": 19,
+      "minimax": 14,
+      "nvidia": 33,
+      "openai": 347,
       "openrouter": 16,
       "perplexity": 7,
-      "qwen": 42,
-      "xai": 72,
-      "zhipu": 6
+      "qwen": 50,
+      "xai": 87,
+      "zhipu": 7
     },
     "by_lens_topic": {
-      "agent-ecosystem": 343,
-      "monetization": 67,
+      "agent-ecosystem": 364,
+      "monetization": 72,
       "product-entry": 16,
-      "workplace": 51
+      "workplace": 53
     },
     "by_importance_label": {
-      "值得关注": 1965,
-      "多源热议": 63,
+      "值得关注": 2109,
+      "多源热议": 68,
       "官方更新": 50,
-      "行业动态": 158
+      "行业动态": 164
     },
     "by_source_count_bucket": {
-      "1": 2093,
-      "2": 79,
-      "3+": 64
+      "1": 2240,
+      "2": 82,
+      "3+": 69
     }
   },
   "top_stories": [
@@ -359,6 +360,21 @@
       ]
     },
     {
+      "story_id": "story_179f0a5a0982",
+      "title": "OpenAI 不再给 AI 智能体指定题目，允许其自主探索数学和计算机科学",
+      "url": "https://www.ithome.com/1/051/009.htm",
+      "importance_score": 0.7985,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2027-01-03",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_f534e18353bb",
       "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
@@ -557,21 +573,6 @@
         "product-entry",
         "agent-ecosystem",
         "workplace"
-      ]
-    },
-    {
-      "story_id": "story_d05475cc8a14",
-      "title": "Hypa 发布： 拓展物理世界智能体",
-      "url": "https://mp.weixin.qq.com/s/s5HZjvWWwB4-uIbErd4d7Q",
-      "importance_score": 0.7705,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "hunyuan"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
       ]
     }
   ]
